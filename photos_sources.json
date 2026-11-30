@@ -2301,8 +2301,9 @@
   "url": "https://images.pexels.com/photos/6753226/pexels-photo-6753226.jpeg?auto=compress&cs=tinysrgb&w=1400",
   "largeur": 1400,
   "hauteur": 935,
-  "statut": "gardée",
-  "fichier": "fonds/pexels-6753226.jpg"
+  "statut": "fonds/pexels-6753226.jpg : article « sieste-combien-de-temps » du site (01/12/2026), réservée au site et retirée de la rotation Pinterest (fonds_themes.json) ; jamais publiée auparavant",
+  "fichier": "fonds/pexels-6753226.jpg",
+  "photographe": "Pavel Danilyuk"
  },
  "pexels-6029168.jpg": {
   "theme": "fatiguementale",

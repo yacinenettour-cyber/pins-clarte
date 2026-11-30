@@ -112,7 +112,7 @@ Une activité intense peut fatiguer sur le moment. Pratiquée régulièrement et
 
 ## Pour aller plus loin
 
-Si ta fatigue vient surtout de la tête qui ne s'arrête pas, commence par l'article sur la [charge mentale](/charge-mentale/). Si tu sens que ton corps reste en alerte, lis celui sur les [symptômes physiques du stress](/symptomes-physiques-du-stress/).
+Si ta fatigue vient surtout de la tête qui ne s'arrête pas, commence par l'article sur la [charge mentale](/charge-mentale/). Si tu sens que ton corps reste en alerte, lis celui sur les [symptômes physiques du stress](/symptomes-physiques-du-stress/). Et pour le coup de barre de l'après-midi, l'article [sieste : combien de temps](/sieste-combien-de-temps/) donne les durées et les heures qui aident sans gâcher la nuit.
 
 ## Sources
 1. [Mental fatigue: costs and benefits — Brain Research Reviews (Boksem et Tops, université de Tilburg), 2008](https://pubmed.ncbi.nlm.nih.gov/18652844/)

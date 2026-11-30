@@ -1739,3 +1739,27 @@ n'étaient qu'une ligne de tableau dans « Charge mentale » et « Cortisol horm
   14 jours, aucune épingle reliée sans `description_article` ; YAML valide. `verifier_banque.py` : 0 doublon.
 - **Sujets** : 2 ajoutés d'après les suggestions Google du 15/11 (n° 31 « sursaut endormissement », n° 32 « fourmillements stress
   angoisse ») : 11 sujets restent « à écrire ».
+
+### 01/12/2026 — Article « Sieste : combien de temps pour récupérer ? » (à la demande de l'utilisateur)
+
+- **Contexte** : aucun article depuis le 24/11 (créneaux du 25, 27 et 30/11 sans publication). L'utilisateur a demandé
+  d'écrire et publier le suivant : sujet n° 22 de `articles-a-ecrire.md`.
+- **Article** : `/sieste-combien-de-temps/`, mot-clé « sieste combien de temps » (suggestions Google du 01/12), guide sommeil.
+  11 sources vérifiées dans PubMed ou sur la source officielle : Brooks et Lack 2006 (Flinders), Dutheil et al. 2021
+  (CHU Clermont-Ferrand), Leong, Lo et Chee 2022 (Singapour), Rosekind et al. 1995 (NASA Ames, résumé sans chiffres : aucun
+  chiffre dans le résumé), Häusler et al. 2019 (CHUV), Yamada et al. 2016 (Tokyo), Inserm, INSV, INRS, NHS (insomnie,
+  apnée). Le café avant la sieste et l'inertie renvoient à « Réveil fatigué le matin ». Contrôle de style : OK.
+- **Photo** : `fonds/pexels-6753226.jpg` (Pavel Danilyuk / Pexels), jamais publiée, retirée de la rotation Pinterest
+  (`fonds_themes.json`) et réservée au site (`photos_utilisees_hors_historique.json`, `photos_sources.json`). Les
+  photos Unsplash n'ont pas pu être téléchargées (images.unsplash.com refusé par le réseau de la session).
+- **Liens internes** : depuis « Réveil à 4 h », « Réveil fatigué le matin », « Fatigue nerveuse » et la page thème
+  « Mieux dormir » ; `mots-cles.md` complété.
+- **Vérifications** : titre 42 caractères, description 150, uniques sur 56 pages ; 0 lien interne cassé ; validateur Nu
+  (version de html5validator) : seulement `fetchpriority` et `span` dans `summary`, déjà présents sur toutes les pages
+  et valides en HTML actuel ; axe-core 0 violation en clair et en sombre (article, page thème, 3 articles reliés) ;
+  320 px sans débordement. Publié (gh-pages), page en ligne vérifiée (200, bon titre, crédit photo). IndexNow non confirmé (envoi GET par Firecrawl en échec,
+  réseau de la session et Composio bloqués) : demander l'indexation dans la Search Console.
+- **Épingles** : `ARTICLES_SITE` complété (harnais : bon lien sans guide, avec guide et 20 liens d'articles, aucun lien
+  sans `description_article` ; YAML valide). Aucune épingle non publiée ne traite vraiment de la sieste : aucune reliée.
+  `verifier_banque.py` : 0 doublon. Remarque : « dire-non-sans-culpabiliser » (24/11) n'est pas dans `ARTICLES_SITE`.
+

@@ -114,7 +114,7 @@ Pas forcément, mais ça mérite d'être noté. Si le mal de tête revient souve
 Pas d'après l'étude de Stockholm : trente minutes de réveils répétés n'abîmaient ni les performances, ni l'humeur des personnes qui en avaient l'habitude [8].
 
 ### Est-ce que le café du matin aide ?
-Les études sur la caféine contre l'inertie du sommeil portent surtout sur un café pris juste avant une courte sieste, pas sur le café du matin [2]. Il n'y a donc pas de réponse solide pour le réveil du matin.
+Les études sur la caféine contre l'inertie du sommeil portent surtout sur un café pris juste avant une courte sieste, pas sur le café du matin [2]. Il n'y a donc pas de réponse solide pour le réveil du matin. Pour la sieste elle-même, l'article [sieste : combien de temps pour récupérer](/sieste-combien-de-temps/) donne les durées étudiées.
 
 ### Je me réveille fatigué et angoissé : est-ce lié ?
 Ça peut l'être. Les difficultés à se réveiller sont plus fréquentes quand l'humeur est touchée [1]. Si c'est l'angoisse qui domine dès l'ouverture des yeux, l'article sur l'[angoisse le matin](/angoisse-le-matin/) t'aidera à faire le point.

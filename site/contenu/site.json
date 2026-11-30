@@ -260,6 +260,12 @@
    "image": "pexels-34873689.jpg",
    "alt": "Femme pensive près d'une fenêtre, dans une lumière douce",
    "credit": "Photo : Pexels"
+  },
+  "sieste-combien-de-temps": {
+   "categorie": "sommeil",
+   "image": "pexels-6753226.jpg",
+   "alt": "Femme allongée sur un canapé sous une couette, les yeux fermés, une tasse de thé posée à côté d'elle",
+   "credit": "Photo : Pavel Danilyuk / Pexels"
   }
  },
  "formation": {
@@ -391,6 +397,10 @@
     [
      "Tu te réveilles fatigué(e), même après une nuit complète",
      "reveil-fatigue-le-matin"
+    ],
+    [
+     "Tu ne sais pas combien de temps dormir pour une sieste réparatrice",
+     "sieste-combien-de-temps"
     ],
     [
      "Ton téléphone te suit jusqu'au lit",
