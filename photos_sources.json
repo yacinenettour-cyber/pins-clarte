@@ -9181,7 +9181,7 @@
   "url": "https://images.unsplash.com/photo-1575184560884-5f3ece6e636c?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 934,
-  "statut": "à trier"
+  "statut": "refusée (06/12/2026) : scène de bar, silhouettes de clients et rangées de bouteilles, moins en lien avec un verre bu à la maison le soir"
  },
  "unsplash-SRAk_Iy9bFQ.jpg": {
   "theme": "sommeil",
@@ -9193,7 +9193,7 @@
   "url": "https://images.unsplash.com/photo-1640703607347-a5cefc15c86b?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 933,
-  "statut": "à trier"
+  "statut": "refusée (06/12/2026) : bord de verre vide sur fond de lumières floues, trop abstrait pour illustrer l'alcool"
  },
  "unsplash-Jb3yjsPQ0sI.jpg": {
   "theme": "sommeil",
@@ -9205,7 +9205,7 @@
   "url": "https://images.unsplash.com/photo-1587437430404-61c2024738b6?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 933,
-  "statut": "à trier"
+  "statut": "refusée (06/12/2026) : verre d'alcool ambré en gros plan, moins parlant que la candidate retenue (bouteille et verre de vin dans un salon)"
  },
  "unsplash-hrAGI2Pbdko.jpg": {
   "theme": "sommeil",
@@ -9217,7 +9217,8 @@
   "url": "https://images.unsplash.com/photo-1761623760432-0cb7888ee20d?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 934,
-  "statut": "à trier"
+  "statut": "fonds/unsplash-hrAGI2Pbdko.jpg : article « alcool-et-sommeil » du site (06/12/2026), réservée au site ; empreinte 16×16 comparée à 643 images, la plus proche à 85/256 (photos existantes)",
+  "fichier": "fonds/unsplash-hrAGI2Pbdko.jpg"
  },
  "unsplash-rfk18gVUyrk.jpg": {
   "theme": "stress",

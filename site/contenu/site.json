@@ -266,6 +266,12 @@
    "image": "pexels-6753226.jpg",
    "alt": "Femme allongée sur un canapé sous une couette, les yeux fermés, une tasse de thé posée à côté d'elle",
    "credit": "Photo : Pavel Danilyuk / Pexels"
+  },
+  "alcool-et-sommeil": {
+   "categorie": "sommeil",
+   "image": "unsplash-hrAGI2Pbdko.jpg",
+   "alt": "Bouteille de vin et verre de vin rouge posés sur une table basse, devant un canapé, en fin de journée",
+   "credit": "Photo : Ryan H. / Unsplash"
   }
  },
  "formation": {
@@ -401,6 +407,10 @@
     [
      "Tu ne sais pas combien de temps dormir pour une sieste réparatrice",
      "sieste-combien-de-temps"
+    ],
+    [
+     "Tu dors moins bien les soirs où tu as bu un verre",
+     "alcool-et-sommeil"
     ],
     [
      "Ton téléphone te suit jusqu'au lit",

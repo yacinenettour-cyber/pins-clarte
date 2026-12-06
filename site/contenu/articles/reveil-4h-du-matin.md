@@ -49,7 +49,7 @@ En cas de stress, d'après l'Institut national du sommeil et de la vigilance (IN
 
 ### L'alcool du soir se paie en fin de nuit
 
-L'alcool est trompeur. Il aide souvent à s'endormir, mais à doses élevées, il peut perturber la seconde moitié de la nuit, et son effet sédatif s'émousse vite avec l'habitude [5]. C'est ce que conclut une revue du centre des troubles du sommeil de l'hôpital Henry Ford de Détroit, publiée en 2001 dans la revue de l'Institut national américain sur l'abus d'alcool et l'alcoolisme [5]. L'INSV conseille d'ailleurs d'éviter l'alcool au dîner [3]. Le café et l'alcool sont aussi détaillés dans l'article sur l'[alimentation anti-stress](/alimentation-anti-stress/).
+L'alcool est trompeur. Il aide souvent à s'endormir, mais à doses élevées, il peut perturber la seconde moitié de la nuit, et son effet sédatif s'émousse vite avec l'habitude [5]. C'est ce que conclut une revue du centre des troubles du sommeil de l'hôpital Henry Ford de Détroit, publiée en 2001 dans la revue de l'Institut national américain sur l'abus d'alcool et l'alcoolisme [5]. L'INSV conseille d'ailleurs d'éviter l'alcool au dîner [3]. Le café et l'alcool sont aussi détaillés dans l'article sur l'[alimentation anti-stress](/alimentation-anti-stress/), et ce que le verre du soir change à chaque étape de la nuit, dans celui sur [l'alcool et le sommeil](/alcool-et-sommeil/).
 
 ### La lumière envoie un signal d'éveil
 

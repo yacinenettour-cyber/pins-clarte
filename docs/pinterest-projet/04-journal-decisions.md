@@ -1763,3 +1763,35 @@ n'étaient qu'une ligne de tableau dans « Charge mentale » et « Cortisol horm
   sans `description_article` ; YAML valide). Aucune épingle non publiée ne traite vraiment de la sieste : aucune reliée.
   `verifier_banque.py` : 0 doublon. Remarque : « dire-non-sans-culpabiliser » (24/11) n'est pas dans `ARTICLES_SITE`.
 
+
+### 06/12/2026 — Article « Alcool et sommeil » (rattrapage du créneau du mercredi 02/12)
+
+- **Contexte** : aucun article depuis le 01/12 (`git log origin/main -- site/contenu/articles`) ; créneaux manqués : 02/12, 03/12 et 06/12.
+  Tâche planifiée : 2 articles au plus, le plus ancien d'abord. Sujet n° 23 de `articles-a-ecrire.md`.
+- **Article** : `/alcool-et-sommeil/`, mot-clé « alcool et sommeil » (suggestions Google du 06/12 lues par Firecrawl : « alcool et
+  sommeil profond, sevrage alcool et sommeil, arrêt alcool et sommeil, alcool et apnée du sommeil, alcool sommeil agité »), guide sommeil
+  avec pont honnête (« ne parle pas d'alcool »). 13 sources : 6 études vérifiées dans PubMed (efetch par Firecrawl, résumés et affiliations) :
+  Ebrahim 2013 (London Sleep Centre ; l'article en devient le « propriétaire », les trois mentions courtes y renvoient), Landolt 1996
+  (Institut de pharmacologie, Université de Zurich), Pietilä 2018 (Université de technologie de Tampere ; conflit d'intérêts Firstbeat
+  dit dans le texte), Roehrs et Roth 2018 (Henry Ford, Détroit), Simou 2018 (Nottingham ; biais de publication dit), Drummond 1998
+  (UC San Diego ; effectifs 29 → 4 dits). Pages lues : Santé publique France (repères, mise à jour du 26/01/2026), Alcool Info Service
+  (sevrage, « Nous appeler » : 0 980 980 930, 2 réponses aux internautes), NHS (insomnie, apnée). Horaires d'Alcool Info Service
+  contradictoires entre ses pages (8 h-23 h ou 8 h-2 h) : seuls « 7 jours sur 7, anonyme, non surtaxé » sont écrits. Prudence sevrage
+  dès « L'essentiel » (jamais d'arrêt brutal sans médecin en cas de forte consommation, delirium tremens = 15/112).
+- **Code** : `TYPES_SOURCES` de `construire.py` complété (santepubliquefrance.fr et alcool-info-service.fr = sources officielles ; sans
+  cela, le bandeau annonçait « 11 publications scientifiques »).
+- **Style** : `controle_style_article.py` : 1re passe « phrase de 56 mots », corrigée ; puis OK, 0 alerte ; relecture à la main (affirmations
+  resserrées sur les résumés : « un ou deux verres » → « une petite quantité », biais de publication sans interprétation, colonne
+  « Ce que tu remarques » du tableau sans affirmation non sourcée).
+- **Photo** : `fonds/unsplash-hrAGI2Pbdko.jpg` (Ryan H., Unsplash, gratuite) : bouteille sans étiquette et verre de vin rouge sur une
+  table basse de salon. 4 candidates importées par `photos.yml`, 3 refusées (motifs dans `photos_sources.json`). Empreinte 16×16 comparée
+  à 643 images : la plus proche à 85/256. Réservée au site, hors `fonds_themes.json`.
+- **Liens** : depuis « Réveil à 4 h », « Sommeil léger », « Réveil fatigué le matin » et la page thème « Mieux dormir » ; l'article renvoie
+  vers ces trois articles, « Déconnecter du travail », « À quelle heure arrêter le café » et les ressources d'urgence.
+- **Vérifications** : titre 47 caractères, description 142, uniques sur 57 pages ; 0 lien interne cassé ; validateur Nu (html5validator) :
+  seulement `fetchpriority` et `span` dans `summary`, déjà connus ; axe-core 0 violation en clair et en sombre (5 pages) ; 320 px sans
+  débordement. Publié (gh-pages), page en ligne vérifiée (200, titre, image de partage, plan du site). **IndexNow non envoyé** (réseau de la
+  session et atelier Composio refusés, GET par Firecrawl en échec) : demander l'indexation dans la Search Console.
+- **Épingles** : « Alcool pour décompresser : 3 raisons d'y repenser » (non publiée, thème alimentation inchangé) reliée à l'article
+  (`description_article` 487 caractères, corps 397, fin unique) ; `ARTICLES_SITE` complété ; harnais : bon lien sans guide, avec guide, avec
+  20 liens d'articles sur 14 jours, aucun lien sans `description_article` ; YAML valide. `verifier_banque.py` : 0 doublon.
