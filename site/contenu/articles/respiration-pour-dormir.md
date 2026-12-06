@@ -143,7 +143,7 @@ La mieux étudiée, c'est la respiration lente, autour de 6 respirations par min
 Inspire par le nez en comptant jusqu'à 4, retiens ton souffle jusqu'à 7, puis expire par la bouche jusqu'à 8. Dans l'étude de l'Université Burapha, les participants étaient allongés et enchaînaient 6 cycles, 3 fois, avec 1 minute de respiration normale entre chaque série [4].
 
 ### La respiration 4-7-8 fait-elle vraiment dormir en une minute ?
-Aucune étude ne l'a montré. Elle fait baisser le rythme du cœur et la tension juste après l'exercice [4], et chez des patients atteints d'acouphènes, une étude a vu le sommeil s'améliorer après 6 semaines de pratique [5].
+Aucune étude ne l'a montré. Elle fait baisser le rythme du cœur et la tension juste après l'exercice [4], et chez des patients atteints d'acouphènes, une étude a vu le sommeil s'améliorer après 6 semaines de pratique [5]. Le lien entre ces sifflements et le stress est détaillé dans l'article [acouphènes et stress](/acouphenes-stress/).
 
 ### Combien de temps faut-il respirer lentement pour s'endormir ?
 Dans l'étude taïwanaise, les participants respiraient lentement pendant 20 minutes avant d'aller dormir [1]. Pour commencer à te calmer, quelques minutes suffisent déjà. Nos [audios de respiration guidée](/respiration-guidee/) durent 3, 5 ou 10 minutes.

@@ -272,6 +272,12 @@
    "image": "unsplash-hrAGI2Pbdko.jpg",
    "alt": "Bouteille de vin et verre de vin rouge posés sur une table basse, devant un canapé, en fin de journée",
    "credit": "Photo : Ryan H. / Unsplash"
+  },
+  "acouphenes-stress": {
+   "categorie": "stress",
+   "image": "unsplash-XwDxWy1hljs.jpg",
+   "alt": "Femme vue de dos, cheveux bruns, la main posée contre l'oreille, face à un paysage de verdure flou",
+   "credit": "Photo : Fiqih Alfarish / Unsplash"
   }
  },
  "formation": {
@@ -469,6 +475,10 @@
     [
      "Tu serres les dents ou ta mâchoire se crispe quand tu es stressé(e)",
      "machoire-serree-stress"
+    ],
+    [
+     "Un sifflement dans l'oreille s'installe quand tu es stressé(e)",
+     "acouphenes-stress"
     ],
     [
      "Tu veux comprendre le lien entre cortisol et sommeil",

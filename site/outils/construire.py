@@ -136,6 +136,7 @@ TYPES_SOURCES = [
     ("nhs.uk", "officiel", "NHS, service de santé publique britannique"),
     ("nhsinform.scot", "officiel", "NHS Inform, service d'information en santé de l'Écosse"),
     ("santepubliquefrance.fr", "officiel", "Santé publique France, agence nationale de santé publique"),
+    ("nice.org.uk", "officiel", "NICE, institut national britannique pour l'excellence en santé"),
     ("alcool-info-service.fr", "officiel", "Alcool Info Service, service public d'aide à distance (Santé publique France)"),
     ("mind.org.uk", "information", "Mind, association britannique de santé mentale"),
     ("institut-sommeil-vigilance.org", "reference", "Institut national du sommeil et de la vigilance"),

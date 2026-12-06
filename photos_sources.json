@@ -9230,7 +9230,7 @@
   "url": "https://images.unsplash.com/photo-1535287163686-bcb9edd679ac?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 928,
-  "statut": "à trier"
+  "statut": "refusée (06/12/2026) : portrait de mode en studio, maquillage marqué, épaules et cou nus, ton trop glamour pour un article santé"
  },
  "unsplash-XwDxWy1hljs.jpg": {
   "theme": "stress",
@@ -9242,6 +9242,7 @@
   "url": "https://images.unsplash.com/photo-1709691929050-18c30d739ced?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 933,
-  "statut": "à trier"
+  "statut": "fonds/unsplash-XwDxWy1hljs.jpg : article « acouphenes-stress » du site (06/12/2026), réservée au site ; empreinte 16×16 comparée à 931 images, la plus proche à 88/256 (photos existantes)",
+  "fichier": "fonds/unsplash-XwDxWy1hljs.jpg"
  }
 }

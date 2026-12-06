@@ -1795,3 +1795,35 @@ n'étaient qu'une ligne de tableau dans « Charge mentale » et « Cortisol horm
 - **Épingles** : « Alcool pour décompresser : 3 raisons d'y repenser » (non publiée, thème alimentation inchangé) reliée à l'article
   (`description_article` 487 caractères, corps 397, fin unique) ; `ARTICLES_SITE` complété ; harnais : bon lien sans guide, avec guide, avec
   20 liens d'articles sur 14 jours, aucun lien sans `description_article` ; YAML valide. `verifier_banque.py` : 0 doublon.
+
+### 06/12/2026 — Article « Acouphènes et stress » (rattrapage du créneau du jeudi 03/12)
+
+- **Article** : `/acouphenes-stress/` (thème Stress et système nerveux), mot-clé « acouphènes stress » (suggestions Google du 06/12 : « acouphènes
+  stress symptômes, fatigue, dépression, disparu, traitement, angoisse », « acouphène anxiété »), guide sommeil avec pont honnête (« Il ne
+  traite pas les acouphènes »). Signes d'alerte dès « L'essentiel » et l'introduction : acouphène brutal, pulsatile, avec baisse d'audition,
+  vertiges, faiblesse du visage ou après un choc = consulter sans attendre (Ameli, NHS) ; baisse d'audition en quelques jours = examen dans
+  les 24 h et acouphène qui persiste d'un seul côté = médecin puis ORL (recommandation NICE NG155, lue sur nice.org.uk) ; 3114 et Surdités
+  Info Service (0 805 800 808, lu sur ameli.fr).
+- **Sources** (11) : études vérifiées dans PubMed (résumés et affiliations) : Hasson 2011 (Institut Karolinska), Pattyn 2016 (Université
+  d'Anvers), Crönlein 2016 (Université de Ratisbonne), Fuller 2020 (Cochrane, premier auteur à l'Université de Maastricht), Jarach 2022
+  (Institut Mario Negri, Milan) ; Kirazli 2026 seulement résumé (étude « propriété » de « Respiration pour dormir »). Hébert, Canlon et Hasson
+  2012 écarté : ni résumé ni affiliation dans PubMed. Pages lues : Ameli (3 pages des 29-30/07/2026), NHS (revue du 12/01/2024), NICE NG155.
+  `TYPES_SOURCES` : nice.org.uk ajouté comme source officielle.
+- **Style** : `controle_style_article.py` : OK, 0 alerte dès la 1re passe ; relecture à la main (affirmations resserrées sur les sources :
+  « effet modéré » → « preuves de qualité faible à moyenne », fond sonore « à faible volume » sans exemple non sourcé, habituation attribuée
+  aux personnes et non « au cerveau », phrase non sourcée sur le stress et l'habituation retirée).
+- **Photo** : `fonds/unsplash-XwDxWy1hljs.jpg` (Fiqih Alfarish, Unsplash, gratuite) : femme de dos, la main contre l'oreille, en plein air.
+  1 autre candidate refusée (portrait de mode trop glamour). Empreinte comparée à 931 images : la plus proche à 88/256. Réservée au site.
+- **Liens** : depuis « Symptômes physiques du stress » (autres signes), « Respiration pour dormir » (question sur la 4-7-8 et les
+  acouphènes) et la page thème « Stress et système nerveux » ; l'article renvoie vers ces deux articles, « Sommeil léger », « Calmer son
+  système nerveux » et les ressources d'urgence. Les alertes de style déjà connues de ces deux articles (liste des 8 à reprendre) sont
+  inchangées, vérifié sur la version de `origin/main`.
+- **Vérifications** : titre 54 caractères, description 152, uniques sur 58 pages ; 0 lien interne cassé ; Nu : seulement `fetchpriority` et
+  `span` dans `summary` ; axe-core 0 violation en clair et en sombre (4 pages) ; 320 px sans débordement. Publié, page en ligne vérifiée
+  (200, titre, image de partage). IndexNow toujours impossible depuis la session : à demander dans la Search Console.
+- **Épingles** : aucune épingle non publiée ne parlait d'acouphènes ; 1 écrite : « Acouphènes et stress : 4 gestes quand ça siffle »
+  (47 caractères, thème systemenerveux, 4 points courts dans la fourchette de la banque, `description` 486 et `description_article` 481
+  caractères, corps 406 et 401, fins uniques, signes d'alerte dans le texte). `ARTICLES_SITE` complété ; harnais : bon lien sans guide, avec
+  guide, avec 20 liens d'articles, aucun lien sans `description_article` ; YAML valide. `verifier_banque.py` : 0 doublon (311 titres).
+- **Sujets** : n° 23 et 24 faits ; 2 ajoutés d'après les suggestions Google du 06/12 (n° 33 « sueurs nocturnes stress », n° 34 « plantes pour
+  dormir efficace ») : 10 sujets restent « à écrire ». Il reste 1 créneau de retard (dimanche 06/12).
