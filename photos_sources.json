@@ -9170,5 +9170,77 @@
   "largeur": 1400,
   "hauteur": 787,
   "statut": "refusée (15/11/2026) : visage coupé, seules des lunettes en main, sujet peu lisible"
+ },
+ "unsplash-4z8tZkOHZT8.jpg": {
+  "theme": "sommeil",
+  "description": "verre de vin presque vide sur une table, lumière tamisée (candidate pour l'article « alcool-et-sommeil » du site, 06/12/2026)",
+  "source": "Unsplash",
+  "page": "https://unsplash.com/photos/4z8tZkOHZT8",
+  "photographe": "Aleksandr Popov",
+  "licence": "Licence Unsplash : usage gratuit, commercial autorisé, attribution facultative",
+  "url": "https://images.unsplash.com/photo-1575184560884-5f3ece6e636c?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
+  "largeur": 1400,
+  "hauteur": 934,
+  "statut": "à trier"
+ },
+ "unsplash-SRAk_Iy9bFQ.jpg": {
+  "theme": "sommeil",
+  "description": "verre de vin en gros plan, bougies floues au fond (candidate pour l'article « alcool-et-sommeil » du site, 06/12/2026)",
+  "source": "Unsplash",
+  "page": "https://unsplash.com/photos/SRAk_Iy9bFQ",
+  "photographe": "Leandros Papakarmezis",
+  "licence": "Licence Unsplash : usage gratuit, commercial autorisé, attribution facultative",
+  "url": "https://images.unsplash.com/photo-1640703607347-a5cefc15c86b?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
+  "largeur": 1400,
+  "hauteur": 933,
+  "statut": "à trier"
+ },
+ "unsplash-Jb3yjsPQ0sI.jpg": {
+  "theme": "sommeil",
+  "description": "verre d'alcool ambré sur fond sombre (candidate pour l'article « alcool-et-sommeil » du site, 06/12/2026)",
+  "source": "Unsplash",
+  "page": "https://unsplash.com/photos/Jb3yjsPQ0sI",
+  "photographe": "Giorgio Trovato",
+  "licence": "Licence Unsplash : usage gratuit, commercial autorisé, attribution facultative",
+  "url": "https://images.unsplash.com/photo-1587437430404-61c2024738b6?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
+  "largeur": 1400,
+  "hauteur": 933,
+  "statut": "à trier"
+ },
+ "unsplash-hrAGI2Pbdko.jpg": {
+  "theme": "sommeil",
+  "description": "bouteille de vin et verre sur une table (candidate pour l'article « alcool-et-sommeil » du site, 06/12/2026)",
+  "source": "Unsplash",
+  "page": "https://unsplash.com/photos/hrAGI2Pbdko",
+  "photographe": "Ryan H.",
+  "licence": "Licence Unsplash : usage gratuit, commercial autorisé, attribution facultative",
+  "url": "https://images.unsplash.com/photo-1761623760432-0cb7888ee20d?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
+  "largeur": 1400,
+  "hauteur": 934,
+  "statut": "à trier"
+ },
+ "unsplash-rfk18gVUyrk.jpg": {
+  "theme": "stress",
+  "description": "femme en noir et blanc, la main sur l'oreille (candidate pour l'article sur les acouphènes du site, 06/12/2026)",
+  "source": "Unsplash",
+  "page": "https://unsplash.com/photos/rfk18gVUyrk",
+  "photographe": "Alexander Krivitskiy",
+  "licence": "Licence Unsplash : usage gratuit, commercial autorisé, attribution facultative",
+  "url": "https://images.unsplash.com/photo-1535287163686-bcb9edd679ac?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
+  "largeur": 1400,
+  "hauteur": 928,
+  "statut": "à trier"
+ },
+ "unsplash-XwDxWy1hljs.jpg": {
+  "theme": "stress",
+  "description": "femme, la main contre le visage (candidate pour l'article sur les acouphènes du site, 06/12/2026)",
+  "source": "Unsplash",
+  "page": "https://unsplash.com/photos/XwDxWy1hljs",
+  "photographe": "Fiqih Alfarish",
+  "licence": "Licence Unsplash : usage gratuit, commercial autorisé, attribution facultative",
+  "url": "https://images.unsplash.com/photo-1709691929050-18c30d739ced?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
+  "largeur": 1400,
+  "hauteur": 933,
+  "statut": "à trier"
  }
 }
