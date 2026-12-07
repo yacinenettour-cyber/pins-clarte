@@ -278,6 +278,12 @@
    "image": "unsplash-XwDxWy1hljs.jpg",
    "alt": "Femme vue de dos, cheveux bruns, la main posée contre l'oreille, face à un paysage de verdure flou",
    "credit": "Photo : Fiqih Alfarish / Unsplash"
+  },
+  "sport-et-anxiete": {
+   "categorie": "stress",
+   "image": "unsplash-41_DPu48hK8.jpg",
+   "alt": "Personne vue de dos qui marche seule sur une large allée de parc, entre des pelouses et de grands arbres au printemps",
+   "credit": "Photo : Onur Kurt / Unsplash"
   }
  },
  "formation": {
@@ -491,6 +497,10 @@
     [
      "Tu veux te calmer vite quand la pression monte",
      "calmer-son-systeme-nerveux"
+    ],
+    [
+     "Tu te demandes quel sport aide vraiment contre l'anxiété",
+     "sport-et-anxiete"
     ],
     [
      "Tu veux une respiration simple pour te poser en pleine journée",

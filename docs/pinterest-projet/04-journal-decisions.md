@@ -1827,3 +1827,43 @@ n'étaient qu'une ligne de tableau dans « Charge mentale » et « Cortisol horm
   guide, avec 20 liens d'articles, aucun lien sans `description_article` ; YAML valide. `verifier_banque.py` : 0 doublon (311 titres).
 - **Sujets** : n° 23 et 24 faits ; 2 ajoutés d'après les suggestions Google du 06/12 (n° 33 « sueurs nocturnes stress », n° 34 « plantes pour
   dormir efficace ») : 10 sujets restent « à écrire ». Il reste 1 créneau de retard (dimanche 06/12).
+
+### 07/12/2026 — Article « Sport et anxiété » (rattrapage du créneau du dimanche 06/12)
+
+- **Article** : `/sport-et-anxiete/` (thème Stress et système nerveux), mot-clé « sport et anxiété » (suggestions Google du 07/12 lues par Firecrawl :
+  « sport et anxiété généralisée, sport anti stress, sport contre anxiété, quel sport contre l'anxiété, meilleur sport contre l'anxiété, exercice
+  physique contre l'anxiété, le sport diminue l'anxiété, activité physique stress ») ; aucun article ne vise ces recherches (« Calmer son système
+  nerveux » et « Baisser son cortisol naturellement » n'en disent qu'un paragraphe et renvoient désormais ici). Angle : est-ce que ça marche, quel
+  sport (tableau comparatif), quelle intensité, combien de minutes, la peur du cœur qui s'emballe, sport le soir et sommeil, sport ou thérapie ;
+  guide sommeil avec pont honnête (« Il ne parle pas de sport »).
+- **Sources** (16) : études vérifiées une par une dans PubMed (efetch par Firecrawl, résumés et affiliations) : Aylett 2018 (premier auteur
+  médecin généraliste à Thaxted, coauteurs Université de Manchester), Henriksson 2022 (Université de Göteborg ; mesures déclarées par les patients,
+  dit dans le texte), Plag 2020 (Charité, Berlin ; 33 patients, dit), Simon 2021 (Université de New York ; un auteur instructeur de yoga kundalini,
+  dit dans le texte), Schuch 2019 (Université fédérale de Santa Maria ; étude d'observation, dit), Smits 2008 (Université méthodiste du Sud,
+  Dallas), Stutz 2019 (EPF Zurich), Kredlow 2015 (Université de Boston). Singh 2023 et Hill 2008 seulement résumés en une phrase (propriétés de
+  « Calmer son système nerveux » et « Baisser son cortisol naturellement »). Smits 2009 (épreuve au CO2) écarté : participants sans trouble anxieux.
+  Pages lues : OMS (aide-mémoire du 04/11/2026), Ameli (traitement des troubles anxieux du 23/04/2025, activité physique du 26/08/2026,
+  prescription d'activité physique adaptée du 20/02/2026 : non remboursée, Maisons Sport-Santé avec ou sans ordonnance), NHS (trouble anxieux
+  généralisé, revu le 22/10/2024), ministère des Sports (10 réflexes : douleur, essoufflement, palpitations ou malaise à l'effort = médecin).
+  `TYPES_SOURCES` : sports.gouv.fr ajouté comme source officielle (bandeau « 16 sources : 6 sources officielles, 10 publications scientifiques »).
+- **Style** : `controle_style_article.py` : OK, 0 alerte dès la 1re passe ; relecture à la main (affirmations resserrées sur les résumés : hausse
+  du cortisol sans précision de moment, « qualité du sommeil » sans « ressentie », « Le bénéfice ne différait pas nettement », exemple « parler
+  mais pas chanter » retiré faute de source, palpitations rattachées au NHS ; « Et si c'était une crise ? » remplacé, formule « Prenons un exemple »
+  déjà prise par « Acouphènes et stress » changée).
+- **Photo** : `fonds/unsplash-41_DPu48hK8.jpg` (Onur Kurt, Unsplash, gratuite) : personne de dos qui marche seule sur une allée de parc. 3 candidates
+  importées par `photos.yml` ; 2 refusées (photo de mode trop glamour ; femme immobile sans activité), motifs dans `photos_sources.json`. Empreinte
+  16×16 comparée à 875 images : la plus proche à 58/256 (portrait sans rapport, vérifié à l'œil). Réservée au site, hors `fonds_themes.json`.
+- **Liens** : depuis « Calmer son système nerveux » (partie « Bouger »), « Baisser son cortisol naturellement » (partie activité physique) et la page
+  thème « Stress et système nerveux » ; l'article renvoie vers ces deux articles, « Palpitations et stress », « Routine du soir anti-stress », le test
+  GAD-7 et les ressources d'urgence. Les deux articles retouchés restent OK au contrôle de style.
+- **Vérifications** : titre 48 caractères, description 138, uniques sur 59 pages ; 0 lien interne cassé ; Nu (html5validator) : seulement
+  `fetchpriority` et `span` dans `summary`, déjà connus ; axe-core 0 violation en clair et en sombre (4 pages) ; 320 px sans débordement. Publié
+  (gh-pages), page en ligne vérifiée par Firecrawl (200, titre, image de partage 200). **IndexNow toujours impossible depuis la session** (réseau
+  refusé, Bing et api.indexnow.org en échec par Firecrawl) : demander l'indexation dans la Search Console.
+- **Épingles** : aucune épingle non publiée ne traitait vraiment le sujet (« Marche lente : 10 minutes pour apaiser ton corps » parle d'autre chose
+  et avance des affirmations que l'article ne soutient pas : non reliée) ; 1 écrite : « Sport et anxiété : 4 repères tirés des études » (45 caractères,
+  thème systemenerveux, 4 points courts, `description` 484 et `description_article` 467 caractères, corps 413 et 396, 8 hashtags, fins uniques,
+  signe d'alerte à l'effort dans le texte). `ARTICLES_SITE` complété ; harnais : bon lien sans guide, avec guide, avec 20 liens d'articles sur 14 jours,
+  aucun pin relié sans `description_article` ; YAML valide. `verifier_banque.py` : 0 doublon (312 titres).
+- **Sujets** : n° 25 fait ; 2 ajoutés d'après les suggestions Google du 07/12 (n° 35 « nuit blanche que faire le lendemain », n° 36 « jambes sans
+  repos stress ») : 11 sujets restent « à écrire ». Il reste 1 créneau à faire aujourd'hui (lundi 07/12).

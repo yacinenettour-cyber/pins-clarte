@@ -63,6 +63,8 @@ Pendant l'effort, ces hausses viennent en partie d'une stimulation de l'axe du s
 - **Les jours chargés ou tendus**, pense à la marche, au vélo tranquille, au yoga doux ou aux étirements.
 - **Les jours plus calmes**, tu peux garder tes séances soutenues, de préférence loin du coucher, car le sport pratiqué tard fait partie de ce qui perturbe l'endormissement [1].
 
+Tu bouges surtout pour apaiser ton anxiété ? Les essais qui comparent marche, fractionné et yoga sont passés en revue dans l'article sur le [sport et l'anxiété](/sport-et-anxiete/).
+
 ## Respiration lente, méditation : est-ce que ça marche vraiment ?
 
 Oui. Dans les essais cliniques, la relaxation, la méditation et la pleine conscience font partie des méthodes qui font le mieux baisser le cortisol [4]. En 2024, des chercheurs de l'Université de Leeds, au Royaume-Uni, ont regroupé 58 essais randomisés et 3 508 participants qui n'étaient pas des patients, dans une revue consacrée aux hormones et au psychisme. Les programmes de gestion du stress y faisaient mieux que les groupes de comparaison sur le cortisol, avec un effet moyen [4]. Pleine conscience, méditation et relaxation arrivaient en tête [4]. Et la durée du programme ne changeait rien à son efficacité [4]. Pas besoin d'une retraite de dix jours, donc. Pour commencer, la régularité suffit.
