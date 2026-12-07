@@ -9244,5 +9244,41 @@
   "hauteur": 933,
   "statut": "fonds/unsplash-XwDxWy1hljs.jpg : article « acouphenes-stress » du site (06/12/2026), réservée au site ; empreinte 16×16 comparée à 931 images, la plus proche à 88/256 (photos existantes)",
   "fichier": "fonds/unsplash-XwDxWy1hljs.jpg"
+ },
+ "unsplash-tsgAi3QEhxY.jpg": {
+  "theme": "stress",
+  "description": "femme qui court sur une allée de parc (candidate pour l'article « sport et anxiété » du site, 07/12/2026)",
+  "source": "Unsplash",
+  "page": "https://unsplash.com/photos/tsgAi3QEhxY",
+  "photographe": "Rashmi Kalburgie",
+  "licence": "Licence Unsplash : usage gratuit, commercial autorisé, attribution facultative",
+  "url": "https://images.unsplash.com/photo-1776897874928-51c99e566952?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
+  "largeur": 1400,
+  "hauteur": 1011,
+  "statut": "à trier"
+ },
+ "unsplash-XpKN3rOEyBs.jpg": {
+  "theme": "stress",
+  "description": "femme qui marche sur un chemin (candidate pour l'article « sport et anxiété » du site, 07/12/2026)",
+  "source": "Unsplash",
+  "page": "https://unsplash.com/photos/XpKN3rOEyBs",
+  "photographe": "Janesca",
+  "licence": "Licence Unsplash : usage gratuit, commercial autorisé, attribution facultative",
+  "url": "https://images.unsplash.com/photo-1664143050744-1a7c17d18131?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
+  "largeur": 1400,
+  "hauteur": 933,
+  "statut": "à trier"
+ },
+ "unsplash-41_DPu48hK8.jpg": {
+  "theme": "stress",
+  "description": "personne qui marche dans une allée bordée d'arbres (candidate pour l'article « sport et anxiété » du site, 07/12/2026)",
+  "source": "Unsplash",
+  "page": "https://unsplash.com/photos/41_DPu48hK8",
+  "photographe": "Onur Kurt",
+  "licence": "Licence Unsplash : usage gratuit, commercial autorisé, attribution facultative",
+  "url": "https://images.unsplash.com/photo-1778573065178-1fcb1ee301f6?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
+  "largeur": 1400,
+  "hauteur": 933,
+  "statut": "à trier"
  }
 }
