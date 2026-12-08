@@ -1904,3 +1904,44 @@ n'étaient qu'une ligne de tableau dans « Charge mentale » et « Cortisol horm
   `description` 478 et `description_article` 492 caractères, corps 398 et 412, 8 hashtags, fins uniques, signes d'alerte dans le texte ; anti-doublons :
   pas de doublon). `ARTICLES_SITE` complété ; harnais : bon lien sans guide, avec guide, avec 20 liens d'articles sur 14 jours, aucun pin relié sans
   `description_article` ; YAML valide. `verifier_banque.py` : 0 doublon (313 titres).
+
+### 08/12/2026 — Article « Boule dans la gorge et stress » (créneau du mardi 08/12)
+
+- **Article** : `/boule-dans-la-gorge-stress/` (thème Stress et système nerveux), mot-clé « boule dans la gorge stress » (suggestions Google du 08/12 lues
+  par Firecrawl : « boule dans la gorge stress durée, forum, traitement, médicament, que faire, homéopathie, boule dans la gorge angoisse, sensation boule
+  dans la gorge stress, thyroïde boule dans la gorge stress », « gorge serrée angoisse, stress, anxiété, que faire ») ; aucun article ne vise ces
+  recherches (« Boule au ventre » traite le ventre et y renvoie désormais). Angle : ce qu'est le globus, pourquoi le stress l'accentue, ce que disent
+  les études sur l'anxiété, tableau des repères (globus, reflux, nodule thyroïdien, douleur en avalant, voix enrouée, urgence respiratoire), durée,
+  gestes, traitements ; signes d'alerte dès « L'essentiel » et l'introduction (médecin si avaler est difficile ou douloureux, grosseur du cou, perte
+  de poids, voix enrouée ; 15/112 si grande difficulté à respirer ou à parler) ; guide sommeil avec pont honnête (« Il ne parle pas de la gorge »).
+- **Sources** (11) : études vérifiées une par une dans PubMed (efetch par Firecrawl, résumés et affiliations) : Järvenpää 2018 (Université d'Helsinki),
+  Aziz 2016 (critères de Rome IV, premier auteur à l'Université Queen Mary de Londres, coauteur au CHU de Bordeaux), Deary 1995 (Université d'Édimbourg ;
+  1 158 femmes, 6 %), Harris 1996 (Université d'Édimbourg ; 50 patients et 33 témoins), Gale 2009 (centre d'épidémiologie de l'Université de Southampton ;
+  4 240 anciens combattants, 6,4 % ; rapports de cotes présentés comme « environ 3,7 fois / 5 fois plus, selon le calcul des chercheurs »), Rowley 1995
+  (Royal Victoria Eye and Ear Hospital, Dublin ; 74 patients, 55 % sans symptôme, aucun cancer), Khalil 2003 (hôpital Derriford, Plymouth ; 36 patients,
+  « résultats initiaux » dit), Selleslagh 2014 (KU Leuven). Pages lues : NHS inform (globus, mise à jour du 24/06/2026 ; la page globus du NHS anglais
+  n'existe plus, 404), NHS (signes de la gorge et de la voix à faire vérifier, page du cancer du larynx revue le 01/09/2025, citée pour sa liste et son
+  rappel que ces signes ont souvent une autre cause), Ameli (nodule thyroïdien, 29/01/2025). Page Ameli du trouble panique lue mais non citée (elle ne
+  parle pas de la gorge).
+- **Style** : `controle_style_article.py` : OK, 0 alerte dès le 1er passage du script (un « Concrètement » repéré à la relecture et retiré juste avant).
+  Relecture à la main : KU Leuven et non « Université catholique de Louvain » (deux universités différentes), « coordonné par » remplacé par l'affiliation
+  du premier auteur, « épidémiologiste » remplacé par l'équipe, rapports de cotes non présentés comme des risques, colonnes du tableau ramenées aux
+  sources (reflux « après les repas » et voix « au-delà d'un rhume » retirés), « Rarement » retiré de la question sur la thyroïde, un exemple ordinaire
+  ajouté à la partie sur la durée.
+- **Photo** : `fonds/unsplash-1wslP7zREv8.jpg` (Estefania Cortes, Unsplash, gratuite) : bas du visage d'une femme, la main sur le cou. 3 autres
+  candidates refusées (pose de mode, portrait de studio, main sur la joue), motifs dans `photos_sources.json`. Empreinte 16×16 comparée à 794 images :
+  la plus proche à 50/256 (sans rapport, vérifié à l'œil). Réservée au site, hors `fonds_themes.json`. `photos_attente/` vidé des 7 candidates du jour.
+- **Liens** : depuis « Boule au ventre » (partie « Pour aller plus loin ») et la page thème « Stress et système nerveux » ; l'article renvoie vers
+  « Mâchoire serrée et stress », « Calmer son système nerveux », « Boule au ventre », « Symptômes physiques du stress », le test et les ressources
+  d'urgence. « Boule au ventre » reste OK au contrôle de style.
+- **Vérifications** : titre 56 caractères, description 151, uniques sur 61 pages ; 0 lien interne cassé ; Nu (html5validator) : seulement
+  `fetchpriority` et `span` dans `summary`, déjà connus ; axe-core 4.10 : 0 violation en clair et en sombre (3 pages) ; 320 px sans débordement. Publié
+  (gh-pages), page en ligne vérifiée par Firecrawl (200, titre, image de partage). IndexNow toujours impossible depuis la session : à demander dans la
+  Search Console.
+- **Épingles** : la seule épingle non publiée qui parle de gorge (« Stress : 3 gestes pour poser ta voix qui monte ») traite de la voix, pas du globus,
+  et avance des conseils que l'article ne soutient pas : non reliée. 1 écrite : « Boule dans la gorge et stress : 4 gestes qui aident » (51 caractères,
+  thème systemenerveux, 4 points courts, `description` 472 et `description_article` 489 caractères, corps 392 et 409, 8 hashtags, fins uniques, signes
+  d'alerte dans le texte ; anti-doublons : pas de doublon). `ARTICLES_SITE` complété ; harnais : bon lien sans guide, avec guide, avec 20 liens
+  d'articles sur 14 jours, aucun pin relié sans `description_article` ; YAML valide. `verifier_banque.py` : 0 doublon (314 titres).
+- **Sujets** : n° 26 et 27 faits ; 1 ajouté d'après les suggestions Google du 08/12 (n° 37 « anxiété anticipatoire » ; « nausée stress » écarté, trop
+  proche de « Boule au ventre ») : 10 sujets restent « à écrire ». Plus aucun créneau de retard après ces deux articles.

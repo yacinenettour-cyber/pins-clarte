@@ -9329,7 +9329,8 @@
   "url": "https://images.unsplash.com/photo-1611623755890-08e36f70da2a?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 939,
-  "statut": "à trier"
+  "statut": "fonds/unsplash-1wslP7zREv8.jpg : article « boule-dans-la-gorge-stress » du site (08/12/2026), réservée au site ; empreinte 16×16 comparée à 794 images, la plus proche à 50/256 (portrait d'homme la main sur le visage, sans rapport, vérifié à l'œil)",
+  "fichier": "fonds/unsplash-1wslP7zREv8.jpg"
  },
  "unsplash-u1mQm1Jh290.jpg": {
   "theme": "stress",
@@ -9341,7 +9342,7 @@
   "url": "https://images.unsplash.com/photo-1608119198174-455e5afff80c?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 933,
-  "statut": "à trier"
+  "statut": "refusée (08/12/2026) : pose de mode en plein air, maquillage appuyé, gorge pas au centre"
  },
  "unsplash-Jny6V7gL-u4.jpg": {
   "theme": "stress",
@@ -9353,7 +9354,7 @@
   "url": "https://images.unsplash.com/photo-1772958424380-a85cdcca7b42?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 933,
-  "statut": "à trier"
+  "statut": "refusée (08/12/2026) : portrait artistique en noir et blanc, pose de studio"
  },
  "unsplash-f27NPYkClig.jpg": {
   "theme": "stress",
@@ -9365,6 +9366,6 @@
   "url": "https://images.unsplash.com/photo-1737806797546-381ec7d0185b?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 933,
-  "statut": "à trier"
+  "statut": "refusée (08/12/2026) : main sur la joue plus que sur la gorge, sujet moins clair"
  }
 }

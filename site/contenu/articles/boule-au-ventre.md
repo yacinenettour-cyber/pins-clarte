@@ -139,7 +139,7 @@ Pas forcément. Le syndrome de l'intestin irritable est un trouble du fonctionne
 
 ## Pour aller plus loin
 
-Le reste du corps peut aussi réagir au stress, de la mâchoire à la poitrine. Notre article sur les [symptômes physiques du stress](/symptomes-physiques-du-stress/) passe chaque zone en revue, avec les signes qui doivent faire appeler le 15. Les autres articles du thème [stress et système nerveux](/stress-et-systeme-nerveux/) expliquent comment le corps se met en alerte et comment l'aider à redescendre.
+Le reste du corps peut aussi réagir au stress, de la mâchoire à la poitrine. Quand la boule remonte plutôt dans la gorge, avec cette impression de serrement en avalant sa salive, c'est le sujet de l'article sur la [boule dans la gorge et le stress](/boule-dans-la-gorge-stress/). Notre article sur les [symptômes physiques du stress](/symptomes-physiques-du-stress/) passe chaque zone en revue, avec les signes qui doivent faire appeler le 15. Les autres articles du thème [stress et système nerveux](/stress-et-systeme-nerveux/) expliquent comment le corps se met en alerte et comment l'aider à redescendre.
 
 Si ce stress te suit jusqu'au lit et que la boule au ventre t'empêche de t'endormir, le guide gratuit « Quand le cerveau refuse de dormir » propose une routine anti-rumination à faire au lit, des exercices pour calmer le mental le soir et un calendrier de 30 jours, sans matériel. Il ne traite pas les troubles digestifs. Si ton ventre t'inquiète, parles-en d'abord à ton médecin.
 

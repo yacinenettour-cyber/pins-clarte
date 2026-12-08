@@ -1,7 +1,7 @@
 {
  "/": {
   "date": "2026-12-08",
-  "empreinte": "52f2835f8a207d63"
+  "empreinte": "bb67564e4e9a21d9"
  },
  "/a-propos/": {
   "date": "2026-10-29",
@@ -16,8 +16,8 @@
   "empreinte": "2c8b8d118b335f15"
  },
  "/acouphenes-stress/": {
-  "date": "2026-12-06",
-  "empreinte": "2bd7f27fae0cea69"
+  "date": "2026-12-08",
+  "empreinte": "d2818e7f1748d874"
  },
  "/alcool-et-sommeil/": {
   "date": "2026-12-06",
@@ -37,19 +37,23 @@
  },
  "/articles/": {
   "date": "2026-12-08",
-  "empreinte": "b5340d3a46877afa"
+  "empreinte": "372bdc8709980009"
  },
  "/baisser-son-cortisol-naturellement/": {
   "date": "2026-12-07",
   "empreinte": "38e5e105f86fa914"
  },
  "/boule-au-ventre/": {
-  "date": "2026-12-06",
-  "empreinte": "bdba02ee1a8a66c4"
+  "date": "2026-12-08",
+  "empreinte": "ced082fcf1902d4d"
+ },
+ "/boule-dans-la-gorge-stress/": {
+  "date": "2026-12-08",
+  "empreinte": "f364ae1877fb4418"
  },
  "/calmer-son-systeme-nerveux/": {
-  "date": "2026-12-07",
-  "empreinte": "f7d1051e2a69842b"
+  "date": "2026-12-08",
+  "empreinte": "7772d3a168857b18"
  },
  "/charge-mentale-et-burn-out/": {
   "date": "2026-11-24",
@@ -92,8 +96,8 @@
   "empreinte": "202e6257988c252b"
  },
  "/gestion-des-emotions/": {
-  "date": "2026-12-06",
-  "empreinte": "8e8588eaf6e2e272"
+  "date": "2026-12-08",
+  "empreinte": "880fb69b9c64741f"
  },
  "/glossaire/": {
   "date": "2026-10-28",
@@ -104,8 +108,8 @@
   "empreinte": "a8f06bdfd5094180"
  },
  "/hypervigilance/": {
-  "date": "2026-12-06",
-  "empreinte": "0e7005cf988272b6"
+  "date": "2026-12-08",
+  "empreinte": "55e49dc198b63a66"
  },
  "/journal-humeur/": {
   "date": "2026-10-28",
@@ -116,8 +120,8 @@
   "empreinte": "22f4a2b02ae561a3"
  },
  "/machoire-serree-stress/": {
-  "date": "2026-12-06",
-  "empreinte": "c9f5d1f05c7082d0"
+  "date": "2026-12-08",
+  "empreinte": "195ba75d155d634b"
  },
  "/mentions-legales/": {
   "date": "2026-10-29",
@@ -132,16 +136,16 @@
   "empreinte": "a92af8c3a1176125"
  },
  "/nerf-vague/": {
-  "date": "2026-12-06",
-  "empreinte": "938cfb508405a947"
+  "date": "2026-12-08",
+  "empreinte": "99037b91dc3fe5ea"
  },
  "/palpitations-stress/": {
-  "date": "2026-12-06",
-  "empreinte": "0fc539559bccc89b"
+  "date": "2026-12-08",
+  "empreinte": "51b70572d80a5453"
  },
  "/pensees-intrusives/": {
-  "date": "2026-12-06",
-  "empreinte": "f1b2cf9eff0b7d78"
+  "date": "2026-12-08",
+  "empreinte": "2ccb6b0c8260b91f"
  },
  "/procrastination-anxiete/": {
   "date": "2026-11-24",
@@ -160,8 +164,8 @@
   "empreinte": "833638fea7cd2a56"
  },
  "/respiration-carree/": {
-  "date": "2026-12-06",
-  "empreinte": "fdc7568a7085706f"
+  "date": "2026-12-08",
+  "empreinte": "ecfdc3b3fa41fc28"
  },
  "/respiration-guidee/": {
   "date": "2026-10-29",
@@ -208,20 +212,20 @@
   "empreinte": "75fadfa73402a4df"
  },
  "/sport-et-anxiete/": {
-  "date": "2026-12-07",
-  "empreinte": "1159025057752ecc"
+  "date": "2026-12-08",
+  "empreinte": "1c71efba9292405b"
  },
  "/stress-et-systeme-nerveux/": {
   "date": "2026-12-08",
-  "empreinte": "5a252b7e7901a738"
+  "empreinte": "3147576649fb2903"
  },
  "/stress-trous-de-memoire/": {
-  "date": "2026-12-06",
-  "empreinte": "16522c8d95070370"
+  "date": "2026-12-08",
+  "empreinte": "65b98a3b27c2f4f4"
  },
  "/symptomes-physiques-du-stress/": {
   "date": "2026-12-08",
-  "empreinte": "1a3dd3a015bbec14"
+  "empreinte": "de8a20f3de8c9517"
  },
  "/test-stress-anxiete/": {
   "date": "2026-10-28",
@@ -229,7 +233,7 @@
  },
  "/vertiges-stress/": {
   "date": "2026-12-08",
-  "empreinte": "b3de3ec2ab7dc3ca"
+  "empreinte": "ead1d8a2a6dc3f26"
  },
  "/videos/": {
   "date": "2026-11-30",

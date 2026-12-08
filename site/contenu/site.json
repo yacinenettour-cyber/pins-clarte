@@ -290,6 +290,12 @@
    "image": "unsplash-roCfgvkBLVY.jpg",
    "alt": "Jeune homme aux yeux fermés, la main plaquée sur le visage, appuyé contre un mur blanc dans une pièce sombre",
    "credit": "Photo : Adrian Swancar / Unsplash"
+  },
+  "boule-dans-la-gorge-stress": {
+   "categorie": "stress",
+   "image": "unsplash-1wslP7zREv8.jpg",
+   "alt": "Bas du visage d'une femme dans la pénombre, la main posée sur le cou, en débardeur noir",
+   "credit": "Photo : Estefania Cortes / Unsplash"
   }
  },
  "formation": {
@@ -479,6 +485,10 @@
     [
      "Ton ventre se noue dès que tu stresses ou que tu angoisses",
      "boule-au-ventre"
+    ],
+    [
+     "Ta gorge se serre, comme une boule coincée quand tu stresses",
+     "boule-dans-la-gorge-stress"
     ],
     [
      "Ton cœur s'emballe quand tu es stressé(e)",
