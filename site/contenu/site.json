@@ -284,6 +284,12 @@
    "image": "unsplash-41_DPu48hK8.jpg",
    "alt": "Personne vue de dos qui marche seule sur une large allée de parc, entre des pelouses et de grands arbres au printemps",
    "credit": "Photo : Onur Kurt / Unsplash"
+  },
+  "vertiges-stress": {
+   "categorie": "stress",
+   "image": "unsplash-roCfgvkBLVY.jpg",
+   "alt": "Jeune homme aux yeux fermés, la main plaquée sur le visage, appuyé contre un mur blanc dans une pièce sombre",
+   "credit": "Photo : Adrian Swancar / Unsplash"
   }
  },
  "formation": {
@@ -485,6 +491,10 @@
     [
      "Un sifflement dans l'oreille s'installe quand tu es stressé(e)",
      "acouphenes-stress"
+    ],
+    [
+     "La tête te tourne ou le sol semble tanguer quand tu es stressé(e)",
+     "vertiges-stress"
     ],
     [
      "Tu veux comprendre le lien entre cortisol et sommeil",

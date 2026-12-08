@@ -9292,7 +9292,7 @@
   "url": "https://images.unsplash.com/photo-1688395208726-b5eafd543958?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 1050,
-  "statut": "à trier"
+  "statut": "refusée (08/12/2026) : grimace appuyée, mains dans les cheveux, évoque plus la colère que le vertige"
  },
  "unsplash-pTusBsMnAgg.jpg": {
   "theme": "stress",
@@ -9304,7 +9304,7 @@
   "url": "https://images.unsplash.com/photo-1638136632885-a7347acfb7ab?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 934,
-  "statut": "à trier"
+  "statut": "refusée (08/12/2026) : visage crispé en très gros plan, trop dramatique pour le sujet"
  },
  "unsplash-roCfgvkBLVY.jpg": {
   "theme": "stress",
@@ -9316,7 +9316,8 @@
   "url": "https://images.unsplash.com/photo-1554188572-9d184b57d8e2?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 1050,
-  "statut": "à trier"
+  "statut": "fonds/unsplash-roCfgvkBLVY.jpg : article « vertiges-stress » du site (08/12/2026), réservée au site ; empreinte 16×16 comparée à 794 images, la plus proche à 49/256 (lampe et femme à la fenêtre, sans rapport, vérifié à l'œil)",
+  "fichier": "fonds/unsplash-roCfgvkBLVY.jpg"
  },
  "unsplash-1wslP7zREv8.jpg": {
   "theme": "stress",

@@ -1867,3 +1867,40 @@ n'étaient qu'une ligne de tableau dans « Charge mentale » et « Cortisol horm
   aucun pin relié sans `description_article` ; YAML valide. `verifier_banque.py` : 0 doublon (312 titres).
 - **Sujets** : n° 25 fait ; 2 ajoutés d'après les suggestions Google du 07/12 (n° 35 « nuit blanche que faire le lendemain », n° 36 « jambes sans
   repos stress ») : 11 sujets restent « à écrire ». Il reste 1 créneau à faire aujourd'hui (lundi 07/12).
+
+### 08/12/2026 — Article « Vertiges et stress » (rattrapage du créneau du lundi 07/12)
+
+- **Contexte** : dernier article publié le 07/12 (rattrapage du dimanche 06/12, `git log origin/main -- site/contenu/articles`) ; le créneau du
+  lundi 07/12 restait sans article. Tâche planifiée : 2 articles au plus aujourd'hui, le rattrapage d'abord. Sujet n° 26 de `articles-a-ecrire.md`.
+- **Article** : `/vertiges-stress/` (thème Stress et système nerveux), mot-clé « vertiges stress » (suggestions Google du 08/12 lues par Firecrawl :
+  « vertiges stress symptômes, traitement, oreille interne, stress vertiges nausées, vertiges angoisse, angoisse vertiges permanents, vertige
+  angoisse symptômes, vertige angoisse fatigue ») ; aucun article ne vise ces recherches (« Symptômes physiques du stress » n'en dit qu'une case de
+  tableau et y renvoie désormais). Angle : vrai vertige ou étourdissement, ce que le stress peut et ne peut pas faire, tableau comparatif des
+  pistes, vertige postural-perceptif persistant, gestes pendant la crise, ce qui aide (manœuvre, rééducation, thérapie), « Quand consulter ? » ;
+  signes d'alerte et 15/112 dès « L'essentiel » et l'introduction ; guide sommeil avec pont honnête (« Il ne traite pas les vertiges »).
+- **Sources** (12) : études vérifiées une par une dans PubMed (efetch par Firecrawl, résumés et affiliations) : Neuhauser 2008 (Institut Robert Koch,
+  Berlin ; 22,9 % d'étourdissements dans l'année), von Brevern 2007 (Charité, Berlin ; 8 % de VPPB traités efficacement), Best 2009 (Université
+  Johannes Gutenberg, Mayence ; 68 patients), Staab 2017 (consensus de la Société Bárány, premier auteur à la Mayo Clinic ; trouble fonctionnel,
+  ni lésion ni maladie psychiatrique), Holmberg 2006 (hôpital universitaire de Lund ; 39 patients, 31 jusqu'au bout, dit), Edelman 2012 (Université
+  de Nouvelle-Galles du Sud ; anxiété inchangée, dit), McDonnell et Hillier 2015 (Cochrane, Université d'Australie-Méridionale ; 39 essais). Pages
+  lues : Ameli (définition, que faire, traitement, toutes du 29/09/2025), NHS (dizziness, revue du 21/04/2023), Manuel MSD grand public (étourdissements
+  et vertiges, mise à jour d'août 2025 : profil des étourdissements liés à l'anxiété, hôpital si plus d'une heure ou vomissements). Le mécanisme de
+  l'hyperventilation n'est pas détaillé faute d'une page lue en entier (la page MSD professionnelle renvoyait vers une autre page).
+- **Style** : `controle_style_article.py` : 1re passe 1 alerte (« Et si… » ×2), corrigée ; puis OK, 0 alerte. Relecture à la main : « Autrement
+  formulé » retiré, conseil non sourcé sur l'expiration retiré, « anxiété ou dépression » ramené à « trouble psychique » (résumé de Best), mécanisme du
+  vertige persistant ramené aux pistes du consensus, engourdissement retiré de la liste d'urgence (absent des pages lues), « qui se soigne » remplacé.
+- **Photo** : `fonds/unsplash-roCfgvkBLVY.jpg` (Adrian Swancar, Unsplash, gratuite) : jeune homme aux yeux fermés, la main sur le visage. 7 candidates
+  importées par `photos.yml` pour les deux articles du jour ; pour celui-ci, 2 refusées (grimaces trop appuyées), motifs dans `photos_sources.json`.
+  Empreinte 16×16 comparée à 794 images : la plus proche à 49/256 (sans rapport, vérifié à l'œil). Réservée au site, hors `fonds_themes.json`.
+- **Liens** : depuis « Symptômes physiques du stress » (partie tête) et la page thème « Stress et système nerveux » ; l'article renvoie vers
+  « Angoisse le soir », « Respiration carrée », « Acouphènes et stress », « Symptômes physiques du stress », « Palpitations et stress », le test et les
+  ressources d'urgence. Les 2 alertes déjà connues de « Symptômes physiques du stress » (liste des 8 à reprendre) sont inchangées (vérifié sur origin/main).
+- **Vérifications** : titre 51 caractères, description 138 (165 à la 1re construction, raccourcie), uniques sur 60 pages ; 0 lien interne cassé ;
+  Nu (html5validator) : seulement `fetchpriority` et `span` dans `summary`, déjà connus ; axe-core 4.10 : 0 violation en clair et en sombre (3 pages) ;
+  320 px sans débordement. Publié (gh-pages), page en ligne vérifiée par Firecrawl (200, titre, image de partage). **IndexNow toujours impossible**
+  (api.indexnow.org en échec par Firecrawl) : demander l'indexation dans la Search Console.
+- **Épingles** : aucune épingle non publiée ne traitait le sujet (« Stress et vertige léger : et si c'était ton système nerveux » est déjà publiée,
+  non touchée) ; 1 écrite : « Vertiges et stress : 4 repères quand la tête tourne » (51 caractères, thème systemenerveux, 4 points courts,
+  `description` 478 et `description_article` 492 caractères, corps 398 et 412, 8 hashtags, fins uniques, signes d'alerte dans le texte ; anti-doublons :
+  pas de doublon). `ARTICLES_SITE` complété ; harnais : bon lien sans guide, avec guide, avec 20 liens d'articles sur 14 jours, aucun pin relié sans
+  `description_article` ; YAML valide. `verifier_banque.py` : 0 doublon (313 titres).

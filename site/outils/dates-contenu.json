@@ -1,7 +1,7 @@
 {
  "/": {
-  "date": "2026-12-07",
-  "empreinte": "fb15cb0ce8485bd5"
+  "date": "2026-12-08",
+  "empreinte": "52f2835f8a207d63"
  },
  "/a-propos/": {
   "date": "2026-10-29",
@@ -36,8 +36,8 @@
   "empreinte": "920c9744e1b729f3"
  },
  "/articles/": {
-  "date": "2026-12-07",
-  "empreinte": "d9c2c466524570c7"
+  "date": "2026-12-08",
+  "empreinte": "b5340d3a46877afa"
  },
  "/baisser-son-cortisol-naturellement/": {
   "date": "2026-12-07",
@@ -212,20 +212,24 @@
   "empreinte": "1159025057752ecc"
  },
  "/stress-et-systeme-nerveux/": {
-  "date": "2026-12-07",
-  "empreinte": "5c444af36a6859b9"
+  "date": "2026-12-08",
+  "empreinte": "5a252b7e7901a738"
  },
  "/stress-trous-de-memoire/": {
   "date": "2026-12-06",
   "empreinte": "16522c8d95070370"
  },
  "/symptomes-physiques-du-stress/": {
-  "date": "2026-12-06",
-  "empreinte": "51b56563c1d20a40"
+  "date": "2026-12-08",
+  "empreinte": "1a3dd3a015bbec14"
  },
  "/test-stress-anxiete/": {
   "date": "2026-10-28",
   "empreinte": "870310a011b41fbb"
+ },
+ "/vertiges-stress/": {
+  "date": "2026-12-08",
+  "empreinte": "b3de3ec2ab7dc3ca"
  },
  "/videos/": {
   "date": "2026-11-30",

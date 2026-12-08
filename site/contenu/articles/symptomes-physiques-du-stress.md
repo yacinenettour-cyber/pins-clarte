@@ -60,7 +60,7 @@ L'Assurance maladie la décrit ainsi [3] :
 - une impression de tête vide, avec du mal à se concentrer, ou au contraire de tête lourde ;
 - souvent associée à de l'anxiété et à une contracture des muscles du cou, et plutôt en fin de journée chez l'adulte.
 
-Prends l'exemple d'une tête qui serre presque chaque soir, après une longue journée devant l'écran. Le stress est une piste, mais pas la seule. L'Assurance maladie cite aussi la migraine, une tension artérielle mal contrôlée ou certaines maladies des yeux [3]. Si tes maux de tête changent, s'installent ou t'inquiètent, parles-en à ton médecin.
+Prends l'exemple d'une tête qui serre presque chaque soir, après une longue journée devant l'écran. Le stress est une piste, mais pas la seule. L'Assurance maladie cite aussi la migraine, une tension artérielle mal contrôlée ou certaines maladies des yeux [3]. Si tes maux de tête changent, s'installent ou t'inquiètent, parles-en à ton médecin. Quand c'est plutôt la tête qui tourne ou le sol qui semble tanguer, l'article sur les [vertiges et le stress](/vertiges-stress/) aide à faire la part des choses.
 
 ## Mâchoire, nuque, épaules : des muscles qui restent tendus
 
