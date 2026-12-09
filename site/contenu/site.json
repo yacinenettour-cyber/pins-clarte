@@ -296,6 +296,12 @@
    "image": "unsplash-1wslP7zREv8.jpg",
    "alt": "Bas du visage d'une femme dans la pénombre, la main posée sur le cou, en débardeur noir",
    "credit": "Photo : Estefania Cortes / Unsplash"
+  },
+  "tremblements-stress": {
+   "categorie": "stress",
+   "image": "unsplash-bKJ8tdDEUuU.jpg",
+   "alt": "Deux mains qui entourent une tasse blanche posée sur une table brillante, sur fond noir, en noir et blanc",
+   "credit": "Photo : Hassan Pasha / Unsplash"
   }
  },
  "formation": {
@@ -493,6 +499,10 @@
     [
      "Ton cœur s'emballe quand tu es stressé(e)",
      "palpitations-stress"
+    ],
+    [
+     "Tes mains tremblent quand la pression monte",
+     "tremblements-stress"
     ],
     [
      "Tu serres les dents ou ta mâchoire se crispe quand tu es stressé(e)",

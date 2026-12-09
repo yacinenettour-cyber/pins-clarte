@@ -9378,7 +9378,7 @@
   "url": "https://images.unsplash.com/photo-1714976693977-0450bb3afed2?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 788,
-  "statut": "à trier"
+  "statut": "refusée le 09/12/2026 : mains jointes près d'une boîte de mouchoirs, évoque une séance de thérapie plus qu'un tremblement"
  },
  "unsplash-3-opSWYNneY.jpg": {
   "theme": "stress",
@@ -9390,7 +9390,7 @@
   "url": "https://images.unsplash.com/photo-1603322629574-c7b362975fa7?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 933,
-  "statut": "à trier"
+  "statut": "refusée le 09/12/2026 : texte imprimé sur le tee-shirt (pas de texte dans l'image)"
  },
  "unsplash-bKJ8tdDEUuU.jpg": {
   "theme": "stress",
@@ -9402,7 +9402,8 @@
   "url": "https://images.unsplash.com/photo-1593886831380-49782f36f862?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 919,
-  "statut": "à trier"
+  "statut": "fonds/unsplash-bKJ8tdDEUuU.jpg : article « tremblements-stress » du site (09/12/2026), réservée au site ; empreinte 16×16 comparée à 722 images (fonds/, site/, images_etsy/), la plus proche à 72/256 (sans rapport)",
+  "fichier": "fonds/unsplash-bKJ8tdDEUuU.jpg"
  },
  "unsplash-WVDV6wECOUY.jpg": {
   "theme": "stress",
@@ -9414,7 +9415,7 @@
   "url": "https://images.unsplash.com/photo-1589326499547-ed09eff4c5cb?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 933,
-  "statut": "à trier"
+  "statut": "refusée le 09/12/2026 : mains âgées, évoquerait la maladie de Parkinson plutôt que le stress"
  },
  "unsplash-ohgG-EHh5wQ.jpg": {
   "theme": "stress",
@@ -9426,6 +9427,6 @@
   "url": "https://images.unsplash.com/photo-1672306921682-b923f4e5cb9f?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 875,
-  "statut": "à trier"
+  "statut": "refusée le 09/12/2026 : correcte mais moins liée à la scène de la tasse de l'article ; supprimée de photos_attente/"
  }
 }

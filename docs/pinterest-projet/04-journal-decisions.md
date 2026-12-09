@@ -1945,3 +1945,49 @@ n'étaient qu'une ligne de tableau dans « Charge mentale » et « Cortisol horm
   d'articles sur 14 jours, aucun pin relié sans `description_article` ; YAML valide. `verifier_banque.py` : 0 doublon (314 titres).
 - **Sujets** : n° 26 et 27 faits ; 1 ajouté d'après les suggestions Google du 08/12 (n° 37 « anxiété anticipatoire » ; « nausée stress » écarté, trop
   proche de « Boule au ventre ») : 10 sujets restent « à écrire ». Plus aucun créneau de retard après ces deux articles.
+
+### 09/12/2026 — Article « Tremblements et stress » (créneau du mercredi 09/12)
+
+- **Article** : `/tremblements-stress/` (thème Stress et système nerveux), mot-clé « tremblements stress » (suggestions Google du 09/12 lues par Firecrawl :
+  « tremblements stress, tremblements nerveux stress, tremblements mains stress, tremblements corps stress, stress tremblements intérieurs, tremblements
+  stress post traumatique », « tremblement angoisse solution, angoisse tremblement intérieur, mains, jambes, froid, calmer tremblement angoisse ») ; aucun
+  article ne vise ces recherches (« Symptômes physiques du stress » et « Angoisse le soir » ne citaient le tremblement qu'en passant). Angle : tremblement
+  physiologique exagéré et adrénaline, effort mental, tremblements d'angoisse et de panique, tremblements intérieurs (peu étudiés, dit honnêtement), ce
+  qui amplifie (café, fatigue, sevrage, médicaments, hypoglycémie), tableau des repères (stress, panique, hypoglycémie, hyperthyroïdie, Parkinson,
+  tremblement essentiel, médicament, signes d'AVC), gestes, traitements ; signes d'alerte dès « L'essentiel » et l'introduction (médecin si le
+  tremblement dure, s'aggrave, apparaît au repos ou d'un seul côté ; 15/112 avec visage qui tombe, bras qui faiblit, parole difficile) ; guide sommeil
+  avec pont honnête (« Il ne parle pas des tremblements »).
+- **Sources** (17) : études vérifiées une par une dans PubMed (efetch par Firecrawl, résumés et affiliations) : Baker et Baker 2012 (Université de
+  Newcastle ; 8 volontaires, salbutamol et propranolol), Budini 2022 (Université de Graz ; 25 personnes, +29 % pendant le calcul mental), Budini 2022
+  (Université de Graz ; 29 volontaires, aucun changement après 100 min de fatigue mentale), Noteboom 2001 (Université du Colorado à Boulder ; 29
+  volontaires, décharges contre calcul), Milanov 2007 (hôpital neurologique universitaire de Sofia ; 120 patients, essai ouvert dit), Miller 1998
+  (Université de Géorgie ; 3 mg/kg contre 1 mg/kg), Shulman 1996 (Université de Miami ; 44 % contre 6 %), Cochrane 2015 (Université Brown ; origine
+  inconnue, pas de témoins, dit), Steenen 2016 (Université d'Amsterdam ; 8 essais, preuves insuffisantes). Pages lues : Ameli (tremblements : causes,
+  consultation, traitement, 27/11/2024 ; trouble panique, 13/08/2024 ; hyperthyroïdie, 28/01/2026 ; hypoglycémie, 01/10/2024), NHS (tremblement, revu le
+  14/11/2023 ; signes d'AVC, revu le 12/09/2024). Écartés : Shirlow 1985 et Wharrad 1985 (aucune affiliation dans PubMed), Tomczak 2014 (premier auteur
+  hors université, résultat peu net), Growdon 2000 (affiliation américaine pour une étude menée avec Lausanne, ambiguë).
+- **Style** : `controle_style_article.py` : OK, 0 alerte dès le 1er passage. Relecture à la main : phrases trop affirmatives ramenées à la source
+  (« l'effet ne dure peut-être que le temps de l'effort », « dans aucun de ces troubles », décharges électriques sans « menace »), affirmation sans source
+  retirée (« une main qui tremble se remarque moins qu'on ne le croit »), colonnes du tableau ramenées aux sources (hypoglycémie, hyperthyroïdie,
+  tremblement essentiel), études racontées sur des moules différents (Miami et Amsterdam reformulées).
+- **Photo** : `fonds/unsplash-bKJ8tdDEUuU.jpg` (Hassan Pasha, Unsplash, gratuite) : mains autour d'une tasse blanche, noir et blanc (rappel de la scène
+  d'ouverture). 4 autres candidates refusées (texte sur un tee-shirt, mains âgées évoquant Parkinson, boîte de mouchoirs, mains jointes moins liées au
+  sujet), motifs dans `photos_sources.json`. Empreinte 16×16 comparée à 722 images (fonds/, site/, images_etsy/) : la plus proche à 72/256. Réservée au
+  site, hors `fonds_themes.json`. `photos_attente/` vidé des 5 candidates du jour.
+- **Liens** : depuis « Symptômes physiques du stress » (partie « Sommeil, fatigue et autres signes »), « Palpitations et stress » (« Pour aller plus
+  loin ») et la page thème ; l'article renvoie vers « Angoisse le soir », « À quelle heure arrêter le café », « Alcool et sommeil », « Respiration
+  carrée », « Calmer son système nerveux », « Palpitations et stress », « Symptômes physiques du stress », le test et les ressources d'urgence.
+  « Palpitations et stress » reste OK au contrôle de style ; « Symptômes physiques du stress » était déjà « à reprendre » avant cet ajout (2 alertes
+  anciennes, liste du 09/11), à traiter un vendredi.
+- **Vérifications** : titre 52 caractères, description 150, uniques sur 62 pages ; 0 lien interne cassé ; Nu (html5validator) : seulement
+  `fetchpriority` et `span` dans `summary`, déjà connus ; axe-core 4.10 : 0 violation en clair et en sombre (4 pages) ; 320 px sans débordement. Publié
+  (gh-pages), page en ligne vérifiée par Firecrawl (200, titre, image de partage). IndexNow toujours impossible (proxy de la session et Composio
+  refusés) : à demander dans la Search Console.
+- **Épingles** : la seule épingle non publiée qui parle de tremblement de la voix (« Stress : 3 gestes pour poser ta voix qui monte ») ne traite pas
+  des tremblements : non reliée ; « Tremblements après un stress » est déjà publiée. 1 écrite : « Mains qui tremblent : 4 gestes quand le stress monte »
+  (52 caractères, thème systemenerveux, 4 points courts, `description` 474 et `description_article` 476 caractères, corps 389 et 391, 8 hashtags, fins
+  uniques, signes d'alerte dans le texte ; anti-doublons : pas de doublon, angle distinct de l'épingle publiée sur les tremblements après un pic de
+  stress). `ARTICLES_SITE` complété ; harnais : bon lien sans guide, avec guide, avec 20 liens d'articles sur 14 jours, aucun pin relié sans
+  `description_article` ; YAML valide. `verifier_banque.py` : 0 doublon (315 titres).
+- **Sujets** : n° 28 fait ; 2 ajoutés d'après les suggestions Google du 09/12 (n° 38 « envie de pleurer stress », n° 39 « irritabilité stress fatigue ») :
+  11 sujets restent « à écrire ». Aucun créneau de retard.

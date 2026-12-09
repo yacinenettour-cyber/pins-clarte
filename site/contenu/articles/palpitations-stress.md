@@ -169,7 +169,7 @@ Tout de suite si elles s'accompagnent d'une douleur dans la poitrine, d'un essou
 
 ## Pour aller plus loin
 
-Le cœur n'est qu'une partie du tableau : l'article sur les [symptômes physiques du stress](/symptomes-physiques-du-stress/) passe le corps en revue, zone par zone. Et la page [Stress et système nerveux](/stress-et-systeme-nerveux/) rassemble les articles du site sur le stress, le cortisol et le nerf vague.
+Le cœur n'est qu'une partie du tableau : l'article sur les [symptômes physiques du stress](/symptomes-physiques-du-stress/) passe le corps en revue, zone par zone. Quand ce sont plutôt les mains qui se mettent à trembler, celui sur les [tremblements liés au stress](/tremblements-stress/) prend le relais. Et la page [Stress et système nerveux](/stress-et-systeme-nerveux/) rassemble les articles du site sur le stress, le cortisol et le nerf vague.
 
 ## Sources
 1. [Palpitations cardiaques : définition et causes — Assurance maladie (ameli.fr), 2026](https://www.ameli.fr/assure/sante/themes/palpitations-cardiaques/definition)
