@@ -302,6 +302,12 @@
    "image": "unsplash-bKJ8tdDEUuU.jpg",
    "alt": "Deux mains qui entourent une tasse blanche posée sur une table brillante, sur fond noir, en noir et blanc",
    "credit": "Photo : Hassan Pasha / Unsplash"
+  },
+  "demangeaisons-stress": {
+   "categorie": "stress",
+   "image": "unsplash-dNe6TyX_laM.jpg",
+   "alt": "Un homme en chemise bleue se gratte le dos de la main gauche avec les doigts de la main droite",
+   "credit": "Photo : Towfiqu barbhuiya / Unsplash"
   }
  },
  "formation": {
@@ -503,6 +509,10 @@
     [
      "Tes mains tremblent quand la pression monte",
      "tremblements-stress"
+    ],
+    [
+     "Ta peau se met à gratter quand tu es tendu(e)",
+     "demangeaisons-stress"
     ],
     [
      "Tu serres les dents ou ta mâchoire se crispe quand tu es stressé(e)",

@@ -132,7 +132,7 @@ Le tremblement de Parkinson apparaît au repos, souvent d'un seul côté, et s'a
 
 ## Pour aller plus loin
 
-Le cœur s'emballe souvent en même temps que les mains. L'article sur les [palpitations et le stress](/palpitations-stress/) explique ce qui se passe dans la poitrine, et celui sur les [symptômes physiques du stress](/symptomes-physiques-du-stress/) fait le tour du reste du corps.
+Le cœur s'emballe souvent en même temps que les mains. L'article sur les [palpitations et le stress](/palpitations-stress/) explique ce qui se passe dans la poitrine, et celui sur les [symptômes physiques du stress](/symptomes-physiques-du-stress/) fait le tour du reste du corps. Quand c'est la peau qui réagit, avec une envie de se gratter qui monte en même temps que la pression, lis plutôt l'article sur les [démangeaisons liées au stress](/demangeaisons-stress/).
 
 Si ces tremblements reviennent le soir, au moment de te coucher avec la tête pleine, le guide gratuit « Quand le cerveau refuse de dormir » peut t'aider pour la nuit. Il ne parle pas des tremblements, mais il propose une routine anti-rumination à faire au lit, des exercices pour calmer le mental et un calendrier de 30 jours, sans matériel.
 

@@ -9439,11 +9439,11 @@
   "url": "https://images.unsplash.com/photo-1627738641656-aebd944716cb?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 934,
-  "statut": "à trier"
+  "statut": "refusée le 14/12/2026 : avant-bras serré par l'autre main, évoque une douleur au poignet plus qu'une démangeaison ; supprimée de photos_attente/"
  },
  "unsplash-dNe6TyX_laM.jpg": {
   "theme": "stress",
-  "description": "personne en chemise bleue montrant sa main gauche (candidate pour l'article « démangeaisons et stress » du site, 14/12/2026)",
+  "description": "homme en chemise bleue qui se gratte le dos de la main gauche (candidate pour l'article « démangeaisons et stress » du site, 14/12/2026)",
   "source": "Unsplash",
   "page": "https://unsplash.com/photos/dNe6TyX_laM",
   "photographe": "Towfiqu barbhuiya",
@@ -9451,7 +9451,8 @@
   "url": "https://images.unsplash.com/photo-1626524815950-559398d5abea?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 933,
-  "statut": "à trier"
+  "statut": "fonds/unsplash-dNe6TyX_laM.jpg : article « demangeaisons-stress » du site (14/12/2026), réservée au site ; empreinte 16×16 comparée à 723 images (fonds/, site/, images_etsy/), la plus proche à 58/256 (sans rapport)",
+  "fichier": "fonds/unsplash-dNe6TyX_laM.jpg"
  },
  "unsplash-M1doNY5gdZs.jpg": {
   "theme": "stress",
@@ -9463,7 +9464,7 @@
   "url": "https://images.unsplash.com/photo-1492683881201-ae9b824995ac?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 934,
-  "statut": "à trier"
+  "statut": "refusée le 14/12/2026 : mains croisées sur le ventre, évoque un mal de ventre (déjà traité par « Boule au ventre ») ; supprimée de photos_attente/"
  },
  "unsplash-ZCuYLqPh2j4.jpg": {
   "theme": "stress",
@@ -9475,7 +9476,7 @@
   "url": "https://images.unsplash.com/photo-1613412446356-e61750c5adf6?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 875,
-  "statut": "à trier"
+  "statut": "refusée le 14/12/2026 : mains âgées qui tournent une bague, sans lien avec une démangeaison ; supprimée de photos_attente/"
  },
  "unsplash-39nhYK_bTJ8.jpg": {
   "theme": "sommeil",
