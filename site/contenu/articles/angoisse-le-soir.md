@@ -64,7 +64,7 @@ La personne peut avoir peur de perdre le contrôle, de « devenir folle » ou de
 
 ## Pourquoi se réveille-t-on en pleine crise d'angoisse la nuit ?
 
-Une crise d'angoisse nocturne, c'est se réveiller en pleine panique. Ce n'est pas un cauchemar, pas non plus une terreur nocturne ou une apnée du sommeil [4].
+Une crise d'angoisse nocturne, c'est se réveiller en pleine panique. Ce n'est pas un cauchemar, pas non plus une terreur nocturne ou une apnée du sommeil [4]. Si ce sont plutôt des mauvais rêves qui reviennent nuit après nuit, l'article sur les [cauchemars à répétition](/cauchemars-a-repetition/) leur est consacré.
 
 Chez les personnes qui ont un trouble panique, ces réveils sont fréquents. D'après le point fait en 2005 par une équipe de l'Université de Californie à Los Angeles, dans une revue de médecine du sommeil, 44 à 71 % de ces personnes en avaient vécu au moins un [4]. Ils surviennent pendant le sommeil lent, pas pendant le sommeil paradoxal [4].
 

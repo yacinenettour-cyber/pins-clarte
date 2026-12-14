@@ -308,6 +308,12 @@
    "image": "unsplash-dNe6TyX_laM.jpg",
    "alt": "Un homme en chemise bleue se gratte le dos de la main gauche avec les doigts de la main droite",
    "credit": "Photo : Towfiqu barbhuiya / Unsplash"
+  },
+  "cauchemars-a-repetition": {
+   "categorie": "sommeil",
+   "image": "unsplash-L7JGC_bgWyU.jpg",
+   "alt": "Une femme assise en tailleur sur son lit dans une chambre sombre, de profil, face à une fenêtre à la lumière bleutée",
+   "credit": "Photo : Ben Blennerhassett / Unsplash"
   }
  },
  "formation": {
@@ -423,6 +429,10 @@
     [
      "L'angoisse te serre dès le réveil, avant même de te lever",
      "angoisse-le-matin"
+    ],
+    [
+     "Le même mauvais rêve revient et te réveille la nuit",
+     "cauchemars-a-repetition"
     ],
     [
      "Tu sens que le stress abîme tes nuits",

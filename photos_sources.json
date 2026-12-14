@@ -9488,7 +9488,7 @@
   "url": "https://images.unsplash.com/photo-1624330318185-5fa3d1a9aa6d?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 933,
-  "statut": "à trier"
+  "statut": "refusée le 14/12/2026 : homme endormi, n'évoque pas le réveil après un cauchemar ; supprimée de photos_attente/"
  },
  "unsplash-NUcRsdP3ZQ8.jpg": {
   "theme": "sommeil",
@@ -9500,7 +9500,7 @@
   "url": "https://images.unsplash.com/photo-1514466014114-a881776789a8?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 932,
-  "statut": "à trier"
+  "statut": "refusée le 14/12/2026 : dos nu sous un drap, trop suggestif (règle : rien de suggestif) ; supprimée de photos_attente/"
  },
  "unsplash-aPm41BhiW6c.jpg": {
   "theme": "sommeil",
@@ -9512,11 +9512,11 @@
   "url": "https://images.unsplash.com/photo-1644777787008-8a8ab8870bd9?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 933,
-  "statut": "à trier"
+  "statut": "refusée le 14/12/2026 : lit défait sans personne, moins lié à la scène de réveil de l'article ; supprimée de photos_attente/"
  },
  "unsplash-L7JGC_bgWyU.jpg": {
   "theme": "sommeil",
-  "description": "femme assise sur un lit, lumière bleutée de nuit (candidate pour l'article « cauchemars à répétition » du site, 14/12/2026)",
+  "description": "femme assise en tailleur sur son lit, de profil, dans une chambre sombre face à une fenêtre bleutée (candidate pour l'article « cauchemars à répétition » du site, 14/12/2026)",
   "source": "Unsplash",
   "page": "https://unsplash.com/photos/L7JGC_bgWyU",
   "photographe": "Ben Blennerhassett",
@@ -9524,6 +9524,7 @@
   "url": "https://images.unsplash.com/photo-1502322328990-fc8f47a2d9a5?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 787,
-  "statut": "à trier"
+  "statut": "fonds/unsplash-L7JGC_bgWyU.jpg : article « cauchemars-a-repetition » du site (14/12/2026), réservée au site ; empreinte 16×16 comparée à 723 images (fonds/, site/, images_etsy/), la plus proche à 58/256 (sans rapport)",
+  "fichier": "fonds/unsplash-L7JGC_bgWyU.jpg"
  }
 }
