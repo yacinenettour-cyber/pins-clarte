@@ -1991,3 +1991,86 @@ n'étaient qu'une ligne de tableau dans « Charge mentale » et « Cortisol horm
   `description_article` ; YAML valide. `verifier_banque.py` : 0 doublon (315 titres).
 - **Sujets** : n° 28 fait ; 2 ajoutés d'après les suggestions Google du 09/12 (n° 38 « envie de pleurer stress », n° 39 « irritabilité stress fatigue ») :
   11 sujets restent « à écrire ». Aucun créneau de retard.
+
+### 14/12/2026 — Article « Démangeaisons et stress » (rattrapage du créneau du jeudi 10/12)
+
+- **Article** : `/demangeaisons-stress/` (thème Stress et système nerveux), mot-clé « démangeaisons stress » (suggestions Google du 14/12 lues par
+  Firecrawl : « démangeaisons stress, angoisse, traitement », « stress démangeaisons cutanées, cuir chevelu, sans boutons, plaques rouges », « calmer
+  démangeaisons stress », « démangeaison stress urticaire », « éruption cutanée stress », « eczema stress ») ; aucun article ne vise ces recherches
+  (« Symptômes physiques du stress » ne parlait pas de la peau). Angle : anxiété comme cause reconnue de prurit, émotions et démangeaison, démangeaison
+  « contagieuse », cercle démangeaison-grattage, urticaire et eczéma que le stress déclenche ou aggrave, tableau des repères (grattage d'anxiété,
+  urticaire, eczéma, démangeaisons généralisées, médicament, grossesse, œdème de Quincke), gestes, approches psychologiques ; 15/112 dès « L'essentiel » et
+  l'introduction (gonflement du visage, des lèvres ou de la langue, voix changée, gêne pour respirer) ; guide sommeil avec pont honnête (« Il ne parle pas
+  de la peau »).
+- **Sources** (16) : études vérifiées une par une dans PubMed (efetch par Firecrawl, résumés et affiliations) : Dalgard 2007 (hôpital universitaire
+  d'Ullevål, Oslo ; 40 880 adultes invités, 15,6 % contre 10,9 %), van Laarhoven 2012 (Université Radboud de Nimègue ; films négatifs ou positifs,
+  histamine), Holle 2012 (Université de Hull ; démangeaison contagieuse liée aux émotions négatives, pas à l'empathie), Dalgard 2020 (13 pays, première
+  autrice à l'Université de Lund ; 3 530 patients), Konstantinou 2019 (hôpitaux militaires d'Athènes et de Thessalonique ; 25 études, près d'un patient
+  sur trois, sens du lien inconnu), Chida 2007 (UCL ; 8 essais, conclusion jugée prématurée par les auteurs, dit), Evers 2009 (Université Radboud ; 91
+  adultes, effets à un an), Schut 2026 (méta-analyse, Université de Giessen ; 20 essais dont 17 dans l'eczéma), Patel 2007 (Université Wake Forest ;
+  démangeaisons nocturnes, mécanismes mal compris, dit). Pages lues : Ameli (prurit : définition et causes, que faire, consultation et traitement,
+  16/04/2026 ; urticaire, 27/03/2026 ; eczéma atopique, 10/06/2026 ; œdème de Quincke, 11/03/2026), NHS (peau qui gratte, revue le 19/07/2023). Écarté :
+  Schut 2016 (étudiants, pas de résumé dans PubMed).
+- **Style** : `controle_style_article.py` : OK, 0 alerte dès le 1er passage. Relecture à la main : affirmations ramenées à la source (types de thérapies
+  non cités par la méta-analyse de 2026 retirés, « souvent anxieux ou dépressif » retiré de l'urticaire chronique, « ça se calme quand tu penses à autre
+  chose » retiré du tableau, « perte de poids » retirée de « Quand consulter ? » faute de source, rythme du corps la nuit au conditionnel), études
+  racontées sur des moules différents.
+- **Photo** : `fonds/unsplash-dNe6TyX_laM.jpg` (Towfiqu barbhuiya, Unsplash, gratuite) : homme en chemise bleue qui se gratte le dos de la main.
+  3 autres candidates refusées (poignet serré, mains sur le ventre, mains âgées), motifs dans `photos_sources.json`. Empreinte 16×16 comparée à 723
+  images (fonds/, site/, images_etsy/) : la plus proche à 58/256. Réservée au site, hors `fonds_themes.json`.
+- **Liens** : depuis « Symptômes physiques du stress » (partie « Sommeil, fatigue et autres signes »), « Tremblements et stress » (« Pour aller plus
+  loin ») et la page thème ; l'article renvoie vers « Respiration carrée », « Calmer son système nerveux », « Symptômes physiques du stress »,
+  « Tremblements et stress », le test et les ressources d'urgence. « Tremblements et stress » reste OK au contrôle de style ; « Symptômes physiques du
+  stress » garde ses 2 alertes anciennes (liste « à reprendre » du 09/11).
+- **Vérifications** : titre 55 caractères, description 155, uniques sur 63 pages ; 0 lien interne cassé ; Nu (html5validator) : seulement
+  `fetchpriority` et `span` dans `summary`, déjà connus ; axe-core 4.10 : 0 violation en clair et en sombre (3 pages) ; 320 px sans débordement. Publié
+  (gh-pages), page en ligne vérifiée par Firecrawl (200, titre, image de partage). IndexNow : appel GET tenté par Firecrawl (api.indexnow.org et
+  bing.com), sans réponse lisible, donc non confirmé : à demander dans la Search Console.
+- **Épingles** : aucune épingle non publiée ne traite des démangeaisons (« Stress et peau : le lien avec tes périodes les plus tendues » est déjà
+  publiée). 1 écrite : « Démangeaisons et stress : 4 gestes pour ne pas gratter » (54 caractères, thème systemenerveux, 4 points courts, `description`
+  463 et `description_article` 478 caractères, corps 380 et 395, 8 hashtags, fins uniques, 15 en cas de gonflement du visage ; anti-doublons : pas de
+  doublon, angle « gestes » distinct de l'épingle publiée). `ARTICLES_SITE` complété ; harnais : bon lien sans guide, avec guide, avec 20 liens
+  d'articles sur 14 jours, aucun pin relié sans `description_article` ; YAML valide. `verifier_banque.py` : 0 doublon (316 titres).
+- **Sujets** : n° 29 fait. Créneaux restant en retard après cet article : 13/12 et 14/12.
+
+### 14/12/2026 — Article « Cauchemars à répétition » (rattrapage du créneau du dimanche 13/12)
+
+- **Article** : `/cauchemars-a-repetition/` (thème Mieux dormir), mot-clé « cauchemars à répétition » (suggestions Google du 14/12 : « cauchemars à
+  répétition adulte, que faire, soigner, signification », « cauchemars adulte traitement, cause, que faire », « cauchemar stress, cauchemar fatigue
+  stress, cauchemar ou rêve stressant chaque soir ») ; aucun article ne vise ces recherches (« Angoisse le soir » et « Hypervigilance » ne citaient les
+  cauchemars qu'en passant). Angle : définition et fréquence, ce qui les entretient (stress, fatigue, insomnie, dépression, alcool, médicaments,
+  autres troubles du sommeil, traumatisme), tableau cauchemar / terreur nocturne / paralysie du sommeil / crise d'angoisse nocturne / stress
+  post-traumatique, réécriture du cauchemar (thérapie par répétition d'imagerie mentale) avec exemple, gestes du NHS, médicaments (prazosine discutée) ;
+  3114 dès « L'essentiel » et l'introduction (idées noires), médecin ou psychologue en cas de traumatisme ; guide sommeil avec pont honnête (« ne traite
+  pas les cauchemars eux-mêmes »).
+- **Sources** (11) : études vérifiées une par une dans PubMed (efetch par Firecrawl) : Morgenthaler 2018 (prise de position de l'Académie américaine de
+  médecine du sommeil, Mayo Clinic ; environ 4 % des adultes, seule thérapie « recommandée », 10 à 20 minutes par jour lu dans le texte intégral PMC),
+  Sandman 2013 (Institut national de la santé et du bien-être, Helsinki, et Université de Turku ; 69 813 personnes, 3,5 % et 4,8 %), Sandman 2015 (mêmes
+  affiliations ; 13 922 adultes, insomnie, épuisement, image de soi), Li 2010 (Université chinoise de Hong Kong ; 8 558 adultes, 5,1 %), Krakow 2001
+  (Sleep & Human Health Institute, Albuquerque, affiliation exacte de PubMed ; 168 femmes, 3 séances), Hansen 2013 (méta-analyse, Université Goethe de
+  Francfort ; ingrédient actif non tranché, dit), Lancee 2010 (Université d'Utrecht ; 399 personnes, travail personnel guidé), Raskind 2018 (Université
+  de Washington et Veterans Affairs ; 304 vétérans, prazosine pas mieux que le placebo), Craske et Tsao 2005 (UCLA, résumé en une ligne dans le tableau,
+  détaillé dans « Angoisse le soir », résumé relu). Pages lues : NHS (cauchemars et terreurs nocturnes, revue le 24/11/2025), Ameli (sommeil et santé
+  mentale, 14/12/2026). La page cauchemars du NHS a changé d'adresse (`/conditions/night-terrors/`).
+- **Style** : `controle_style_article.py` : OK, 0 alerte dès le 1er passage. Relecture à la main : « le premier grand essai » et « effets plus modestes
+  qu'avec un thérapeute » retirés (non dits par les sources), « Mon soutien psy » retiré faute de source lue ce jour, « peur d'aller te coucher »
+  retirée de « Quand consulter ? », phrase sur ce que « dit » un cauchemar retirée (affirmation sans source).
+- **Photo** : `fonds/unsplash-L7JGC_bgWyU.jpg` (Ben Blennerhassett, Unsplash, gratuite) : femme assise sur son lit dans une chambre sombre, face à une
+  fenêtre bleutée. 3 autres candidates refusées (homme endormi, dos nu trop suggestif, lit vide), motifs dans `photos_sources.json`. Empreinte 16×16 : la
+  plus proche à 58/256. Réservée au site, hors `fonds_themes.json`. `photos_attente/` vidé des 8 candidates du jour.
+- **Liens** : depuis « Angoisse le soir » (partie sur la crise nocturne), « Hypervigilance » (partie sur la peur de dormir) et la page thème ;
+  l'article renvoie vers « Hypervigilance », « Angoisse le soir », « Routine du soir », « Respiration pour dormir », « Alcool et sommeil », « Réveil à
+  4 h », « Ruminations le soir » et les ressources d'urgence. « Angoisse le soir » et « Hypervigilance » restent OK au contrôle de style.
+- **Vérifications** : titre 57 caractères, description 151, uniques sur 64 pages ; 0 lien interne cassé ; Nu : seulement `fetchpriority` et `span`
+  dans `summary` (page thème sans erreur) ; axe-core 4.10 : 0 violation en clair et en sombre (4 pages) ; 320 px sans débordement. Publié (gh-pages).
+  Page en ligne vérifiée par Firecrawl (200, titre, image de partage). IndexNow non confirmé (voir l'article précédent) : à demander dans la Search Console.
+- **Épingles** : aucune épingle non publiée ne traite des cauchemars (« Réveillé par un cauchemar : 3 étapes pour te rendormir » et « Rêves
+  stressants : 3 raisons de leur retour » sont déjà publiées). 1 écrite : « Cauchemars à répétition : réécrire la fin en journée » (52 caractères,
+  thème sommeil, 4 points courts, `description` 482 et `description_article` 497 caractères, corps 408 et 423, 8 hashtags, 3114 dans le texte,
+  fins uniques ; anti-doublons : pas de doublon, angle « réécriture » distinct des deux épingles publiées). Harnais : bon lien dans tous les cas ; YAML
+  valide. `verifier_banque.py` : 0 doublon (317 titres).
+- **Sujets** : n° 30 fait ; 2 ajoutés d'après les suggestions Google du 14/12 (n° 40 « manque d'air angoisse », n° 41 « maux de tête stress que
+  faire ») : 11 sujets restent « à écrire ». **Reste 1 créneau en retard : lundi 14/12** (règle : 2 articles au plus par exécution et par jour).
+- **Constat à signaler** : depuis le 27/10 (« Moins mais mieux »), `pins.yml` ne publie que les formats illustrés (`FORMATS_ILLUSTRES`) ; les épingles
+  écrites avec les articles depuis (sans champ `format`, comme les deux de ce jour) restent donc en banque tant qu'on ne leur fabrique pas d'image
+  illustrée.
