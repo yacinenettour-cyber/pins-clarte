@@ -24,6 +24,8 @@ Les ruminations le soir (on parle aussi de ruminations nocturnes), ce sont ces p
 
 **Si la pensée change toutes les trente secondes**, inutile d’écrire un roman. Choisis une seule activité calme : quelques pages sur papier, ou un exercice déjà familier si tu y prends plaisir. Si la liste te réveille davantage, laisse-la. Une petite étude de laboratoire sur l’écriture au coucher [4] ne montre pas que cela aide chacun.
 
+Si écrire te relance dans tes pensées, tu peux essayer [les deux soupirs guidés du premier soir](/la-formation/#soir-1). L’exercice est gratuit et ne demande pas d’inscription.
+
 Si les pensées commencent après un réveil plutôt qu’au coucher, commence par les [repères pour te rendormir après un réveil à 4 h](/reveil-4h-du-matin/).
 
 ## Pourquoi les ruminations arrivent-elles le soir, au moment de dormir ?

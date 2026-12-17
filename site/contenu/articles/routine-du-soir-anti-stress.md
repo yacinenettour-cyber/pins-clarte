@@ -37,6 +37,8 @@ En sept étapes, des horaires réguliers jusqu'à la respiration lente une fois 
 6. **22 h 45, prépare ta chambre.** Il faut qu'elle soit sombre et silencieuse, entre 18 et 20 °C, et aérée chaque jour [1][4]. La nuit, la température de ton corps descend toute seule [3]. Une chambre fraîche l'accompagne dans ce sens.
 7. **Au lit, respire lentement.** Inspire par le nez pendant environ 4 secondes, puis souffle doucement pendant environ 6 secondes, et continue quelques minutes. Ça fait à peu près 6 respirations par minute, un rythme qui sollicite le [nerf vague](/nerf-vague/). C'est précisément celui qu'a étudié l'Université allemande du sport de Cologne en 2022, en rassemblant 223 études dans une revue de neurosciences. D'après ce travail, la respiration lente augmente la variabilité cardiaque liée au système nerveux parasympathique, celui du repos [7]. Tu préfères la [technique de respiration 4-7-8 pour dormir](/respiration-pour-dormir/) ? Elle est expliquée pas à pas, avec ce que valent ses études. Si c'est plutôt ton corps qui reste crispé, la [relaxation musculaire progressive de Jacobson](/relaxation-jacobson/) peut remplacer ou suivre cette respiration.
 
+Les soirs où tu n’as pas envie de compter tes respirations, tu peux suivre [les deux soupirs guidés avant d’éteindre](/la-formation/#soir-1), en accès libre.
+
 Une dernière chose, qu'on oublie souvent. Va te coucher quand le sommeil se montre (tu bâilles, tes paupières tombent, tes yeux piquent), et pas avant [1][4].
 
 ## Combien de temps y consacrer : 3, 10 ou 20 minutes ?

@@ -2022,7 +2022,7 @@ def construire_fichiers_techniques(articles):
     ecrire("style.css", CSS_SITE)
     shutil.copytree(os.path.join(RACINE, "contenu", "polices"), os.path.join(SORTIE, "polices"))
     shutil.copytree(os.path.join(RACINE, "contenu", "audio"), os.path.join(SORTIE, "audio"))
-    shutil.copytree(os.path.join(RACINE, "contenu", "videos"), os.path.join(SORTIE, "videos"))
+    shutil.copytree(os.path.join(RACINE, "contenu", "videos"), os.path.join(SORTIE, "videos"), dirs_exist_ok=True)
     copier_illustrations()
     ecrire("favicon.svg", LOGO.replace('aria-hidden="true"', 'xmlns="http://www.w3.org/2000/svg"'))
     # Logo PNG (données structurées) et image de partage par défaut.

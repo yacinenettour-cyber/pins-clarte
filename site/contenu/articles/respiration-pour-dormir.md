@@ -94,6 +94,8 @@ Le soupir cyclique, lui, a été testé à l'Université Stanford, face à la re
 
 Le soupir cyclique t'aidera donc plutôt à faire redescendre la pression en fin de journée qu'à t'endormir.
 
+Pour découvrir le geste sans suivre tout le protocole de l’étude, essaie [la courte vidéo des deux soupirs guidés](/la-formation/#soir-1), sans inscription.
+
 ## Et la méthode militaire pour dormir ?
 
 Telle qu'elle circule sur internet, la « méthode militaire » n'a jamais été évaluée dans une étude publiée (recherche dans la base PubMed, octobre 2026). Elle associe pourtant deux gestes qui, eux, ont été étudiés, relâcher ses muscles un à un puis occuper son esprit avec une image calme [7][8].
