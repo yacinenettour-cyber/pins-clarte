@@ -93,6 +93,8 @@ Si des idées noires accompagnent cette fatigue, appelle le 3114, le numéro nat
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
 
+Si tu te demandes si cette fatigue signifie que ton cortisol est trop haut ou trop bas, commence par [comprendre le rôle du cortisol et les limites d’un dosage isolé](/cortisol-hormone-du-stress/). La fatigue seule ne permet pas de déduire ton taux de cortisol.
+
 ## Questions fréquentes
 
 ### La fatigue nerveuse est-elle une maladie ?

@@ -1,28 +1,35 @@
 ---
-titre: Réveil à 4h du matin : pourquoi ça arrive et que faire sur le moment
-titre_seo: Réveil à 4h du matin : causes et gestes pour se rendormir
-description: Réveil nocturne à 4h du matin sans pouvoir te rendormir ? Sommeil plus léger, stress, cortisol, alcool : les causes, les bons gestes et quand consulter.
+titre: Réveil à 4 h du matin : quoi faire cette nuit et si ça se répète
+titre_seo: Réveil à 4 h du matin : que faire pour se rendormir ?
+description: Tu te réveilles à 4 h sans réussir à te rendormir ? Voici quoi faire sur le moment, les causes possibles à observer et les signes qui justifient un avis médical.
 slug: reveil-4h-du-matin
-mot_cle: réveil à 4h du matin
+mot_cle: réveil à 4 h du matin
 guide: sommeil
 maj: 2026-10-29
 image: Chambre plongée dans la pénombre bleutée de l'aube, une personne allongée sous la couette, le visage détendu, un réveil retourné face contre la table de nuit et des rideaux épais à peine entrouverts
 ---
 ## L'essentiel
-- En fin de nuit, le sommeil devient plus léger. C'est une période où l'on se réveille plus facilement.
-- Le stress, l'alcool du soir, la lumière ou un coucher trop précoce peuvent favoriser ces réveils.
-- Sur le moment, ne regarde pas l'heure et respire lentement. Si l'éveil se prolonge, lève-toi sous une lumière douce.
-- Si ça revient au moins trois nuits par semaine depuis plus d'un mois, ou avec une humeur basse, parles-en à ton médecin.
+- Si tu somnoles encore, ne change rien. Si tu es franchement éveillé et que l’agacement monte, lève-toi un moment si tu peux le faire sans risque. Reviens quand la somnolence revient.
+- L’heure du réveil n’identifie pas la cause. Regarde aussi ce qui t’a réveillé, ce qui te garde éveillé et comment tu te sens le lendemain.
+- Si les réveils se répètent et te gênent en journée, parle-en à ton médecin.
 
-Le réveil nocturne à 4h du matin, c'est un éveil en fin de nuit, au moment où le sommeil devient naturellement plus léger [1]. Il tient souvent à plusieurs choses à la fois. Ton sommeil est plus léger, ton cortisol remonte naturellement, et le stress ou l'alcool de la veille rendent cette période plus fragile. Quelques gestes simples peuvent t'aider à te rendormir, et si ces réveils s'installent, parles-en à ton médecin.
+Tu ouvres les yeux, il est 4 h passées. Deux minutes plus tard, tu calcules déjà le temps qu’il te reste avant de te lever. **Si tu somnoles encore, laisse passer l’éveil. Si tu es bien réveillé et que tu t’énerves au lit, fais une pause au calme, sous une lumière douce.** Inutile de lancer un chronomètre : le repère pour te recoucher, c’est le retour de la somnolence [9].
 
-Peut-être que tu connais la scène. Tu ouvres les yeux dans le noir, tu attrapes ton téléphone, il est quatre heures passées. Et c'est parti pour une heure à tourner dans ton lit.
+*Un mot de Yacine : regarder l’heure la nuit, c’est ce qui me mettait le plus la pression. Je voyais le temps passer et je pensais déjà à la fatigue du lendemain. C’est mon expérience, pas une preuve. La suite s’appuie sur les sources citées.*
 
-*Un mot de Yacine : regarder l'heure la nuit, c'est ce qui me mettait le plus la pression. Je voyais le temps passer et je pensais déjà à la fatigue du lendemain. Ça me gardait en alerte, et vouloir dormir à tout prix n'arrangeait rien. C'est mon expérience, pas une preuve. La suite s'appuie sur les études. Mon histoire est sur la page [à propos](/a-propos/).*
+## Réveil à 4 h du matin : que faire sur le moment ?
+
+1. **Tu piques encore du nez ?** Reste tranquille et laisse le téléphone de côté. Regarder l’heure peut relancer le calcul des heures de sommeil restantes [6].
+2. **Tu es bien réveillé et agacé ?** Si tu peux te lever sans risque, va lire quelques pages sur papier ou fais une activité tranquille ailleurs, sous une lumière douce. Recouche-toi quand tes paupières redeviennent lourdes [9]. Si tu dois te déplacer, garde assez de lumière pour le faire en sécurité.
+3. **La tête repart sur demain ?** Si un sujet précis doit être traité, note une seule action pour plus tard. Le [guide sur les pensées qui tournent la nuit](/ruminations-le-soir/) détaille quoi faire si la même idée revient.
+
+## Si ça se répète : que noter au réveil ?
+
+Note au matin l’heure approximative, ce que tu as remarqué au moment du réveil (bruit, envie d’uriner, gêne, pensée), puis ton état dans la journée. Ne te réveille pas exprès pour remplir le carnet. Par exemple : « Réveil vers 4 h, j’avais soif ; beaucoup de mal à repartir ; somnolence dans l’après-midi. » Si le problème dure, ces repères peuvent aider à en parler avec ton médecin [9].
 
 ## Pourquoi se réveille-t-on à 4h du matin ?
 
-Surtout parce que la fin de nuit est une période de sommeil plus léger [1], et que le cortisol y remonte naturellement [4]. Le stress, l'alcool du soir, la lumière ou un coucher trop précoce fragilisent encore ce moment [3][5].
+La fin de nuit contient moins de sommeil profond [1], mais l’heure seule ne dit pas ce qui t’a réveillé. Le bruit, le stress ou l’alcool peuvent jouer selon les nuits [3, 5]. Une remontée naturelle du cortisol ne permet pas de lui attribuer le réveil [4].
 
 ### Parce que la fin de nuit est naturellement plus légère
 
@@ -62,26 +69,6 @@ C'est mécanique, et c'est un piège fréquent quand on est fatigué. Si tu te c
 ### Parfois, un signal à écouter
 
 Un réveil précoce qui se répète peut parfois signaler une dépression. L'INSV rappelle que la dépression se traduit surtout par des éveils précoces, en milieu et en fin de nuit, et que l'insomnie peut en être le premier signe [3]. Ce n'est pas une raison pour t'inquiéter à chaque réveil. C'en est une pour rester attentif à ton humeur (voir « Quand consulter ? »).
-
-## Que faire en cas de réveil nocturne à 4h du matin ?
-
-Ne cherche pas à forcer le sommeil. Le but, c'est d'éviter de rallumer la machine, donc pas d'heure, pas de lumière, une respiration lente, et tu te lèves si l'éveil dure.
-
-| À faire | À éviter |
-|---|---|
-| Tourner ton réveil vers le mur [6] | Regarder l'heure [6] |
-| Rester dans l'obscurité [1] | Allumer un écran [1] |
-| Te lever si l'éveil dure plus d'une vingtaine de minutes [3] | Rester au lit à lutter [3] |
-| Te lever à ton heure habituelle le lendemain [2] | Faire de longues siestes [2] |
-
-Dans l'ordre, ça donne ceci.
-
-1. **Ne regarde pas l'heure.** Tang et ses collègues, au King's College, à Londres, ont demandé à des volontaires de surveiller une horloge en essayant de s'endormir (étude parue en 2007 dans une revue de thérapie comportementale et de psychiatrie expérimentale). Ceux-là se sont davantage inquiétés et ont mis plus de temps à trouver le sommeil, qu'ils dorment bien ou mal d'habitude [6]. Tourne ton réveil vers le mur et laisse ton téléphone hors de portée.
-2. **Reste dans le noir.** Pas d'écran, puisque la lumière freine la mélatonine [1].
-3. **Ralentis ta respiration.** Inspire par le nez sur 4 temps, expire lentement sur 6 temps, pendant quelques minutes. Compter offre à ton attention un appui plus neutre que tes soucis. Si tu n'aimes pas compter, l'audio de 10 minutes de [respiration guidée](/respiration-guidee/), sans voix, te donne ce rythme. Les autres techniques sont comparées dans l'article sur la [respiration pour dormir](/respiration-pour-dormir/).
-4. **Si l'éveil se prolonge, lève-toi.** L'INSV conseille de se lever et de faire autre chose quand on est éveillé depuis plus de 20 minutes [3]. Estime ce temps sans regarder l'heure. Quand tu te sens bien réveillé et que l'agacement monte, c'est le moment. Va dans une autre pièce, sous une lumière douce et basse, et fais quelque chose de calme, comme lire sur papier, écouter de la musique douce ou plier du linge. Reviens au lit quand la somnolence revient.
-5. **Si l'heure du lever approche, commence ta journée.** L'INSV recommande de ne pas chercher à prolonger ton sommeil à tout prix le matin, mais de te lever [3].
-6. **Le lendemain, garde ton rythme.** Lève-toi à ton heure habituelle, évite les [longues siestes](/sieste-combien-de-temps/) et va chercher la lumière du jour. Selon l'Inserm, des horaires irréguliers, des siestes qui entrecoupent la journée et le manque de lumière naturelle perturbent encore le sommeil des personnes insomniaques [2].
 
 ## Comment limiter les réveils nocturnes au quotidien ?
 
@@ -161,3 +148,4 @@ Si ce n'est pas seulement en fin de nuit, mais toute la nuit que le moindre brui
 6. [Sleeping with the enemy: clock monitoring in the maintenance of insomnia — Journal of Behavior Therapy and Experimental Psychiatry (Tang et al., King's College London), 2007](https://europepmc.org/article/MED/16793001)
 7. [Dépression de l'adulte : repérage et prise en charge initiale (infographie) — Haute Autorité de santé (HAS), 2017](https://www.has-sante.fr/upload/docs/application/pdf/2017-11/infographie_depression_adultes_webzine.pdf)
 8. [Le numéro national de prévention du suicide — Santé.fr, 2023](https://www.sante.fr/le-numero-national-de-prevention-du-suicide-0)
+9. [Comment mieux dormir à l’âge adulte ? — Assurance Maladie](https://www.ameli.fr/assure/sante/themes/insomnie-adulte/vivre-insomnie)

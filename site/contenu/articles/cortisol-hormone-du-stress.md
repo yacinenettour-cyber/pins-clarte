@@ -1,7 +1,7 @@
 ---
 titre: Cortisol, hormone du stress : son rôle, son rythme et les idées reçues
-titre_seo: Cortisol, hormone du stress : rôle et rythme sur 24 h
-description: Cortisol, hormone du stress : c'est quoi, quel lien entre le cortisol et le stress, pourquoi il culmine le matin et ce que cache le « visage cortisol ».
+titre_seo: Cortisol : définition, rôle et lien avec le stress
+description: Qu’est-ce que le cortisol, cette hormone du stress ? Découvre son rôle, pourquoi son taux change dans la journée et ce qu’un dosage ne permet pas de conclure.
 slug: cortisol-hormone-du-stress
 date: 2026-10-09
 mot_cle: cortisol hormone du stress
@@ -19,7 +19,7 @@ Le cortisol est une hormone de la famille des glucocorticoïdes. Les glandes sur
 
 ## Qu'est-ce que le cortisol ? Définition de l'hormone du stress
 
-C'est une hormone glucocorticoïde, produite par la partie externe (le cortex) des glandes surrénales. Ces deux petites glandes sont posées au-dessus des reins [1]. Chacune a deux parties, et elles ne font pas le même travail [1].
+**Le cortisol est une hormone fabriquée par les glandes surrénales, au-dessus des reins.** Il aide notamment le corps à mobiliser de l’énergie et participe à la réponse au stress. Il varie aussi naturellement au fil de la journée : un taux plus élevé le matin n’est pas à lui seul un signe de stress [1, 2].
 
 - **la partie interne (médullosurrénale)** libère l'adrénaline, qui agit sur la tension artérielle, la fréquence cardiaque et la transpiration ;
 - **la partie externe (le cortex)** fabrique notamment les glucocorticoïdes, dont le cortisol, et l'aldostérone, qui règle la tension et le sel dans le corps.
@@ -131,6 +131,12 @@ Un médecin qui soupçonne un vrai problème ne s'arrête pas à un chiffre.
 
 Quant aux études sur la « fatigue surrénalienne », elles utilisaient souvent des façons de mesurer le cortisol que les endocrinologues ne reconnaissent pas [7].
 
+## Un résultat isolé dit-il si tu es stressé ?
+
+Un résultat dépend notamment du moment du prélèvement et de la raison de l’examen. Par exemple, un taux mesuré tôt le matin ne s’interprète pas comme un taux mesuré le soir. Si un médecin suspecte un excès durable de cortisol, il choisit un examen adapté : l’Endocrine Society déconseille un dosage sanguin pris au hasard pour dépister le syndrome de Cushing [9]. Un test à domicile n’est pas un thermomètre du stress du quotidien.
+
+Si ta question vient surtout d’un [réveil à 4 h qui se répète](/reveil-4h-du-matin/), commence par observer ton sommeil. L’heure de réveil ne permet pas de déduire ton taux de cortisol.
+
 ## Quand consulter ?
 
 Va voir ton médecin traitant si tu remarques des changements physiques inhabituels, une fatigue avec vertiges, ou des signes de stress qui durent depuis plusieurs semaines. Cet article t'aide à comprendre ton corps, il ne remplace pas l'avis d'un médecin. Prends rendez-vous si tu remarques :
@@ -186,3 +192,4 @@ Comprendre ton cortisol change déjà la façon de le regarder. Tu n'as pas à l
 6. [Syndrome de Cushing — Manuels MSD pour le grand public](https://www.msdmanuals.com/fr/accueil/troubles-hormonaux-et-m%C3%A9taboliques/troubles-des-glandes-surr%C3%A9nales/syndrome-de-cushing)
 7. [Adrenal fatigue does not exist: a systematic review — BMC Endocrine Disorders (Cadegiani & Kater, Université fédérale de São Paulo), 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4997656/)
 8. [Insuffisance surrénalienne — Manuels MSD pour le grand public](https://www.msdmanuals.com/fr/accueil/troubles-hormonaux-et-m%C3%A9taboliques/troubles-des-glandes-surr%C3%A9nales/insuffisance-surr%C3%A9nalienne)
+9. [Diagnostic du syndrome de Cushing — recommandations de l’Endocrine Society](https://www.endocrine.org/clinical-practice-guidelines/diagnosis-of-cushing-syndrome)

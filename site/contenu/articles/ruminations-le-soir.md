@@ -1,7 +1,7 @@
 ---
-titre: Ruminations le soir : pourquoi ton cerveau s'emballe au coucher
-titre_seo: Ruminations le soir : comment arrêter de ruminer la nuit
-description: Ruminations le soir ou nocturnes : pourquoi ton cerveau ne s'arrête pas, et comment arrêter de ruminer la nuit avec 6 techniques étudiées.
+titre: Ruminations le soir : que faire quand ton cerveau s’emballe ?
+titre_seo: Ruminations le soir : quand le cerveau s’emballe la nuit
+description: Ton cerveau s’emballe la nuit ? Apprends à distinguer ce qui revient en boucle de ce qui demande une action, et choisis quoi essayer quand le sommeil ne vient pas.
 slug: ruminations-le-soir
 mot_cle: ruminations le soir
 guide: sommeil
@@ -12,11 +12,19 @@ image: Jeune femme allongée dans son lit à la lumière tamisée d'une lampe de
 - Les ruminations du soir viennent d'un mental resté en alerte. Dans le calme du lit, les soucis de la journée trouvent enfin de la place.
 - Chez de jeunes adultes, écrire sa liste de tâches du lendemain pendant cinq minutes avant d'éteindre a aidé à s'endormir plus vite.
 - Occuper ton esprit avec des images précises, ou ralentir ta respiration, détourne l'attention des pensées qui tournent.
-- Si le sommeil ne vient pas au bout d'une vingtaine de minutes, mieux vaut te lever et revenir au lit quand la somnolence arrive.
+- Si tu restes bien éveillé et que l’agacement monte, fais une pause hors du lit, si c’est possible et sûr. Reviens quand tu somnoles de nouveau.
 
 Les ruminations le soir (on parle aussi de ruminations nocturnes), ce sont ces pensées qui tournent en boucle au coucher, quand ton cerveau reste en « alerte » alors qu'il devrait ralentir [1]. La journée ne fait plus de bruit, alors les soucis en suspens prennent toute la place. Pour casser la boucle, quelques gestes simples peuvent aider. Vider ta tête sur papier, occuper ton esprit autrement, respirer lentement, ou tout simplement sortir du lit.
 
 *Un mot de Yacine : pendant deux ans, mes soirs ressemblaient à ça. Je réfléchissais trop, et plus j'essayais de dormir, plus je me mettais la pression. C'est pour ça que j'ai créé ce site. Ce qui suit ne vient pas de mon expérience mais des études et des organismes de santé. Mon histoire est sur la page [à propos](/a-propos/).*
+
+## Cerveau en ébullition la nuit : par quoi commencer ?
+
+**Si c’est une chose précise à faire**, note la prochaine action en une phrase : « Demain, je vérifie le rendez-vous avant d’envoyer le message. » Pas besoin de finir la liste ce soir.
+
+**Si la pensée change toutes les trente secondes**, inutile d’écrire un roman. Choisis une seule activité calme : quelques pages sur papier, ou un exercice déjà familier si tu y prends plaisir. Si la liste te réveille davantage, laisse-la. Une petite étude de laboratoire sur l’écriture au coucher [4] ne montre pas que cela aide chacun.
+
+Si les pensées commencent après un réveil plutôt qu’au coucher, commence par les [repères pour te rendormir après un réveil à 4 h](/reveil-4h-du-matin/).
 
 ## Pourquoi les ruminations arrivent-elles le soir, au moment de dormir ?
 

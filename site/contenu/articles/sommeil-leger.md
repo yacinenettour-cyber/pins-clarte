@@ -31,7 +31,7 @@ Il y a rarement une seule raison. Le moment de la nuit, l'âge, le niveau de str
 
 ### La fin de nuit est plus légère
 
-Les premiers cycles contiennent surtout du sommeil profond, alors que la fin de nuit fait plus de place au sommeil léger et au sommeil paradoxal [1]. Si c'est surtout au petit matin que le moindre bruit te tire du sommeil, c'est en partie normal. L'article sur le [réveil à 4h du matin](/reveil-4h-du-matin/) détaille ce qui se passe à ce moment-là et ce qu'il vaut mieux faire.
+Les premiers cycles contiennent surtout du sommeil profond, alors que la fin de nuit fait plus de place au sommeil léger et au sommeil paradoxal [1]. Si c'est surtout au petit matin que le moindre bruit te tire du sommeil, c'est en partie normal. Le [guide sur le réveil à 4 h du matin](/reveil-4h-du-matin/) distingue quoi faire cette nuit et quoi noter si le même réveil se répète.
 
 ### Le sommeil profond diminue avec l'âge
 

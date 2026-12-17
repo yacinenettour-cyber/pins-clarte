@@ -73,7 +73,7 @@ Il y a enfin la peur de dormir, tout simplement. À l'Université de Californie 
 
 Le lien marche dans les deux sens. Dans une synthèse parue en 2013 dans une revue américaine de psychiatrie, Anne Germain, de l'Université de Pittsburgh, conclut qu'un sommeil perturbé peut contribuer à de mauvaises réactions au stress et au trauma. Ce serait même un facteur sur lequel on peut agir, puisque des traitements ciblés sur le sommeil pourraient accélérer la guérison [9].
 
-Ce sont surtout des pensées qui tournent au moment de te coucher ? Lis notre article sur les [ruminations le soir](/ruminations-le-soir/). Plutôt une peur qui monte, avec le cœur qui bat ? Celui sur l'[angoisse le soir et la nuit](/angoisse-le-soir/) te parlera davantage.
+Ce sont surtout des pensées qui tournent au moment de te coucher ? Le [guide sur les pensées qui tournent en boucle au coucher](/ruminations-le-soir/) t’aide à choisir entre noter une action pour demain et laisser passer une pensée. Plutôt une peur qui monte, avec le cœur qui bat ? Celui sur l'[angoisse le soir et la nuit](/angoisse-le-soir/) te parlera davantage.
 
 ## Comment sortir de l'hypervigilance ? Ce qui aide
 
