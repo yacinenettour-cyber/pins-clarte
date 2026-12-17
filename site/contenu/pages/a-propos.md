@@ -82,7 +82,7 @@ Le détail de ces règles, l'ordre de priorité des sources et la façon de me s
 - **Un [test gratuit de stress et d'anxiété](/test-stress-anxiete/)** : le questionnaire GAD-7, un questionnaire reconnu, et ton profil (nuits, travail ou corps). Tout se calcule dans ton navigateur, sans inscription.
 - **Des [audios gratuits de respiration guidée](/respiration-guidee/)** de 3, 5 et 10 minutes, sans voix, pour respirer au rythme 4-6 les yeux fermés.
 - **Un guide gratuit**, « Quand le cerveau refuse de dormir », pour les soirs où le mental tourne en boucle. Tu le reçois par e-mail, puis quelques conseils pour tes soirées. Il est présenté sur la page [guide gratuit](/guides-gratuits/).
-- **Un programme payant**, « Quand le cerveau refuse de dormir » (37 €, paiement unique), pour calmer le mental le soir sur 28 soirs. C'est un outil de bien-être, pas un traitement. Tout est expliqué sur la page [la formation](/la-formation/).
+- **Un programme payant**, « Quand le cerveau refuse de dormir » (paiement unique), pour calmer le mental le soir sur 28 soirs. C'est un outil de bien-être, pas un traitement. Tout est expliqué sur la page [la formation](/la-formation/).
 
 ## Me contacter
 

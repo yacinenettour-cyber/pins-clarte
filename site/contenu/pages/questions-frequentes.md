@@ -64,7 +64,7 @@ Tu laisses ton adresse e-mail sur une page sécurisée hébergée par systeme.io
 
 ### Le programme payant est-il un traitement ?
 
-Non. « Quand le cerveau refuse de dormir » est un programme de bien-être de 37 €, en paiement unique, avec une garantie satisfait ou remboursé de 7 jours. Il ne remplace ni un traitement ni une thérapie. Son contenu est détaillé sur la page [la formation](/la-formation/).
+Non. « Quand le cerveau refuse de dormir » est un programme de bien-être payant, en paiement unique, avec une garantie satisfait ou remboursé de 7 jours. Il ne remplace ni un traitement ni une thérapie. Son contenu est détaillé sur la page [la formation](/la-formation/).
 
 ### Le site utilise-t-il des cookies ?
 

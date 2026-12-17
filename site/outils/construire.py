@@ -1022,7 +1022,7 @@ COMPARATIF_FORMATION = """| | Guide gratuit | Formation |
 | Ce qu'on y travaille | Une routine anti-rumination à faire au lit et des exercices pour calmer le mental le soir | Apaiser le système nerveux, sortir des ruminations sans lutter, un rituel du soir en 3 versions, les réveils nocturnes et les situations particulières (travail qui suit jusqu'au lit, nuits hachées de parent, horaires décalés) |
 | Le rythme | Un calendrier de 30 jours | Le parcours des 28 soirs : une action par soir, avec une auto-évaluation aux jours 1, 14 et 28 |
 | Les audios | Aucun | Des audios guidés à écouter au lit, dont un audio express d’environ 2 minutes |
-| Le prix | Gratuit | 37 €, paiement unique, garantie de 7 jours |"""
+| L’accès | Gratuit | Programme payant, paiement unique, garantie de 7 jours |"""
 
 
 def construire_formation():
@@ -1032,7 +1032,7 @@ def construire_formation():
         return f'<ul class="{classe}">' + "".join(f"<li>{e(p)}</li>" for p in points) + "</ul>"
     modules = "".join(f'<div class="module"><h3>{e(t)}</h3><p>{e(d)}</p></div>' for t, d in f["modules"])
     faq = "".join(f"<h3>{e(q)}</h3><p>{e(r)}</p>" for q, r in f["faq"])
-    prix = f"""<div class="prix"><p class="montant">{e(f['prix'])}</p><p>{e(f['prix_detail'])}</p>
+    prix = f"""<div class="prix"><p><strong>Programme payant</strong> · {e(f['prix_detail'])}</p>
 <a class="bouton" href="{achat}">{e(f['bouton'])}</a>
 <p class="petit">{e(f['garantie'])}</p>
 <p class="petit">Paiement sécurisé sur systeme.io (carte bancaire ou Apple Pay). <a href="{f['url_cgv']}">Conditions générales de vente</a>.</p></div>"""
@@ -1092,8 +1092,6 @@ def construire_formation():
         "name": f["titre"], "description": f["sous_titre"], "inLanguage": SITE["langue"],
         "provider": {"@id": URL + "/#organisation", "@type": "Organization", "name": SITE["nom"], "url": URL + "/"},
         "url": URL + "/la-formation/",
-        "offers": {"@type": "Offer", "price": f["prix_valeur"], "priceCurrency": "EUR", "category": "Paid",
-                   "availability": "https://schema.org/InStock", "url": f["url"]},
         "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Online"},
         # Ce que le programme apprend (audit du 13/10/2026 : des compétences, pas des titres de modules ni une durée fausse).
         "teaches": ["Calmer son système nerveux le soir", "Sortir des ruminations au coucher",
@@ -1102,7 +1100,7 @@ def construire_formation():
     schema_faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in f["faq"]]}
     ecrire("la-formation/index.html", page("Formation sommeil : le programme des 28 soirs",
-                                           "Programme en ligne pour calmer le mental le soir : 6 modules courts, audios guidés, parcours de 28 soirs, kit de fiches. 37 €, garantie 7 jours.",
+                                           "Programme en ligne pour calmer le mental le soir : 6 modules courts, audios guidés, parcours de 28 soirs, kit de fiches. Essaie le premier soir gratuitement.",
                                            "/la-formation/", contenu, [schema_cours, schema_faq, schema_ariane],
                                            nav="/la-formation/", sans_guide=True))
 
@@ -1987,7 +1985,7 @@ def construire_fichiers_techniques(articles):
         f = SITE["formation"]
         lignes += ["", "## Formation payante", "",
                    f"- [{f['titre']}]({URL}/la-formation/): programme en ligne pour calmer le mental le soir — "
-                   + "; ".join(t for t, _ in f["modules"]) + f". {f['prix']}, {f['prix_detail']}, garantie 7 jours."
+                   + "; ".join(t for t, _ in f["modules"]) + f". {f['prix_detail']}, garantie 7 jours."
                    " Outils de bien-être, pas un traitement médical."]
     lignes += ["", "## Optional", "",
                f"- [Texte intégral de tous les articles]({URL}/llms-full.txt)",
