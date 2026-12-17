@@ -1041,10 +1041,35 @@ def construire_formation():
 <p class="surtitre">La formation Clarté Mentale</p>
 <h1>{e(f['titre'])}</h1>
 <p class="chapo">{e(f['sous_titre'])}</p>
+<p><a href="#soir-1">Essayer le premier exercice, sans inscription ↓</a></p>
 {prix}
 <h2>Tu te reconnais dans ces soirées ?</h2>
 {liste(f['reconnais'])}
 <p>Ce n'est pas un manque de volonté. Quand la journée a été lourde, le corps peut rester en mode alerte au moment de se coucher : le cœur bat un peu vite, la respiration reste haute, et le mental continue de « surveiller ». Chercher à forcer le sommeil entretient souvent cette alerte. Le programme part de là : aider le corps à se sentir en sécurité, soir après soir, pour que le sommeil puisse revenir. Pour comprendre ce mécanisme, tu peux lire <a href="/calmer-son-systeme-nerveux/">comment calmer son système nerveux</a> et <a href="/ruminations-le-soir/">pourquoi le cerveau s'emballe le soir</a>.</p>
+<section id="soir-1" aria-labelledby="titre-soir-1" style="margin:30px 0;padding:clamp(16px,4vw,28px);border:1px solid var(--lisere-fort);border-radius:var(--rayon);background:var(--verre)">
+<p class="surtitre">Aperçu gratuit · Soir 1 sur 28</p>
+<h2 id="titre-soir-1" style="margin:10px 0 8px">Essaie cinq soupirs lents avant d’éteindre</h2>
+<p>Quand tu te couches, prends un instant pour remarquer où tu te sens tendu : les épaules, la mâchoire, ou ailleurs. Puis essaie ces trois gestes, sans chercher à remplir tes poumons au maximum.</p>
+<ol style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:10px;list-style-position:inside;margin:16px 0;padding:0">
+<li style="background:var(--verre);border:1px solid var(--lisere);border-radius:14px;padding:12px">
+<svg aria-hidden="true" focusable="false" viewBox="0 0 64 34" width="64" height="34" fill="none" stroke="var(--brume)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:block;margin-bottom:8px"><path d="M5 29c26 0 28-23 51-23m-8 0h8v8"/></svg>
+<strong>Inspire.</strong> Prends une inspiration tranquille par le nez.</li>
+<li style="background:var(--verre);border:1px solid var(--lisere);border-radius:14px;padding:12px">
+<svg aria-hidden="true" focusable="false" viewBox="0 0 64 34" width="64" height="34" fill="none" stroke="var(--brume)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:block;margin-bottom:8px"><path d="M5 26h21c8 0 7-14 17-14h14m-8-7 8 7-8 7"/></svg>
+<strong>Ajoute un peu d’air.</strong> Prends une toute petite deuxième inspiration, sans forcer.</li>
+<li style="background:var(--verre);border:1px solid var(--lisere);border-radius:14px;padding:12px">
+<svg aria-hidden="true" focusable="false" viewBox="0 0 64 34" width="64" height="34" fill="none" stroke="var(--brume)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="display:block;margin-bottom:8px"><path d="M5 6c23 0 22 21 51 21m-8-8 8 8-8 6"/></svg>
+<strong>Expire doucement.</strong> Laisse sortir l’air par la bouche, plus lentement que tu ne l’as pris.</li>
+</ol>
+<p><strong>Repère audio facultatif · 45 s</strong><br><span id="soir-1-audio-aide" class="petit">Deux notes montantes pour les inspirations, une note descendante pour l’expiration. Le motif se répète cinq fois. Si le rythme ne te convient pas, fais l’exercice sans audio.</span></p>
+<audio controls preload="none" src="/audio/soir-1-cinq-soupirs.mp3" aria-label="Repère audio pour cinq soupirs lents" aria-describedby="soir-1-audio-aide" style="display:block;width:100%;margin-bottom:16px"><a href="/audio/soir-1-cinq-soupirs.mp3">Écouter le repère audio</a></audio>
+<p>Reviens à ta respiration habituelle si tu ressens un inconfort. À la fin, remarque simplement ce qui a changé ou non. Par exemple : <em>« Épaules serrées au départ. Mâchoire un peu moins crispée à la fin. »</em> Il n’y a rien à compter ni à réussir.</p>
+<div style="padding-top:16px;border-top:1px solid var(--lisere-fort)">
+<h3 style="margin:0 0 6px">Tu veux d’autres exercices à essayer ?</h3>
+<p>Reçois le guide gratuit pour les soirs où les pensées tournent en boucle. Tu recevras aussi des conseils par e-mail et une présentation de la formation. Tu peux te désinscrire à tout moment.</p>
+<a class="bouton" href="https://lp.contactapaisement-mental.fr/tonguide?utm_source=site&amp;utm_medium=page&amp;utm_campaign=apercu-formation&amp;utm_content=soir-1">Recevoir le guide gratuit</a>
+</div>
+</section>
 <h2>Ce que contient le programme</h2>
 <p>6 modules, près de 30 leçons courtes et sans jargon, des audios guidés et un kit de fiches à imprimer. Accès depuis ton téléphone, ta tablette ou ton ordinateur.</p>
 <div class="modules">{modules}</div>
