@@ -1021,7 +1021,7 @@ COMPARATIF_FORMATION = """| | Guide gratuit | Formation |
 | Format | Un PDF à télécharger | 6 modules, près de 30 leçons courtes, des audios guidés et un kit de 7 fiches à imprimer |
 | Ce qu'on y travaille | Une routine anti-rumination à faire au lit et des exercices pour calmer le mental le soir | Apaiser le système nerveux, sortir des ruminations sans lutter, un rituel du soir en 3 versions, les réveils nocturnes et les situations particulières (travail qui suit jusqu'au lit, nuits hachées de parent, horaires décalés) |
 | Le rythme | Un calendrier de 30 jours | Le parcours des 28 soirs : une action par soir, avec une auto-évaluation aux jours 1, 14 et 28 |
-| Les audios | Aucun | Des audios guidés à écouter au lit, dont un audio express de 3 minutes |
+| Les audios | Aucun | Des audios guidés à écouter au lit, dont un audio express de 2 min 07 |
 | Le prix | Gratuit | 37 €, paiement unique, garantie de 7 jours |"""
 
 
