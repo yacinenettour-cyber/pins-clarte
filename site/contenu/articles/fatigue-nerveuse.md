@@ -16,7 +16,7 @@ image: Femme allongée dans un lit aux draps blancs, les yeux fermés, un bras �
 - Ce qui aide le mieux d'après les études : des pauses courtes et régulières, des nuits suffisantes et une activité physique régulière.
 - Une fatigue qui dure plusieurs semaines sans raison claire doit être montrée à un médecin : une anémie, un problème de thyroïde, un diabète ou une apnée du sommeil peuvent donner la même impression.
 
-Tu as passé la journée assis, tu n'as porté aucun carton, et pourtant le soir tu n'as plus la force de répondre à un message. C'est ce que beaucoup de gens appellent la fatigue nerveuse. Elle est bien réelle, mais elle ne se soigne pas comme une fatigue physique, et elle peut aussi cacher autre chose.
+Tu as passé la journée assis, tu n'as porté aucun carton, et pourtant le soir tu n'as plus la force de répondre à un message. C'est ce que beaucoup de gens appellent la fatigue nerveuse. Cette fatigue est réelle, mais le mot « nerveuse » ne dit pas ce qui la cause.
 
 ## Qu'est-ce que la fatigue nerveuse ?
 
@@ -81,6 +81,12 @@ Une méta-analyse de l'université de Géorgie a regroupé les essais sur le suj
 ### Alléger ce qui tourne en arrière-plan
 Penser à tout, tout le temps, fatigue autant qu'une longue tâche. Si c'est ton cas, l'article sur la [charge mentale](/charge-mentale/) donne des méthodes simples pour vider un peu la tête.
 
+## Fatigue ou somnolence : mettre des mots sur ce que tu ressens
+
+« Je me sens vidé après une heure de travail » et « je m’assoupis en lisant alors que je voulais rester éveillé » ne décrivent pas la même chose. Le second exemple évoque plutôt de la somnolence. Tu peux aussi éprouver les deux. Si tu as tendance à t’endormir involontairement en journée et que cela se répète, parle-en à ton médecin ; ne conduis pas si tu te sens somnolent [12].
+
+**Exemple fictif de note :** « Cette semaine, j’ai dormi environ sept heures par nuit. Je traîne dès le réveil, j’ai du mal à me concentrer après le repas et j’ai dû laisser plusieurs tâches de côté. » Pour préparer un rendez-vous, quelques notes sur ton sommeil, tes activités et ce que tu n’arrives plus à faire sont plus parlantes que le seul mot « fatigue ». Ne retarde pas une consultation pour terminer ton relevé si la fatigue persiste ou s’accompagne d’autres symptômes [11].
+
 ## Quand consulter ?
 
 Le NHS conseille de consulter son médecin si tu es fatigué depuis plusieurs semaines sans raison évidente, si la fatigue te gêne dans ta vie de tous les jours, ou si elle s'accompagne d'autres signes comme une perte de poids, un changement d'humeur ou des ronflements avec des pauses de respiration la nuit [4]. Le médecin peut prescrire une prise de sang pour vérifier notamment l'anémie, le diabète et la thyroïde [4].
@@ -127,3 +133,5 @@ Si ta fatigue vient surtout de la tête qui ne s'arrête pas, commence par l'art
 8. ["Give me a break!" A systematic review and meta-analysis on the efficacy of micro-breaks for increasing well-being and performance — PLoS One (Albulescu et al., université de l'Ouest de Timișoara), 2022](https://pubmed.ncbi.nlm.nih.gov/36044424/)
 9. [Effects of chronic exercise on feelings of energy and fatigue: a quantitative synthesis — Psychological Bulletin (Puetz et al., université de Géorgie), 2006](https://pubmed.ncbi.nlm.nih.gov/17073524/)
 10. [Le numéro national de prévention du suicide — Santé.fr, 2023](https://www.sante.fr/le-numero-national-de-prevention-du-suicide-0)
+11. [Asthénie : que faire et quand consulter ? — Assurance Maladie](https://www.ameli.fr/assure/sante/themes/asthenie-fatigue/bons-reflexes-cas-faut-consulter)
+12. [Somnolence et endormissements dans la journée : que faire ? — Assurance Maladie](https://www.ameli.fr/assure/sante/themes/somnolence-diurne/que-faire-somnolence)

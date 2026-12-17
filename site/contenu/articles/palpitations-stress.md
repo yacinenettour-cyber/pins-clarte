@@ -83,7 +83,7 @@ D'abord, vérifier qu'il n'y a aucun signe d'urgence [2]. Ensuite, observer, ral
 - **Mesure si tu peux.** Avec un tensiomètre, note ta fréquence cardiaque pendant les palpitations. Une montre connectée qui fait un court enregistrement du cœur peut aussi servir [2]. C'est précieux, car l'électrocardiogramme fait au cabinet tombe rarement au moment des palpitations [3].
 - **Ralentis ta respiration.** L'Assurance maladie conseille la relaxation et les exercices respiratoires pour réduire le stress et l'anxiété quand ils sont en cause [2]. La [respiration carrée](/respiration-carree/) ou le [minuteur de respiration](/exercices-respiration/) du site donnent un rythme à suivre.
 
-Si un médecin t'a déjà diagnostiqué une maladie de Bouveret, il t'a peut-être appris des gestes pour faire céder la crise, comme boire un grand verre d'eau fraîche, ou inspirer à fond puis souffler bouche fermée et nez pincé [1]. Ces gestes concernent ce trouble précis, ils ne remplacent pas un avis médical pour des palpitations qu'on ne connaît pas encore.
+Si un médecin a déjà identifié la cause des épisodes et t’a donné des consignes, suis-les. N’essaie pas seul une manœuvre destinée à un trouble du rythme non diagnostiqué.
 
 ### Au quotidien
 
@@ -128,6 +128,12 @@ Tu te couches, la maison est calme, et tu entends ton cœur dans l'oreiller. Ça
 Le manque de sommeil fait aussi partie des causes de palpitations [1][4], tout comme l'apnée du sommeil [1]. Des pauses respiratoires pendant le sommeil sont d'ailleurs une raison de consulter [2]. Si tu te réveilles en pleine crise d'angoisse, avec le cœur qui bat, la peur et le souffle court, l'article sur l'[angoisse le soir](/angoisse-le-soir/) explique comment la traverser.
 
 Et si c'est le stress de la journée qui te suit jusqu'au lit, le guide gratuit « Quand le cerveau refuse de dormir » propose une routine du soir contre les pensées qui tournent en boucle. Il ne traite pas les palpitations elles-mêmes.
+
+## Palpitations au réveil : que noter avant la consultation ?
+
+En dehors d’une situation urgente, note si les battements commencent **dès l’ouverture des yeux** ou **au moment où tu te lèves**. Indique aussi si ça commence d’un coup, combien de temps ça dure, si le rythme te paraît régulier et ce que tu ressens en même temps [2]. L’heure seule ne permet pas de dire si c’est lié au stress.
+
+**Exemple fictif à montrer au médecin :** « Mardi, vers 6 h 40, déjà réveillé et encore allongé. Battements forts, début net, environ deux minutes. Épisode similaire samedi. » Si tu as déjà un enregistrement fait pendant l’épisode, apporte-le en consultation. Un résultat normal sur ta montre ne suffit pas à exclure un problème : n’attends pas de mesurer quoi que ce soit en présence des signes d’urgence indiqués plus haut [2, 3].
 
 ## Quand consulter ?
 

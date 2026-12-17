@@ -122,6 +122,12 @@ Pour savoir d'où viennent tes symptômes, ton médecin te demandera depuis quan
 
 Pour faire le point sur ton anxiété, le [test de stress et d'anxiété](/test-stress-anxiete/) se remplit en 2 minutes. Il ne remplace pas une consultation, mais il te donne des repères pour en parler.
 
+## Symptômes physiques du stress chronique : quoi observer s’ils reviennent ?
+
+Le plus utile est de décrire un **changement par rapport à ton état habituel**. Par exemple : « Depuis trois semaines, j’ai la nuque tendue en fin de journée et je dors moins bien. La tension diminue certains jours de repos, mais pas tous. » Ce genre de détail est plus utile qu’une liste de symptômes cochés. L’INRS décrit notamment des douleurs, des troubles digestifs et des difficultés de sommeil quand les situations stressantes persistent [1].
+
+Si tu veux prendre une note, garde trois repères : **où** tu le ressens, **quand** ça apparaît et **ce que ça t’empêche de faire**. Un symptôme qui revient dans une situation tendue n’est pas forcément dû au stress. S’il devient fréquent, s’aggrave ou te gêne, parle-en à un médecin. Si c’est surtout l’épuisement qui t’inquiète, le [guide sur la fatigue nerveuse](/fatigue-nerveuse/) propose un exemple de relevé à apporter en consultation.
+
 ## Quand consulter ?
 
 Consulte ton médecin traitant dès que des symptômes physiques durent, reviennent ou t'inquiètent, même si tu penses qu'ils viennent du stress. Certains signes demandent d'appeler le 15 ou le 112 tout de suite.
