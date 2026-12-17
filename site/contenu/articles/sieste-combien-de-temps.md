@@ -125,6 +125,8 @@ Ce n'est pas un problème. Rester quelques minutes les yeux fermés, au calme, e
 
 ## Pour aller plus loin
 
+Après le travail de nuit, ne confonds pas sieste et sommeil principal : notre guide explique comment [dormir en rentrant d’un poste de nuit](/dormir-jour-travail-nuit-bruit/).
+
 Si le coup de barre de l'après-midi s'ajoute à une fatigue qui ne te quitte pas, l'article sur la [fatigue nerveuse](/fatigue-nerveuse/) en explique les causes. Si tu te réveilles déjà épuisé le matin, lis celui sur le [réveil fatigué](/reveil-fatigue-le-matin/). Et si ce sont tes pensées du soir qui raccourcissent tes nuits, le guide gratuit « Quand le cerveau refuse de dormir » propose une routine anti-rumination à faire au lit, des exercices pour calmer le mental le soir et un calendrier de 30 jours, sans matériel.
 
 ## Sources

@@ -136,6 +136,8 @@ Oui. Chez les personnes anxieuses, c'est surtout l'endormissement qui coince [3]
 
 ## Pour aller plus loin
 
+Si la pression monte surtout les veilles où tu dois partir tôt, essaie ces repères pour [dormir quand tu dois te lever tôt](/impossible-dormir-lever-tot/).
+
 Si cette angoisse te suit jusqu'au lit, le guide gratuit « Quand le cerveau refuse de dormir » propose une routine à faire directement au lit, des exercices pour calmer ton mental le soir et un calendrier de 30 jours, sans matériel.
 
 Tu te réveilles plutôt vers 4 h sans réussir à te rendormir ? Lis ce qu'il faut faire en cas de [réveil à 4 h du matin](/reveil-4h-du-matin/). Si c'est le moindre bruit qui te réveille, l'article sur le [sommeil léger](/sommeil-leger/) t'aidera à comprendre pourquoi. Si l'angoisse te serre plutôt dès le réveil, l'article sur l'[angoisse le matin](/angoisse-le-matin/) est fait pour toi. Si tu restes en alerte même dans la journée, à sursauter au moindre bruit, va voir notre article sur l'[hypervigilance](/hypervigilance/). Et si l'angoisse se loge surtout dans ton ventre, l'article sur la [boule au ventre](/boule-au-ventre/) explique d'où vient cette sensation et quand consulter.

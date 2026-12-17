@@ -93,6 +93,25 @@
    "alt": "Femme qui marche sur un chemin en forêt",
    "credit": "Photo : Pexels"
   },
+  "dormir-jour-travail-nuit-bruit": {
+   "categorie": "sommeil",
+   "image": "pexels-6753359.jpg",
+   "alt": "Femme allongée sur le dos dans un lit aux draps clairs, vue d'en haut, les yeux grands ouverts et les bras le long du corps, dans une lumière chaude",
+   "credit": "Photo : Pexels"
+  },
+  "impossible-dormir-lever-tot": {
+   "categorie": "sommeil",
+   "image": "unsplash-RiFW3Von_as.jpg",
+   "alt": "Personne assise dans son lit la nuit, les mains sur les tempes, l'air inquiet",
+   "credit": "Photo : Samir Vanegas / Unsplash",
+   "formation": true
+  },
+  "retrouver-rythme-sommeil-apres-fetes": {
+   "categorie": "sommeil",
+   "image": "unsplash-SL1nMVBtrrY.jpg",
+   "alt": "Femme assise dans son lit sous une couette rayée, une main sur les yeux pour se protéger du soleil du matin",
+   "credit": "Photo : Gaofeng You / Unsplash"
+  },
   "alimentation-anti-stress": {
    "categorie": "stress",
    "image": "alimentation-anti-stress.jpg",

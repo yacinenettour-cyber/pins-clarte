@@ -121,6 +121,8 @@ Les études sur la caféine contre l'inertie du sommeil portent surtout sur un c
 
 ## Pour aller plus loin
 
+Si c’est surtout ton horaire qui a glissé pendant les vacances, commence par [retrouver un rythme de sommeil régulier](/retrouver-rythme-sommeil-apres-fetes/).
+
 Si tu te réveilles plutôt au milieu de la nuit, lis l'article sur le [réveil à 4 h du matin](/reveil-4h-du-matin/). Si ton sommeil est fragile et que le moindre bruit te réveille, celui sur le [sommeil léger](/sommeil-leger/) te parlera. Et si la fatigue te suit toute la journée, même après une bonne nuit, va voir l'article sur la [fatigue nerveuse](/fatigue-nerveuse/).
 
 ## Sources

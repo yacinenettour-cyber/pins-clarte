@@ -161,6 +161,8 @@ Oui. Ce sont deux noms pour les mêmes pensées qui tournent en boucle sans jama
 
 ## Pour aller plus loin
 
+Si c’est l’alarme du lendemain qui fait tourner les pensées, lis plutôt quoi faire quand il est [impossible de dormir avant un réveil tôt](/impossible-dormir-lever-tot/).
+
 Si tes soirées ressemblent souvent à ce manège, le guide gratuit « Quand le cerveau refuse de dormir » peut t'accompagner pas à pas. Tu y trouveras une routine anti-rumination à faire directement au lit, des exercices pour calmer ton mental le soir et un calendrier de 30 jours pour installer ces gestes en douceur. Aucun matériel n'est nécessaire, ton lit et quelques minutes suffisent.
 
 Au lit, quand les pensées tournent, l'[audio de respiration guidée de 10 minutes](/respiration-guidee/) peut t'aider à ralentir, les yeux fermés. Et si ce sont tes muscles qui restent tendus, la [relaxation Jacobson](/relaxation-jacobson/) se fait elle aussi au lit, zone par zone. Quand tout commence bien avant le coucher, dès la sortie du bureau, l'article pour [déconnecter du travail le soir](/deconnecter-du-travail/) prend le problème plus tôt dans la soirée.

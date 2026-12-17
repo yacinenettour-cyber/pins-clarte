@@ -120,6 +120,8 @@ Les preuves sont très faibles pour l'instant, et certaines études trouvent mê
 
 ## Pour aller plus loin
 
+Si tu dors en journée après une garde, voici comment [protéger ton sommeil au retour du travail de nuit](/dormir-jour-travail-nuit-bruit/).
+
 Si ton sommeil devient léger parce que ta tête repart dès que tu ouvres un œil, le guide gratuit « Quand le cerveau refuse de dormir » propose une routine anti-rumination à faire au lit, des exercices pour calmer le mental le soir et un calendrier de 30 jours, sans matériel. Pour les réveils qui tombent toujours au petit matin, lis aussi l'article sur le [réveil à 4h du matin](/reveil-4h-du-matin/).
 
 ## Sources
