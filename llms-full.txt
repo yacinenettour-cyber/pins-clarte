@@ -2545,6 +2545,12 @@ Pour savoir d'où viennent tes symptômes, ton médecin te demandera depuis quan
 
 Pour faire le point sur ton anxiété, le [test de stress et d'anxiété](/test-stress-anxiete/) se remplit en 2 minutes. Il ne remplace pas une consultation, mais il te donne des repères pour en parler.
 
+## Symptômes physiques du stress chronique : quoi observer s’ils reviennent ?
+
+Le plus utile est de décrire un **changement par rapport à ton état habituel**. Par exemple : « Depuis trois semaines, j’ai la nuque tendue en fin de journée et je dors moins bien. La tension diminue certains jours de repos, mais pas tous. » Ce genre de détail est plus utile qu’une liste de symptômes cochés. L’INRS décrit notamment des douleurs, des troubles digestifs et des difficultés de sommeil quand les situations stressantes persistent [1].
+
+Si tu veux prendre une note, garde trois repères : **où** tu le ressens, **quand** ça apparaît et **ce que ça t’empêche de faire**. Un symptôme qui revient dans une situation tendue n’est pas forcément dû au stress. S’il devient fréquent, s’aggrave ou te gêne, parle-en à un médecin. Si c’est surtout l’épuisement qui t’inquiète, le [guide sur la fatigue nerveuse](/fatigue-nerveuse/) propose un exemple de relevé à apporter en consultation.
+
 ## Quand consulter ?
 
 Consulte ton médecin traitant dès que des symptômes physiques durent, reviennent ou t'inquiètent, même si tu penses qu'ils viennent du stress. Certains signes demandent d'appeler le 15 ou le 112 tout de suite.
@@ -3517,7 +3523,7 @@ Le plus simple : desserrer les dents, lèvres fermées, plusieurs fois par jour 
 Adresse : https://www.contactapaisement-mental.fr/fatigue-nerveuse/
 Mis à jour le 30 octobre 2026 — par Yacine
 
-Tu as passé la journée assis, tu n'as porté aucun carton, et pourtant le soir tu n'as plus la force de répondre à un message. C'est ce que beaucoup de gens appellent la fatigue nerveuse. Elle est bien réelle, mais elle ne se soigne pas comme une fatigue physique, et elle peut aussi cacher autre chose.
+Tu as passé la journée assis, tu n'as porté aucun carton, et pourtant le soir tu n'as plus la force de répondre à un message. C'est ce que beaucoup de gens appellent la fatigue nerveuse. Cette fatigue est réelle, mais le mot « nerveuse » ne dit pas ce qui la cause.
 
 ## L'essentiel
 
@@ -3590,6 +3596,12 @@ Une méta-analyse de l'université de Géorgie a regroupé les essais sur le suj
 ### Alléger ce qui tourne en arrière-plan
 Penser à tout, tout le temps, fatigue autant qu'une longue tâche. Si c'est ton cas, l'article sur la [charge mentale](/charge-mentale/) donne des méthodes simples pour vider un peu la tête.
 
+## Fatigue ou somnolence : mettre des mots sur ce que tu ressens
+
+« Je me sens vidé après une heure de travail » et « je m’assoupis en lisant alors que je voulais rester éveillé » ne décrivent pas la même chose. Le second exemple évoque plutôt de la somnolence. Tu peux aussi éprouver les deux. Si tu as tendance à t’endormir involontairement en journée et que cela se répète, parle-en à ton médecin ; ne conduis pas si tu te sens somnolent [12].
+
+**Exemple fictif de note :** « Cette semaine, j’ai dormi environ sept heures par nuit. Je traîne dès le réveil, j’ai du mal à me concentrer après le repas et j’ai dû laisser plusieurs tâches de côté. » Pour préparer un rendez-vous, quelques notes sur ton sommeil, tes activités et ce que tu n’arrives plus à faire sont plus parlantes que le seul mot « fatigue ». Ne retarde pas une consultation pour terminer ton relevé si la fatigue persiste ou s’accompagne d’autres symptômes [11].
+
 ## Quand consulter ?
 
 Le NHS conseille de consulter son médecin si tu es fatigué depuis plusieurs semaines sans raison évidente, si la fatigue te gêne dans ta vie de tous les jours, ou si elle s'accompagne d'autres signes comme une perte de poids, un changement d'humeur ou des ronflements avec des pauses de respiration la nuit [4]. Le médecin peut prescrire une prise de sang pour vérifier notamment l'anémie, le diabète et la thyroïde [4].
@@ -3638,6 +3650,8 @@ Une activité intense peut fatiguer sur le moment. Pratiquée régulièrement et
 8. ["Give me a break!" A systematic review and meta-analysis on the efficacy of micro-breaks for increasing well-being and performance — PLoS One (Albulescu et al., université de l'Ouest de Timișoara), 2022](https://pubmed.ncbi.nlm.nih.gov/36044424/)
 9. [Effects of chronic exercise on feelings of energy and fatigue: a quantitative synthesis — Psychological Bulletin (Puetz et al., université de Géorgie), 2006](https://pubmed.ncbi.nlm.nih.gov/17073524/)
 10. [Le numéro national de prévention du suicide — Santé.fr, 2023](https://www.sante.fr/le-numero-national-de-prevention-du-suicide-0)
+11. [Asthénie : que faire et quand consulter ? — Assurance Maladie](https://www.ameli.fr/assure/sante/themes/asthenie-fatigue/bons-reflexes-cas-faut-consulter)
+12. [Somnolence et endormissements dans la journée : que faire ? — Assurance Maladie](https://www.ameli.fr/assure/sante/themes/somnolence-diurne/que-faire-somnolence)
 
 ---
 
@@ -4251,7 +4265,7 @@ D'abord, vérifier qu'il n'y a aucun signe d'urgence [2]. Ensuite, observer, ral
 - **Mesure si tu peux.** Avec un tensiomètre, note ta fréquence cardiaque pendant les palpitations. Une montre connectée qui fait un court enregistrement du cœur peut aussi servir [2]. C'est précieux, car l'électrocardiogramme fait au cabinet tombe rarement au moment des palpitations [3].
 - **Ralentis ta respiration.** L'Assurance maladie conseille la relaxation et les exercices respiratoires pour réduire le stress et l'anxiété quand ils sont en cause [2]. La [respiration carrée](/respiration-carree/) ou le [minuteur de respiration](/exercices-respiration/) du site donnent un rythme à suivre.
 
-Si un médecin t'a déjà diagnostiqué une maladie de Bouveret, il t'a peut-être appris des gestes pour faire céder la crise, comme boire un grand verre d'eau fraîche, ou inspirer à fond puis souffler bouche fermée et nez pincé [1]. Ces gestes concernent ce trouble précis, ils ne remplacent pas un avis médical pour des palpitations qu'on ne connaît pas encore.
+Si un médecin a déjà identifié la cause des épisodes et t’a donné des consignes, suis-les. N’essaie pas seul une manœuvre destinée à un trouble du rythme non diagnostiqué.
 
 ### Au quotidien
 
@@ -4296,6 +4310,12 @@ Tu te couches, la maison est calme, et tu entends ton cœur dans l'oreiller. Ça
 Le manque de sommeil fait aussi partie des causes de palpitations [1][4], tout comme l'apnée du sommeil [1]. Des pauses respiratoires pendant le sommeil sont d'ailleurs une raison de consulter [2]. Si tu te réveilles en pleine crise d'angoisse, avec le cœur qui bat, la peur et le souffle court, l'article sur l'[angoisse le soir](/angoisse-le-soir/) explique comment la traverser.
 
 Et si c'est le stress de la journée qui te suit jusqu'au lit, le guide gratuit « Quand le cerveau refuse de dormir » propose une routine du soir contre les pensées qui tournent en boucle. Il ne traite pas les palpitations elles-mêmes.
+
+## Palpitations au réveil : que noter avant la consultation ?
+
+En dehors d’une situation urgente, note si les battements commencent **dès l’ouverture des yeux** ou **au moment où tu te lèves**. Indique aussi si ça commence d’un coup, combien de temps ça dure, si le rythme te paraît régulier et ce que tu ressens en même temps [2]. L’heure seule ne permet pas de dire si c’est lié au stress.
+
+**Exemple fictif à montrer au médecin :** « Mardi, vers 6 h 40, déjà réveillé et encore allongé. Battements forts, début net, environ deux minutes. Épisode similaire samedi. » Si tu as déjà un enregistrement fait pendant l’épisode, apporte-le en consultation. Un résultat normal sur ta montre ne suffit pas à exclure un problème : n’attends pas de mesurer quoi que ce soit en présence des signes d’urgence indiqués plus haut [2, 3].
 
 ## Quand consulter ?
 
