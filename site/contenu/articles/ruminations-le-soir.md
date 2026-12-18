@@ -16,7 +16,7 @@ image: Jeune femme allongée dans son lit à la lumière tamisée d'une lampe de
 
 Les ruminations le soir (on parle aussi de ruminations nocturnes), ce sont ces pensées qui tournent en boucle au coucher, quand ton cerveau reste en « alerte » alors qu'il devrait ralentir [1]. La journée ne fait plus de bruit, alors les soucis en suspens prennent toute la place. Pour casser la boucle, quelques gestes simples peuvent aider. Vider ta tête sur papier, occuper ton esprit autrement, respirer lentement, ou tout simplement sortir du lit.
 
-*Un mot de Yacine : pendant deux ans, mes soirs ressemblaient à ça. Je réfléchissais trop, et plus j'essayais de dormir, plus je me mettais la pression. C'est pour ça que j'ai créé ce site. Ce qui suit ne vient pas de mon expérience mais des études et des organismes de santé. Mon histoire est sur la page [à propos](/a-propos/).*
+*Plus j’essayais de dormir, plus je me mettais la pression. C’est ce que je raconte dans [mon parcours](/a-propos/). Les pistes ci-dessous s’appuient sur les sources indiquées, pas sur mon seul vécu.*
 
 ## Cerveau en ébullition la nuit : par quoi commencer ?
 
