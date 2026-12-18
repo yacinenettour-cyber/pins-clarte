@@ -7,11 +7,11 @@ Source : https://www.contactapaisement-mental.fr — chaque article ci-dessous e
 # Ruminations le soir : que faire quand ton cerveau s’emballe ?
 
 Adresse : https://www.contactapaisement-mental.fr/ruminations-le-soir/
-Mis à jour le 25 octobre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Les ruminations le soir (on parle aussi de ruminations nocturnes), ce sont ces pensées qui tournent en boucle au coucher, quand ton cerveau reste en « alerte » alors qu'il devrait ralentir [1]. La journée ne fait plus de bruit, alors les soucis en suspens prennent toute la place. Pour casser la boucle, quelques gestes simples peuvent aider. Vider ta tête sur papier, occuper ton esprit autrement, respirer lentement, ou tout simplement sortir du lit.
 
-*Un mot de Yacine : pendant deux ans, mes soirs ressemblaient à ça. Je réfléchissais trop, et plus j'essayais de dormir, plus je me mettais la pression. C'est pour ça que j'ai créé ce site. Ce qui suit ne vient pas de mon expérience mais des études et des organismes de santé. Mon histoire est sur la page [à propos](/a-propos/).*
+*Plus j’essayais de dormir, plus je me mettais la pression. C’est ce que je raconte dans [mon parcours](/a-propos/). Les pistes ci-dessous s’appuient sur les sources indiquées, pas sur mon seul vécu.*
 
 ## L'essentiel
 
@@ -155,6 +155,10 @@ Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psycholog
 
 Si tes pensées tournent aussi dans la journée, le [test d'anxiété gratuit (GAD-7)](/test-stress-anxiete/) t'aide à faire le point en 2 minutes. Il ne pose pas de diagnostic, mais il indique si tes symptômes justifient d'en parler à un professionnel.
 
+## Quelle phrase noter quand tu t’en veux pour une conversation ?
+
+Dans le carnet, « j’ai été nul » est trop vague pour choisir quoi faire. Essaie plutôt « je regrette d’avoir coupé la parole à Léa ». Si tu veux réparer quelque chose, note un geste précis pour demain. Si rien ne demande de réponse ce soir, laisse la deuxième ligne vide. Ça t’évite de transformer l’exercice en relecture complète de ta journée.
+
 ## Questions fréquentes
 
 ### Pourquoi mes pensées tournent-elles plus le soir qu'en journée ?
@@ -201,7 +205,7 @@ Oui. Ce sont deux noms pour les mêmes pensées qui tournent en boucle sans jama
 # Réveil à 4 h du matin : quoi faire cette nuit et si ça se répète
 
 Adresse : https://www.contactapaisement-mental.fr/reveil-4h-du-matin/
-Mis à jour le 29 octobre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Tu ouvres les yeux, il est 4 h passées. Deux minutes plus tard, tu calcules déjà le temps qu’il te reste avant de te lever. **Si tu somnoles encore, laisse passer l’éveil. Si tu es bien réveillé et que tu t’énerves au lit, fais une pause au calme, sous une lumière douce.** Inutile de lancer un chronomètre : le repère pour te recoucher, c’est le retour de la somnolence [9].
 
@@ -305,6 +309,10 @@ Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psycholog
 
 Pour situer ce que tu ressens, tu peux passer le [test d'anxiété GAD-7](/test-stress-anxiete/). Il prend 2 minutes, donne un score de 0 à 21 et des repères pour savoir quand consulter.
 
+## 4 h du matin n’a pas le même sens pour tout le monde
+
+Pour quelqu’un qui s’est couché à 20 h 30, 4 h correspond à une nuit déjà bien entamée. Pour quelqu’un rentré à minuit, c’est bien plus tôt dans sa nuit. Note la durée approximative du temps passé éveillé et ce qui se passe ensuite : rendormissement, somnolence au lever, ou journée habituelle. Ça décrit mieux le problème à suivre que l’heure seule ; le [journal de sommeil](/agenda-du-sommeil/) permet de garder ces repères sans les noter en pleine nuit.
+
 ## Questions fréquentes
 
 ### Est-ce normal de se réveiller à 4 heures du matin ?
@@ -360,7 +368,7 @@ Les mêmes repères valent. Ce qui compte surtout, c'est de savoir si tu te rend
 # Routine du soir pour mieux dormir : le rituel anti-stress en 7 étapes
 
 Adresse : https://www.contactapaisement-mental.fr/routine-du-soir-anti-stress/
-Mis à jour le 25 octobre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Une routine du soir pour mieux dormir, c'est une poignée de gestes calmes que tu refais chaque soir à la même heure. Tu baisses la lumière, tu coupes les écrans une à deux heures avant de te coucher, tu gardes des horaires réguliers, tu prends ta douche chaude assez tôt, tu notes ce qui t'attend demain et tu respires lentement. Rien d'extraordinaire. Ce qui fait la différence, c'est de le refaire soir après soir, pas de le faire parfaitement.
 
@@ -449,6 +457,10 @@ Si tu as des idées suicidaires, appelle le 3114, le numéro national de préven
 
 Cet article donne des repères généraux et ne remplace pas un avis médical.
 
+## La version de secours pour les soirs qui débordent
+
+Ta routine fonctionne peut-être les soirs où le dîner est fini à l’heure. Les autres soirs, n’essaie pas de récupérer toutes les étapes après coup. Choisis un seul signal de fin de journée, par exemple fermer l’ordinateur et noter la première tâche de demain avant de quitter la pièce. Si ton horaire varie parce que tu finis tard, le guide [rentrer tard du travail et dormir](/rentrer-tard-travail-dormir/) propose une version pensée pour ce retour à la maison.
+
 ## Questions fréquentes
 
 ### Quelle est la meilleure routine du soir pour bien dormir ?
@@ -491,7 +503,7 @@ Ne reste pas à lutter au lit. Lève-toi, fais quelque chose de calme sous une l
 # Procrastination du coucher : pourquoi on veille et comment arrêter
 
 Adresse : https://www.contactapaisement-mental.fr/procrastination-du-coucher/
-Mis à jour le 25 octobre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 La procrastination du coucher, qu'on appelle aussi procrastination du sommeil, c'est repousser l'heure d'aller au lit alors que rien ne t'y oblige [1]. Encore un épisode, encore un peu de téléphone, parce que la maison dort enfin et que c'est le seul moment calme. Souvent, c'est une façon de récupérer du temps pour toi après une journée où tout était contraint. Le problème, c'est que ce temps-là, tu le prends sur ton sommeil.
 
@@ -586,6 +598,10 @@ Cet article t'informe, il ne remplace pas un avis médical.
 
 Si tu repousses le coucher parce que le lit rime avec inquiétudes, le [test de stress et d'anxiété](/test-stress-anxiete/) t'aide à y voir plus clair en 2 minutes, sans rien envoyer.
 
+## Si te coucher signifie perdre le seul moment à toi
+
+Après le dîner, tu as enfin le choix de ce que tu fais. Un rappel « au lit ! » mal placé ressemble alors à une contrainte de plus. Essaie de réserver le temps libre un peu plus tôt et de lui donner une fin choisie : finir le chapitre, par exemple, plutôt que fermer l’application au hasard. Si tu te couches déjà à l’heure que tu veux, mais que tu passes ensuite un long moment éveillé, le problème n’est plus le report du coucher. Lis plutôt [que faire quand le cerveau rumine le soir](/ruminations-le-soir/).
+
 ## Questions fréquentes
 
 ### Pourquoi parle-t-on de « revanche » du soir ?
@@ -628,7 +644,7 @@ L'Assurance Maladie déconseille les grasses matinées, qui décalent le rythme 
 # Cortisol, hormone du stress : son rôle, son rythme et les idées reçues
 
 Adresse : https://www.contactapaisement-mental.fr/cortisol-hormone-du-stress/
-Mis à jour le 29 octobre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Le cortisol est une hormone de la famille des glucocorticoïdes. Les glandes surrénales le fabriquent quand le cerveau le leur demande [1]. Son taux est beaucoup plus élevé tôt le matin que plus tard dans la journée [1]. Sur le moment, il aide ton corps à mobiliser son énergie devant un défi, et c'est surtout un stress intense et durable qui peut dérégler cet équilibre [2].
 
@@ -775,6 +791,10 @@ Appelle le 15 (ou le 112) en cas de douleur abdominale sévère, de faiblesse in
 
 Aucun questionnaire ne mesure le cortisol. Le [test de stress et d'anxiété](/test-stress-anxiete/) t'aide en revanche à faire le point sur tes symptômes en 2 minutes, avec des repères pour savoir quand consulter. Si ce stress vient surtout du travail, lis aussi les [signes du burn-out et qui consulter](/signes-du-burn-out/).
 
+## Un graphique du cortisol ne mesure pas ton stress à ta place
+
+Un schéma où la courbe monte autour du réveil puis redescend décrit un rythme, pas le déroulé de ta journée. Il ne permet pas de lire ton taux à 8 h ni d'expliquer un réveil à 4 h. Si tu as rencontré le mot « cortisol » en cherchant pourquoi tu dors mal, le dossier [cortisol et sommeil](/cortisol-et-sommeil/) répond à cette question sans prétendre interpréter une analyse ou un symptôme.
+
 ## Questions fréquentes
 
 ### Quel est le lien entre le cortisol et le stress ?
@@ -826,7 +846,7 @@ Pas d'après les données actuelles. Une revue systématique de 58 études a con
 # Baisser son cortisol naturellement : ce qui marche vraiment
 
 Adresse : https://www.contactapaisement-mental.fr/baisser-son-cortisol-naturellement/
-Mis à jour le 13 octobre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Baisser son cortisol naturellement, ça veut dire aider cette hormone du stress à bien redescendre le soir, avec des gestes qui ont été étudiés. Dormir assez, à heures fixes. Prendre la lumière du jour, bouger sans forcer, pratiquer la relaxation, voir des proches, et boire ton dernier café bien avant le coucher. On ne vise pas un cortisol à zéro. On vise une hormone qui suit bien son rythme.
 
@@ -973,6 +993,10 @@ Pour des symptômes physiques, commence toujours par ton médecin, qui pourra é
 
 Si le stress s'accompagne d'idées noires, appelle le 3114, numéro national de prévention du suicide, joignable 24 h/24. En cas de danger immédiat, compose le 15 ou le 112.
 
+## Avant d'acheter un produit « anti-cortisol », regarde sa promesse
+
+Une vidéo peut enchaîner « tu dors mal », « ton cortisol est haut » et « voici ce qu'il te faut ». Ce sont trois affirmations différentes. Même si la première décrit bien tes nuits, elle ne valide ni la deuxième ni la troisième. Si ton souci concret est de rester éveillé après le coucher, le [guide sur le cortisol et le sommeil](/cortisol-et-sommeil/) aide à distinguer ce qu'on sait sur l'hormone de ce qu'une mauvaise nuit ne permet pas de déduire.
+
 ## Questions fréquentes
 
 ### Combien de temps faut-il pour baisser son cortisol ?
@@ -1011,7 +1035,7 @@ Pour une endocrinologue de la clinique de Cleveland, rien ne prouve que ces bois
 # Dormir le jour après le travail de nuit : que faire quand il y a du bruit ?
 
 Adresse : https://www.contactapaisement-mental.fr/dormir-jour-travail-nuit-bruit/
-Mis à jour le 17 décembre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Tu rentres à 7 h 30. Le soleil entre dans la chambre, la cage d’escalier s’anime et quelqu’un lance l’aspirateur. Tu as fini ta nuit de travail, mais tout le monde commence sa journée. La lumière et les bruits de la journée peuvent écourter ou interrompre ton sommeil [1]. Le plus utile est de préparer le terrain **avant** de partir travailler, pas d’essayer de tout régler en rentrant.
 
@@ -1036,6 +1060,10 @@ Si ton sommeil reste haché, note sur quelques jours tes heures de poste, l’he
 
 Si tu piques du nez en quittant le poste, **ne prends pas le volant** : attends dans un endroit sûr ou organise un autre retour. Si la somnolence survient en conduisant, arrête-toi dès que tu peux le faire en sécurité [4]. Parle à ton médecin traitant ou au médecin du travail si tu n’arrives régulièrement pas à dormir après tes postes, si tu t’assoupis malgré des temps de sommeil suffisants ou si ta vigilance te met en danger. Ce n’est pas forcément quelque chose qu’un meilleur rideau règle [1][4].
 
+## Que changer quand le même bruit te réveille chaque jour ?
+
+Si la sonnette te réveille précisément à l’heure des livraisons, commence par changer les consignes de livraison plutôt que par refaire toute la chambre. Si c’est le passage dans le couloir, mets-toi d’accord sur un trajet ou un moment plus calme. Garde les alertes essentielles audibles. En revanche, si les bruits viennent d’une personne qui dort dans la même pièce, la solution passe souvent par une discussion en dehors de la nuit : voir [dormir avec quelqu’un qui ronfle](/dormir-avec-quelqu-un-qui-ronfle/).
+
 ## Questions fréquentes
 
 ### Faut-il attendre midi pour se coucher après un poste de nuit ?
@@ -1058,7 +1086,7 @@ Ils peuvent atténuer certains bruits, mais ce n’est pas la priorité si tu do
 # Impossible de dormir quand tu dois te lever tôt : que faire ?
 
 Adresse : https://www.contactapaisement-mental.fr/impossible-dormir-lever-tot/
-Mis à jour le 17 décembre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Il est 23 h 14. Le réveil est réglé à 5 h 40. Tu calcules qu’il te reste six heures et vingt-six minutes si tu t’endors maintenant. Dix minutes plus tard, tu recommences le calcul. Ce soir-là, mieux vaut sortir du compte à rebours que chercher une nouvelle technique pour s’endormir à tout prix.
 
@@ -1080,6 +1108,10 @@ Si tu te sens somnolent, reste tranquille. Si tu es bien réveillé et que tu te
 
 Parle à ton médecin si ces difficultés reviennent et perturbent tes journées. Les bonnes habitudes ne remplacent pas une prise en charge quand l’insomnie s’installe [2][4]. Si tu somnoles le lendemain, ne prends pas le volant [5].
 
+## Préparer le matin quand c’est lui qui te tient éveillé
+
+Repère la vérification qui revient chaque fois que tu fermes les yeux. « Est-ce que le réveil est mis ? » se règle une fois, avant de rejoindre le lit. « Et si j’étais complètement à plat demain ? » ne se règle pas en vérifiant l’heure : prévois plutôt une version simple de ton matin, par exemple préparer ton sac ce soir et remettre une tâche non urgente à plus tard. Le guide [après une mauvaise nuit avant le travail](/mauvaise-nuit-avant-travail/) prend le relais au réveil.
+
 ## Questions fréquentes
 
 ### Dois-je me coucher beaucoup plus tôt pour compenser ?
@@ -1099,7 +1131,7 @@ Pas si tu n’as pas sommeil. Prépare une soirée qui laisse assez de temps pou
 # Comment retrouver son rythme de sommeil après les fêtes ?
 
 Adresse : https://www.contactapaisement-mental.fr/retrouver-rythme-sommeil-apres-fetes/
-Mis à jour le 17 décembre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Pendant les fêtes, tu pouvais te coucher à 1 h et ouvrir les yeux à 10 h. Dimanche, tu vises 22 h parce que le réveil sonne tôt lundi. Sauf qu’à 22 h, tu n’as pas sommeil. Au lieu de t’obliger à t’endormir, commence par deux choses que tu peux choisir : **l’heure à laquelle tu te lèves et le moment où tu prends la lumière du jour.** Puis donne-toi plusieurs matins pour répéter ces repères, sans attendre une nuit parfaite [1][2].
 
@@ -1132,6 +1164,10 @@ Tu n’as pas besoin d’une routine complète. Prépare deux affaires pour dema
 
 Parle-en à ton médecin si les nuits difficiles se répètent et te gênent la journée, si tu t’assoupis involontairement malgré un temps de sommeil suffisant, ou si on te signale des pauses respiratoires pendant ton sommeil. Ne mets pas systématiquement ces signes sur le compte des fêtes [4][5].
 
+## Choisis un repère qui tient aussi les jours sans travail
+
+Si tu te lèves à 7 h pour travailler mais que tu prévois de dormir jusqu’à midi au premier jour libre, regarde ce qui te pousse à décaler autant : une sortie prévue, ou simplement le besoin de récupérer après une semaine trop courte ? Ces deux situations ne se règlent pas en changeant le coucher de la même façon. Note les jours travaillés et les jours libres dans ton [agenda du sommeil](/agenda-du-sommeil/) et compare leur rythme réel.
+
 ## Questions fréquentes
 
 ### Peut-on recaler son sommeil en une seule nuit ?
@@ -1159,7 +1195,7 @@ Non. Une matinée plus longue après une soirée n’annule pas tout. Si tes hor
 # Alimentation anti-stress : ce que la science dit vraiment
 
 Adresse : https://www.contactapaisement-mental.fr/alimentation-anti-stress/
-Mis à jour le 25 octobre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Une alimentation anti-stress, ce n'est pas un régime. C'est une façon de manger, régulière et variée, qui aide le corps à mieux traverser les périodes chargées. Personne n'a trouvé d'aliment miracle. En revanche, les études montrent des liens bien réels entre ce que l'on mange et l'anxiété [2][6], et dans l'autre sens, entre le stress et ce que l'on met dans son assiette [1]. Certaines pistes tiennent la route, d'autres beaucoup moins, et la plupart se mettent très simplement dans l'assiette.
 
@@ -1283,6 +1319,10 @@ Le plus souvent, le traitement de ces troubles réunit médecins, psychologues e
 
 Si le stress pèse sur ta façon de manger, un psychologue peut aussi t'aider, et tu peux prendre rendez-vous directement avec lui. Certaines séances sont remboursées par l'Assurance maladie dans le cadre du dispositif Mon soutien psy, et l'annuaire des psychologues partenaires est sur [monsoutienpsy.ameli.fr](https://monsoutienpsy.ameli.fr/).
 
+## À 18 h, la question est parfois simplement : « Ai-je mangé ? »
+
+Tu rentres après un déjeuner pris sur le pouce et tu n'as pas envie de cuisiner. Pain, houmous et carottes, ou pâtes, petits pois et un œuf : pars de ce qu'il reste plutôt que de chercher un ingrédient « anti-stress ». Le point de départ, c'est un repas que tu as envie de manger. Si tu repousses souvent le dîner parce que la journée de travail déborde, le guide pour [marquer la fin de la journée](/deconnecter-du-travail/) s'attaque à ce problème-là.
+
 ## Questions fréquentes
 
 ### Que manger contre le stress et l'angoisse ?
@@ -1333,7 +1373,7 @@ C'est une réaction très courante. Dans une étude en laboratoire, les personne
 # Nerf vague : comment l'activer naturellement, ce qui marche vraiment
 
 Adresse : https://www.contactapaisement-mental.fr/nerf-vague/
-Mis à jour le 25 octobre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Le nerf vague est le principal nerf du système parasympathique, le « frein » qui aide le corps à ralentir après un stress. Pour l'activer naturellement, la piste la plus solide est aussi la plus simple : respirer lentement, autour de 6 respirations par minute, en allongeant l'expiration, quelques minutes par jour. Les astuces virales comme l'eau glacée, le chant ou les gargarismes reposent sur des preuves bien plus minces.
 
@@ -1435,6 +1475,10 @@ Si tu as des idées suicidaires, appelle le 3114, le numéro national de préven
 
 Cet article donne des repères généraux et ne remplace pas un avis médical.
 
+## « Activer le nerf vague » : une formule à décoder
+
+Une vidéo dit « active ton nerf vague » alors qu'elle te guide simplement pour respirer plus lentement. Distingue la consigne de la promesse : tu peux choisir une méthode de respiration qui te convient sans accepter l'explication spectaculaire qui l'accompagne. Le comparatif des [techniques de respiration pour dormir](/respiration-pour-dormir/) explique les différences entre les exercices et les limites des études.
+
 ## Questions fréquentes
 
 ### Comment activer le nerf vague rapidement en cas de stress ?
@@ -1477,7 +1521,7 @@ Pas directement. Les chercheurs se servent de la variabilité de la fréquence c
 # Calmer son système nerveux : 6 gestes pour se calmer rapidement
 
 Adresse : https://www.contactapaisement-mental.fr/calmer-son-systeme-nerveux/
-Mis à jour le 29 octobre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Calmer son système nerveux (on dit aussi le réguler), ça veut dire aider le parasympathique, le « frein » de l'organisme, à reprendre le dessus sur le mode alerte. Le geste le plus simple consiste à ralentir ta respiration en allongeant l'expiration, parce que respirer lentement favorise l'activité de ce frein [3]. Le soupir physiologique, la relaxation musculaire ou l'ancrage par les cinq sens peuvent aussi faire redescendre la pression en quelques minutes. On les voit un par un.
 
@@ -1605,6 +1649,10 @@ Une douleur dans la poitrine ou un malaise inhabituel, c'est le 15 ou le 112. Ne
 
 Pour savoir où tu en es, le [questionnaire GAD-7](/test-stress-anxiete/), un outil validé de repérage de l'anxiété, se remplit en ligne en 2 minutes, et tes réponses restent sur ton appareil. Si ton stress vient surtout du travail et que tu te sens à bout, jette aussi un œil aux [signes du burn-out](/signes-du-burn-out/).
 
+## Choisir un exercice selon l'endroit où tu es
+
+Au bureau, tu n'as pas forcément trois minutes au calme. Chez toi, tu as peut-être le temps d'écouter un audio mais pas envie de lire une longue consigne. Choisis l'option que tu peux vraiment faire : une pause assise sans matériel ou une [respiration guidée](/respiration-guidee/) si tu préfères te laisser guider. Le but de cette pause n'est pas de vérifier que ton corps réagit d'une certaine façon.
+
 ## Questions fréquentes
 
 ### Comment réguler son système nerveux ?
@@ -1655,7 +1703,7 @@ C'est une expression grand public, pas un terme médical. Elle désigne un sympa
 # Charge mentale : définition, signes et 6 façons de l'alléger
 
 Adresse : https://www.contactapaisement-mental.fr/charge-mentale/
-Mis à jour le 25 octobre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 La charge mentale, c'est tout ce travail qu'on ne voit pas et qui consiste à penser à tout : anticiper les besoins, organiser, se souvenir, vérifier que c'est fait. Elle pèse à la maison comme au travail. Pour l'alléger, il y a quatre leviers concrets. Sortir les tâches de ta tête en les écrivant, les partager pour de vrai, avoir moins de décisions à prendre et t'accorder de vraies pauses.
 
@@ -1787,6 +1835,10 @@ Si ton travail est en cause, tu peux aussi demander à voir le médecin du trava
 
 Si la charge mentale vient avec des inquiétudes permanentes, le [test d'anxiété gratuit](/test-stress-anxiete/) peut t'aider à voir si ces symptômes justifient d'en parler à un professionnel.
 
+## Qui pense au repas avant qu’il soit sur la table ?
+
+« Tu peux passer faire les courses ? » partage le trajet jusqu’au magasin, mais pas forcément le fait de vérifier le placard, de décider quoi manger et de faire la liste. Une autre répartition serait : « Tu t’occupes du repas de jeudi, du choix du menu aux courses. » Choisissez une seule tâche pour commencer. Si tu continues à relancer, demande-toi quelle étape est encore restée de ton côté. Pour trouver les mots sans rouvrir tout le débat, voici des exemples pour [poser une limite sans culpabiliser](/dire-non-sans-culpabiliser/).
+
 ## Questions fréquentes
 
 ### Qui a inventé l'expression « charge mentale » ?
@@ -1825,7 +1877,7 @@ Proposez de lister ensemble tout ce qui fait tourner le foyer, sans oublier les 
 # Signes du burn-out : les repérer tôt et savoir qui consulter
 
 Adresse : https://www.contactapaisement-mental.fr/signes-du-burn-out/
-Mis à jour le 9 octobre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Le burn-out est un syndrome d'épuisement lié au travail [1]. On y retrouve un épuisement profond, une prise de distance avec ton travail (de l'indifférence, du cynisme) et l'impression de ne plus y arriver. Tout ça s'installe petit à petit, dans le corps comme dans les émotions et le comportement. Si tu te reconnais dans ces lignes, parles-en à ton médecin traitant ou au médecin du travail. C'est leur rôle.
 
@@ -1936,6 +1988,10 @@ Cet article t'informe, il ne remplace pas un avis médical : seul un médecin pe
 
 Si l'épuisement va de pair avec des inquiétudes ou des tensions, le [test d'anxiété GAD-7](/test-stress-anxiete/) mesure tes symptômes d'anxiété sur les deux dernières semaines. Il ne mesure pas le burn-out et ne remplace pas l'avis de ton médecin.
 
+## Ce qui a changé dans une journée de travail ordinaire
+
+Avant, tu traitais les demandes urgentes en arrivant. Maintenant, tu relis trois fois le premier message sans savoir quoi faire, et tu appréhendes la suite dès le dimanche. En parlant de ce changement, tu décris autre chose qu'une grosse semaine : tu donnes un point de comparaison. Si la difficulté est surtout de passer mentalement du travail à la maison, lis aussi [comment déconnecter après le travail](/deconnecter-du-travail/).
+
 ## Questions fréquentes
 
 ### Le burn-out est-il une maladie ?
@@ -1973,7 +2029,7 @@ Non. Les questionnaires connus, comme l'inventaire de burn-out de Maslach, n'ont
 # Cortisol et sommeil : comment le stress dérègle tes nuits, et comment les apaiser
 
 Adresse : https://www.contactapaisement-mental.fr/cortisol-et-sommeil/
-Mis à jour le 25 octobre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Le cortisol et le sommeil marchent dans les deux sens. Le sommeil freine la sécrétion de cortisol, et quand l'[axe du stress](/glossaire/#axe-du-stress) s'active, il entraîne l'éveil et les difficultés à dormir [3][5]. Des nuits qui raccourcissent font monter le cortisol du soir [2][4]. Un stress qui dure rend le sommeil plus fragile. Ce cercle peut pourtant tourner dans le bon sens, et c'est de ça que parle cet article.
 
@@ -2085,6 +2141,10 @@ Si tu as des idées noires ou suicidaires, appelle le 3114, le numéro national 
 
 Si c'est le stress qui t'empêche de dormir, le [test d'anxiété gratuit (GAD-7)](/test-stress-anxiete/) te donne en 2 minutes un score et des repères pour savoir s'il vaut mieux en parler à ton médecin.
 
+## Ce que l’heure du réveil ne peut pas te dire
+
+Tu peux te réveiller à la même heure deux nuits de suite avec des circonstances très différentes : une chambre devenue trop chaude d’un côté, une soirée où tu as travaillé tard de l’autre. L’heure est une observation, pas une mesure de cortisol. Si tu veux mieux décrire ce qui se passe, note ce dont tu te souviens juste avant et après le réveil, sans chercher une explication à chaud. Le guide sur le [réveil à 4 h](/reveil-4h-du-matin/) distingue justement ce que tu peux observer de ce que tu ne peux pas en déduire.
+
 ## Questions fréquentes
 
 ### Le manque de sommeil fait-il monter le cortisol ?
@@ -2124,7 +2184,7 @@ Oui, elle se prend en charge. On parle d'insomnie chronique quand les difficult�
 # Angoisse le soir : pourquoi elle monte la nuit et comment la calmer
 
 Adresse : https://www.contactapaisement-mental.fr/angoisse-le-soir/
-Mis à jour le 25 octobre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Tu éteins la lumière, la maison devient silencieuse, et c'est justement là que ça monte. L'angoisse le soir, c'est cette montée d'anxiété au moment où la journée s'arrête, avec des pensées inquiètes et parfois des signes dans le corps, comme des palpitations ou une gêne dans la poitrine [1]. L'Institut national du sommeil et de la vigilance (INSV) observe que chez les personnes anxieuses, c'est surtout l'endormissement qui pose problème. Elles ont du mal à se détendre, la tête pleine de pensées et de préoccupations au moment du coucher [3]. Il est possible de comprendre ce qui se passe, de reconnaître une vraie crise d'angoisse, d'avoir quelques gestes pour le moment même, et de savoir quand il faut consulter.
 
@@ -2235,6 +2295,10 @@ Une douleur dans la poitrine, un malaise ou un essoufflement inhabituel, c'est l
 
 Pour faire le point, le [test de stress et d'anxiété](/test-stress-anxiete/) (questionnaire GAD-7) prend 2 minutes, et tes réponses restent sur ton appareil.
 
+## Le souci de demain n'a pas besoin d'une réponse ce soir
+
+Tu repenses à un rendez-vous. Tu peux te demander si tu crains un point précis (« je ne sais pas comment commencer ») ou si tu essaies de prévoir toute la conversation. Dans le premier cas, noter ta première phrase suffit pour l'instant. Dans le second, garde une question à reprendre demain au lieu d'écrire toutes les réponses possibles. Le [carnet du soir contre les ruminations](/ruminations-le-soir/) détaille cette manière de choisir quoi noter.
+
 ## Questions fréquentes
 
 ### Pourquoi j'angoisse le soir sans raison ?
@@ -2277,7 +2341,7 @@ Oui. Chez les personnes anxieuses, c'est surtout l'endormissement qui coince [3]
 # Respiration pour dormir : 4-7-8, carrée ou lente, ce qui marche vraiment
 
 Adresse : https://www.contactapaisement-mental.fr/respiration-pour-dormir/
-Mis à jour le 29 octobre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 La respiration pour dormir, ce sont des exercices où tu ralentis exprès ton souffle au moment du coucher, pour calmer le corps et détourner l'esprit des pensées qui t'empêchent de t'endormir. Le Réseau Morphée, un réseau de santé consacré aux troubles du sommeil, rappelle que travailler sur la respiration empêche les pensées de divaguer et crée un espace de transition entre la journée et la nuit [9]. Les techniques les plus connues s'appellent 4-7-8, respiration carrée, soupir cyclique ou méthode militaire, et elles n'ont pas toutes le même poids dans les études. Tu trouveras aussi, plus bas, une façon simple de t'y mettre dès ce soir.
 
@@ -2407,6 +2471,10 @@ Si des idées noires accompagnent ces nuits, appelle le 3114, le numéro nationa
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
 
+## Quand compter te tient plus en éveil que ça ne t’apaise
+
+Si tu recommences à chaque erreur ou que tu surveilles constamment le compte, enlève le chiffre du premier essai. Tu peux écouter une [respiration guidée](/respiration-guidee/) pour ne plus avoir à garder le rythme, ou passer à un retour au calme qui ne demande pas de régler ton souffle. Ne force pas pour suivre l’audio : l’objectif n’est pas de réussir un exercice avant d’avoir le droit de dormir.
+
 ## Questions fréquentes
 
 ### Quelle est la meilleure respiration pour dormir ?
@@ -2449,7 +2517,7 @@ Les études citées ici ne portent pas sur ses risques. Ce qui peut arriver, c'e
 # Symptômes physiques du stress : les signes, de la tête au ventre
 
 Adresse : https://www.contactapaisement-mental.fr/symptomes-physiques-du-stress/
-Mis à jour le 29 octobre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Les symptômes physiques du stress, ce sont les signaux que ton corps envoie quand il reste en alerte. Maux de tête, mâchoire serrée, nuque raide, cœur qui s'emballe, souffle court, ventre noué, rhumes qui s'enchaînent. L'Institut national de recherche et de sécurité (INRS) rappelle que le stress n'est pas une maladie en soi. Mais quand il est intense et qu'il dure, il peut avoir des effets graves sur la santé physique et mentale [1]. On passe ici le corps en revue, zone par zone, avec ce qu'en disent les sources médicales et les études, et les signaux qui doivent faire consulter, parfois en urgence.
 
@@ -2593,6 +2661,10 @@ Si des idées noires accompagnent ce stress, appelle le 3114, le numéro nationa
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
 
+## Quand plusieurs signes arrivent ensemble
+
+Pendant une réunion difficile, tu remarques que tu serres les dents et que ton ventre se noue. Décrire ce qui arrive ensemble, ce qui existait déjà et ce qui reste après la réunion permet de parler de symptômes concrets, sans conclure que tout a la même cause. Si c'est surtout la mâchoire qui te gêne, le guide sur les [dents serrées et le stress](/machoire-serree-stress/) approfondit ce signe. Pour une douleur thoracique ou un malaise, réfère-toi aux signaux d'alerte détaillés dans le tableau de cette page.
+
 ## Questions fréquentes
 
 ### Quels sont les symptômes physiques du stress ?
@@ -2639,7 +2711,7 @@ Seul un médecin peut le dire, puisque aucun de ces signes n'appartient au stres
 # Hypervigilance : définition, symptômes et effets sur le sommeil
 
 Adresse : https://www.contactapaisement-mental.fr/hypervigilance/
-Mis à jour le 25 octobre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 L'hypervigilance, c'est rester en alerte alors que le danger est passé, ou qu'il n'existe pas. Le Manuel MSD décrit une personne qui peut devenir « excessivement vigilante aux signes d'alerte associés à un risque », qui sursaute facilement et qui a du mal à s'endormir ou à se concentrer [2]. On connaît surtout ce signe dans le trouble de stress post-traumatique [1][2]. Mais une forme d'alerte permanente existe aussi dans l'anxiété et dans l'insomnie [3][5].
 
@@ -2740,6 +2812,10 @@ Si des idées noires apparaissent, appelle le 3114, le numéro national de prév
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
 
+## Le soir, remarquer quand tu te mets à guetter
+
+Une porte claque dans l'immeuble. La question utile n'est pas de savoir si tu as réagi « trop fort », mais ce qui se passe après : tu reprends ta lecture ou tu tends l'oreille en attendant le prochain bruit ? Cette scène donne des mots à une expérience qui n'est pas toujours facile à raconter. À l'inverse, quand c'est toujours la même conversation qui revient, lis plutôt le guide sur les [ruminations du soir](/ruminations-le-soir/).
+
 ## Questions fréquentes
 
 ### Quelle est la définition de l'hypervigilance ?
@@ -2787,7 +2863,7 @@ Après un traumatisme, la psychothérapie est le traitement recommandé en premi
 # Angoisse le matin au réveil : pourquoi elle arrive et que faire
 
 Adresse : https://www.contactapaisement-mental.fr/angoisse-le-matin/
-Mis à jour le 29 octobre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Les yeux à peine ouverts, et déjà le cœur qui accélère. Une boule au ventre, des pensées qui filent vers tout ce qui t'attend aujourd'hui. C'est ce qu'on appelle l'angoisse le matin, ou angoisse matinale. L'Assurance maladie décrit l'anxiété comme l'appréhension d'un danger, précis ou vague, avec des inquiétudes sur l'avenir, le travail, la santé, les proches ou l'argent [1]. Le réveil est un moment à part, il existe des gestes qui aident sur le coup, et certains signes doivent pousser à consulter.
 
@@ -2879,6 +2955,10 @@ Si tu as des idées noires ou suicidaires, appelle le 3114, le numéro national 
 
 Pour faire le point, le [test de stress et d'anxiété](/test-stress-anxiete/) (questionnaire GAD-7) prend 2 minutes, et tes réponses restent sur ton appareil.
 
+## Quand le premier mail prend toute la place
+
+Tu viens d'ouvrir les yeux et tu prépares déjà ta réponse à un message compliqué. Si tu veux l'écrire, commence par une phrase qui décrit le problème (« je dois annoncer un retard »), puis une phrase qui fixe le prochain geste (« à 9 h, je vérifie le nouveau délai »). L'idée n'est pas de régler le dossier depuis ton lit. Si tes matins difficiles suivent surtout des nuits très courtes, lis aussi la page sur le [réveil avec de la fatigue](/reveil-fatigue-le-matin/).
+
 ## Questions fréquentes
 
 ### Pourquoi j'ai des angoisses le matin sans raison ?
@@ -2934,7 +3014,7 @@ L'Assurance maladie conseille aux personnes anxieuses d'arrêter les excitants, 
 # Boule au ventre : stress, angoisse, que faire ?
 
 Adresse : https://www.contactapaisement-mental.fr/boule-au-ventre/
-Mis à jour le 25 octobre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Dimanche soir, 21 h. Rien de grave ne se passe, et pourtant ton ventre se serre comme un poing, avec cette impression d'avoir avalé une pierre. C'est ce qu'on appelle la boule au ventre. L'expression n'a rien de médical, mais ce qu'elle décrit est bien connu. L'Institut national de recherche et de sécurité (INRS) compte les coliques et les troubles de l'appétit et de la digestion parmi les symptômes physiques du stress [1], et l'Assurance maladie range les troubles digestifs parmi les signes de l'anxiété [2]. On s'intéresse ici à la sensation elle-même, à ce qui la calme et aux signes qui doivent te faire consulter.
 
@@ -3048,6 +3128,10 @@ Si des idées noires accompagnent ce stress, appelle le 3114, le numéro nationa
 
 Pour faire le point sur ton anxiété avant d'en parler, le [test de stress et d'anxiété](/test-stress-anxiete/) prend 2 minutes, et tes réponses restent sur ton appareil.
 
+## Décrire la sensation sans décider de sa cause
+
+« J'ai la boule au ventre » peut vouloir dire « c'est noué avant une réunion » ou « la gêne est toujours là, même le dimanche ». Si tu dois décrire ce que tu ressens, commence par l'endroit, le moment et ce qui change. Une note comme « gêne après le déjeuner, encore présente le soir » dit davantage que « stressé toute la journée », sans imposer une explication. La page sur les [symptômes physiques du stress](/symptomes-physiques-du-stress/) replace le ventre parmi les autres signes.
+
 ## Questions fréquentes
 
 ### Pourquoi j'ai une boule au ventre sans raison ?
@@ -3093,7 +3177,7 @@ Pas forcément. Le syndrome de l'intestin irritable est un trouble du fonctionne
 # Relaxation Jacobson pour dormir : la méthode pas à pas et ce que disent les études
 
 Adresse : https://www.contactapaisement-mental.fr/relaxation-jacobson/
-Mis à jour le 25 octobre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Tu es couché, la lumière est éteinte, et ton corps refuse de lâcher. Les épaules restent hautes, la mâchoire serrée, les jambes un peu raides. La relaxation de Jacobson part de là. Au lieu de te demander de te détendre d'un coup, elle te fait d'abord serrer un muscle exprès, puis le relâcher, pour que tu sentes la différence. On l'appelle aussi relaxation musculaire progressive, parce qu'on avance zone par zone dans le corps. Elle a été proposée par Edmund Jacobson en 1929, puis développée en 1938, et elle fait partie des méthodes sans médicament les plus utilisées pour mieux dormir [1].
 
@@ -3199,6 +3283,10 @@ Si des idées noires accompagnent ces nuits, appelle le 3114, le numéro nationa
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
 
+## Que remarquer quand tu relâches une main ?
+
+Prends le premier geste de la séance comme point de repère. Après avoir desserré la main, observe simplement si les doigts s’ouvrent ou si l’avant-bras reste appuyé contre le support. Tu n’as pas besoin de ressentir une détente spectaculaire. Si tu préfères suivre un repère extérieur plutôt que les sensations dans tes muscles, les [audios de respiration guidée](/respiration-guidee/) signalent le rythme par des sons.
+
 ## Questions fréquentes
 
 ### Combien de temps dure une séance de relaxation Jacobson ?
@@ -3243,7 +3331,7 @@ Les deux ont des études derrière elles. Si ton corps est crispé, commence par
 # Sommeil léger : pourquoi tu te réveilles au moindre bruit, et ce qui aide
 
 Adresse : https://www.contactapaisement-mental.fr/sommeil-leger/
-Mis à jour le 26 octobre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Il est 3 h, un scooter passe dans la rue, et te voilà les yeux ouverts. À côté, la personne qui partage ton lit n'a pas bougé. Le sommeil léger, ce n'est pas une impression : certaines nuits, et chez certaines personnes, le sommeil tient moins bien face au bruit et aux petites agitations.
 
@@ -3338,6 +3426,10 @@ Si des idées noires accompagnent ces nuits, appelle le 3114, le numéro nationa
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
 
+## Est-ce la moindre chose qui te réveille, ou toujours la même ?
+
+Si tu ouvres les yeux chaque fois qu’une porte claque à 6 h, regarde d’abord ce qui se passe autour de toi. Si tu ne repères rien et que c’est surtout le réveil fatigué qui te fait dire « mon sommeil est trop léger », sépare les deux observations dans tes notes. Tu peux décrire quand et comment tu te réveilles sans essayer d’identifier toi-même tes phases. Pour préciser le symptôme du matin, lis [pourquoi on se réveille fatigué](/reveil-fatigue-le-matin/).
+
 ## Questions fréquentes
 
 ### Est-ce grave d'avoir le sommeil léger ?
@@ -3380,7 +3472,7 @@ Les preuves sont très faibles pour l'instant, et certaines études trouvent mê
 # Mâchoire serrée et stress : pourquoi elle se crispe, et comment la relâcher
 
 Adresse : https://www.contactapaisement-mental.fr/machoire-serree-stress/
-Mis à jour le 27 octobre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Tu es en réunion, ou dans les bouchons, et tu te rends compte que tes dents sont collées depuis dix minutes. Ou c'est le matin : la mâchoire tire, les tempes sont lourdes, et la personne à côté de toi t'a entendu grincer des dents. La mâchoire est un des endroits où le stress se loge le plus discrètement.
 
@@ -3498,6 +3590,10 @@ Si des idées noires accompagnent ce stress, appelle le 3114, le numéro nationa
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin, d'un dentiste ou d'un psychologue.
 
+## Mâchoire serrée devant l'écran, douleur au réveil : deux scènes à distinguer
+
+Si tu te surprends à serrer les dents en tapant un message, tu peux préciser l'activité et le moment. Une mâchoire douloureuse au réveil est une autre observation : elle ne te montre pas ce qui s'est passé pendant la nuit. Garde ces deux descriptions séparées si tu en parles à ton dentiste. Si c'est la fin de journée qui déborde jusque dans la soirée, le guide pour [déconnecter du travail](/deconnecter-du-travail/) propose des pistes adaptées à cette situation.
+
 ## Questions fréquentes
 
 ### Le stress peut-il faire serrer la mâchoire ?
@@ -3541,7 +3637,7 @@ Le plus simple : desserrer les dents, lèvres fermées, plusieurs fois par jour 
 # Fatigue nerveuse : symptômes, causes et ce qui aide vraiment
 
 Adresse : https://www.contactapaisement-mental.fr/fatigue-nerveuse/
-Mis à jour le 30 octobre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Tu as passé la journée assis, tu n'as porté aucun carton, et pourtant le soir tu n'as plus la force de répondre à un message. C'est ce que beaucoup de gens appellent la fatigue nerveuse. Cette fatigue est réelle, mais le mot « nerveuse » ne dit pas ce qui la cause.
 
@@ -3636,6 +3732,10 @@ Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psycholog
 
 Si tu te demandes si cette fatigue signifie que ton cortisol est trop haut ou trop bas, commence par [comprendre le rôle du cortisol et les limites d’un dosage isolé](/cortisol-hormone-du-stress/). La fatigue seule ne permet pas de déduire ton taux de cortisol.
 
+## Un week-end de repos ne donne pas toujours une réponse
+
+Le dimanche, tu as pu dormir plus longtemps, remettre du calme dans ta journée et ne pas ouvrir tes messages de travail. Si tu te sens mieux, difficile d'attribuer ce changement à une seule chose. Si tu restes fatigué, ça ne dit pas non plus pourquoi. Décris plutôt ce que tu n'arrives plus à faire comme avant. Si l'épuisement revient surtout au travail, les [signes du burn-out](/signes-du-burn-out/) abordent ce contexte particulier.
+
 ## Questions fréquentes
 
 ### La fatigue nerveuse est-elle une maladie ?
@@ -3678,7 +3778,7 @@ Une activité intense peut fatiguer sur le moment. Pratiquée régulièrement et
 # Réveil fatigué le matin : pourquoi, et ce qui aide vraiment
 
 Adresse : https://www.contactapaisement-mental.fr/reveil-fatigue-le-matin/
-Mis à jour le 4 novembre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Le réveil sonne. Tu as dormi tes sept heures, ou presque, et pourtant tu as l'impression de sortir d'un trou. Les yeux piquent, la tête est lourde, et il faut un moment avant de savoir quel jour on est. Parfois ça passe sous la douche. Parfois ça traîne jusqu'à midi. Ces deux situations ne racontent pas la même chose.
 
@@ -3771,6 +3871,10 @@ Si des idées noires accompagnent cette fatigue, appelle le 3114. C'est le numé
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin.
 
+## « Fatigué au réveil » : à quel moment ça passe ?
+
+Fais la différence entre « je suis dans le brouillard pendant que je m’habille » et « je lutte encore pour rester éveillé en fin de matinée ». Pour ta note du jour, ajoute un deuxième point, par exemple « à 10 h : ça va mieux » ou « toujours très somnolent ». Si ça revient, cette différence donne un renseignement concret à partager lors d’une consultation, à côté des informations de ton [agenda du sommeil](/agenda-du-sommeil/).
+
 ## Questions fréquentes
 
 ### Combien de temps dure la fatigue au réveil ?
@@ -3814,7 +3918,7 @@ Les études sur la caféine contre l'inertie du sommeil portent surtout sur un c
 # Écran avant de dormir : ce qu'il change vraiment sur ton sommeil
 
 Adresse : https://www.contactapaisement-mental.fr/ecran-avant-de-dormir/
-Mis à jour le 4 novembre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Il est 23 h 30. Tu es au lit, la lumière est éteinte, et le téléphone est encore dans ta main. Encore une vidéo, une réponse à un message, un dernier coup d'œil aux nouvelles. Tout le monde a entendu que « les écrans empêchent de dormir ». La réalité est un peu plus nuancée, et c'est justement ce qui aide à savoir quoi changer.
 
@@ -3883,6 +3987,10 @@ Si des idées noires reviennent la nuit, appelle le 3114. C'est le numéro natio
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin.
 
+## Le téléphone te tient éveillé de deux manières bien différentes
+
+Tu arrives à éteindre après vingt minutes de lecture, mais quand tu attends une réponse à un message, tu reprends le téléphone trois fois. Dans ce cas, teste d’abord la coupure des notifications plutôt que de mettre toutes tes lectures du soir dans le même panier. Si c’est surtout l’enchaînement automatique des vidéos qui décale ton coucher, fixe le point d’arrêt avant d’en lancer une. C’est le problème traité dans le guide sur la [procrastination du coucher](/procrastination-du-coucher/).
+
 ## Questions fréquentes
 
 ### Regarder son téléphone avant de dormir, est-ce vraiment mauvais ?
@@ -3925,7 +4033,7 @@ L'Anses estime que les enfants sont plus sensibles à la lumière bleue le soir 
 # Gestion des émotions chez l'adulte : ce qui marche vraiment
 
 Adresse : https://www.contactapaisement-mental.fr/gestion-des-emotions/
-Mis à jour le 4 novembre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Un message un peu sec d'un collègue, et la journée bascule. Tu le relis cinq fois, tu prépares une réponse dans ta tête, tu y penses encore le soir en faisant la vaisselle. Ou bien c'est l'inverse : tu encaisses tout, tu ne dis rien, et un jour une broutille te fait exploser. Personne ne nous apprend vraiment à gérer nos émotions. Les chercheurs, eux, savent maintenant assez bien ce qui aide et ce qui aggrave.
 
@@ -4006,6 +4114,10 @@ Si tu as des idées noires, appelle le 3114. C'est le numéro national de préve
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
 
+## Un message sec : séparer ce qui s’est passé de ce qu’on imagine
+
+Tu reçois « On en reparlera » et tu le lis comme un reproche. Trois lignes suffisent pour démêler le moment : **le fait**, « j’ai reçu ces trois mots » ; **ce que j’y lis**, « cette personne m’en veut » ; **ce que je ressens**, « je suis inquiet ». Tu peux ensuite demander « Tu pensais à quel moment pour en parler ? » plutôt que répondre à un reproche qui n’a pas été formulé. Si la même situation revient, le [journal d’humeur](/journal-humeur/) permet de garder une note brève sans raconter toute ta journée.
+
 ## Questions fréquentes
 
 ### Comment gérer ses émotions négatives ?
@@ -4046,7 +4158,7 @@ Oui. Dans les expériences regroupées par l'Université de Sheffield, on demand
 # Respiration carrée : bienfaits, durée et précautions
 
 Adresse : https://www.contactapaisement-mental.fr/respiration-carree/
-Mis à jour le 5 novembre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Tu sors d'une réunion tendue, tu as un appel difficile dans dix minutes, ou ton cœur s'emballe dans une file d'attente. La respiration carrée sert à ces moments-là. On la trouve partout, dans les applis, chez les sophrologues, sur les vidéos de relaxation. Les études, elles, sont moins nombreuses qu'on pourrait le croire, et un peu plus nuancées. Voici comment la faire, et ce qu'on sait vraiment.
 
@@ -4164,6 +4276,10 @@ Une douleur dans la poitrine, un malaise ou un essoufflement qui ne passe pas, c
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
 
+## Faut-il remplir ses poumons ou bloquer son souffle à tout prix ?
+
+Non. Dans la respiration carrée, les quatre temps indiquent le rythme : ils ne fixent pas la quantité d’air que tu dois inspirer. Sur le [minuteur visuel](/exercices-respiration/), le cercle t’évite de compter. Si ce sont les deux pauses qui te gênent, tu peux choisir un rythme sans pause plutôt que t’appliquer à tenir les quatre temps. Pour suivre un rythme sans regarder d’écran, les [audios 4-6](/respiration-guidee/) proposent une inspiration et une expiration, sans temps de rétention.
+
 ## Questions fréquentes
 
 ### Comment faire la respiration carrée ?
@@ -4208,7 +4324,7 @@ Sur le moment, oui, dans les essais récents [2][3]. Elle ne remplace pas une pr
 # Palpitations et stress : pourquoi le cœur s'emballe et que faire
 
 Adresse : https://www.contactapaisement-mental.fr/palpitations-stress/
-Mis à jour le 8 novembre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Si ton cœur s'emballe en ce moment et que tu as mal dans la poitrine, du mal à respirer, l'impression de t'évanouir, de fortes sueurs ou un engourdissement du visage ou d'un bras, ne lis pas la suite : appelle le 15 ou le 112 [2].
 
@@ -4355,6 +4471,10 @@ Si le bilan montre que l'anxiété est en cause et qu'elle prend de la place dan
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin.
 
+## Quand tu dis « un raté », qu'as-tu ressenti exactement ?
+
+Un battement isolé qui semble manquer, une série de coups forts ou un rythme qui paraît accélérer sans s'arrêter : les mots « j'ai des palpitations » peuvent couvrir ces trois situations. Décris ce que tu as senti, sans essayer de reconnaître un trouble du rythme toi-même. Le moment où ça arrive et les signes associés comptent aussi : retrouve les repères médicaux dans [Quand consulter ?](#quand-consulter).
+
 ## Questions fréquentes
 
 ### Le stress peut-il donner des palpitations ?
@@ -4400,7 +4520,7 @@ Tout de suite si elles s'accompagnent d'une douleur dans la poitrine, d'un essou
 # Pensées intrusives : pourquoi elles s'accrochent et comment les laisser passer
 
 Adresse : https://www.contactapaisement-mental.fr/pensees-intrusives/
-Mis à jour le 9 novembre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Tu coupes des légumes, tout va bien, et une image te traverse la tête. Le couteau, quelqu'un que tu aimes, un geste horrible. Tu poses le couteau. Tu te demandes ce qui ne va pas chez toi, et la question tourne une bonne partie de la soirée.
 
@@ -4541,6 +4661,10 @@ Si tu as des idées de te faire du mal, appelle le 3114, gratuit, 24 h/24 et 7 j
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
 
+## « Et si je me mettais à rire ? » : quand une idée surgit de nulle part
+
+En réunion, tu as soudain l’idée de rire au mauvais moment, alors que rien n’est drôle. L’idée qui te traverse et l’envie d’agir ne sont pas la même chose. Si, après la réunion, tu repasses chaque regard pour savoir si quelqu’un a remarqué quelque chose, tu es passé de l’idée surgie d’un coup à une réflexion qui tourne en boucle. Cet exemple ne donne pas de diagnostic ; il aide à décrire le moment. Quand la scène revient surtout au coucher, lis le guide sur les [ruminations du soir](/ruminations-le-soir/).
+
 ## Questions fréquentes
 
 ### Avoir une pensée intrusive, est-ce vouloir la réaliser ?
@@ -4588,7 +4712,7 @@ Seul un professionnel peut le dire. Un repère de l'Assurance maladie, des pens�
 # Déconnecter du travail le soir : pourquoi c'est si dur et ce qui aide
 
 Adresse : https://www.contactapaisement-mental.fr/deconnecter-du-travail/
-Mis à jour le 10 novembre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Il est 21 h 30. Le repas est fini, la série tourne à l'écran, et tu es encore en train de réécrire dans ta tête le message que tu aurais dû envoyer à ton responsable. Ton corps est sur le canapé. Ta tête, elle, est restée au bureau.
 
@@ -4698,6 +4822,10 @@ Si tu as des idées de te faire du mal, appelle le 3114, gratuit, 24 h/24 et 7 j
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
 
+## Un message du boulot tombe après le dîner : je fais quoi ?
+
+Si le message peut attendre ta prochaine plage de travail, note simplement où reprendre : « Demain, ouvrir la pièce jointe et confirmer le délai. » Une consigne précise est plus facile à retrouver qu’un vague « à traiter ». Si tes horaires prévoient une astreinte, garde le canal d’urgence convenu avec l’équipe : l’idée n’est pas de laisser passer un appel attendu. Si le message n’est plus là mais que tu refais l’échange en boucle, la page sur les [ruminations du soir](/ruminations-le-soir/) traite ce problème-là.
+
 ## Questions fréquentes
 
 ### Est-ce grave de penser au travail le soir ?
@@ -4744,7 +4872,7 @@ Elle peut aider à moins ruminer sur le travail et à mieux dormir [7]. Elle ne 
 # À quelle heure arrêter le café pour bien dormir ?
 
 Adresse : https://www.contactapaisement-mental.fr/a-quelle-heure-arreter-le-cafe/
-Mis à jour le 11 novembre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Il est 16 h, la réunion s'éternise et quelqu'un propose un café. Tu acceptes, comme d'habitude. Le soir, tu t'endors à peu près normalement, alors tu n'y penses plus. Pourtant, ce café-là est peut-être encore dans ton sang au moment où tu éteins la lumière.
 
@@ -4866,6 +4994,10 @@ Quand le stress est au cœur du problème, tu peux aussi voir directement un psy
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un pharmacien.
 
+## Quel café supprimer en premier ?
+
+Si tu bois un café à 8 h, un autre après le déjeuner et un dernier en quittant le travail, il n’est pas nécessaire de changer les trois pour voir ce que ça donne. Teste d’abord le remplacement du dernier, sans avancer en même temps ton coucher ni supprimer ta sieste. Quand tu relis ton [agenda du sommeil](/agenda-du-sommeil/), compare plutôt des journées qui se ressemblent : un dimanche sans réveil ne dit pas grand-chose sur ton mardi de travail.
+
 ## Questions fréquentes
 
 ### Un café à 16 h, c'est trop tard ?
@@ -4913,7 +5045,7 @@ Pas forcément. Jusqu'à 400 mg par jour, répartis dans la journée, ne posent 
 # Procrastination et anxiété : pourquoi on repousse ce qui inquiète
 
 Adresse : https://www.contactapaisement-mental.fr/procrastination-anxiete/
-Mis à jour le 13 novembre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Il est 10 h. Le dossier est ouvert depuis une heure. Tu as rangé ton bureau, répondu à trois messages sans importance, relu deux fois le début. Et le simple fait de penser au reste te serre la poitrine. Alors tu ouvres un autre onglet.
 
@@ -5015,6 +5147,10 @@ Si tu as des idées de te faire du mal, appelle le 3114, numéro national de pr�
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
 
+## Avant de « répondre au mail », écris le premier geste
+
+Un mail compliqué reste dans ta boîte depuis trois jours. « Répondre » mélange plusieurs décisions. Commence par ouvrir le fil et noter ce qu’on te demande. S’il manque une information, une bonne première réponse peut être : « J’ai bien lu, il me manque la date de livraison pour te répondre. » Si le mail est prêt et que tu le relis uniquement pour trouver une formule parfaite, ce n’est plus le même obstacle. Et si la tâche te suit jusque chez toi, le [rituel pour fermer la journée de travail](/deconnecter-du-travail/) peut t’aider à noter où reprendre.
+
 ## Questions fréquentes
 
 ### La procrastination, c'est de la paresse ?
@@ -5057,7 +5193,7 @@ Pas forcément. Dans la grande méta-analyse de Calgary, le névrosisme, cette t
 # Stress et trous de mémoire : pourquoi la tête se vide quand ça presse
 
 Adresse : https://www.contactapaisement-mental.fr/stress-trous-de-memoire/
-Mis à jour le 15 novembre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Tu es devant la machine à café avec une collègue que tu connais depuis deux ans. Elle te dit bonjour, et son prénom a disparu. Le soir, tu cherches tes clés alors qu'elles sont dans ta main. La semaine d'avant, tu as oublié un rendez-vous noté pourtant dans ton agenda.
 
@@ -5164,6 +5300,10 @@ Le [test de stress et d'anxiété](/test-stress-anxiete/) du site permet de fair
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin.
 
+## Un exemple précis vaut mieux que « j'oublie tout »
+
+Oublier où tu as posé tes clés en répondant au téléphone n'est pas la même scène qu'oublier complètement un rendez-vous que tu avais préparé. Quand ça se répète, une phrase qui décrit l'épisode est plus utile qu'une note globale sur ta mémoire : elle dit ce que tu faisais et comment tu t'es aperçu de l'oubli. Si tu remarques surtout ces oublis après de courtes nuits, l'article sur le [réveil avec de la fatigue](/reveil-fatigue-le-matin/) permet d'explorer ce contexte.
+
 ## Questions fréquentes
 
 ### Est-ce que le stress peut faire perdre la mémoire ?
@@ -5211,7 +5351,7 @@ Pour le trou de mémoire du moment, en général oui. Chez l'animal, il suivait 
 # Dire non sans culpabiliser : pourquoi c'est si dur et comment s'y prendre
 
 Adresse : https://www.contactapaisement-mental.fr/dire-non-sans-culpabiliser/
-Mis à jour le 24 novembre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Un collègue te demande de prendre sa permanence de samedi. « Oui, pas de souci » est sorti avant que tu aies regardé ton agenda. Le soir, tu y repenses. Samedi, c'était le seul jour où tu pouvais souffler, et tu as le ventre un peu noué.
 
@@ -5315,6 +5455,10 @@ Si tu as des idées de te faire du mal, appelle le 3114, numéro national de pr�
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
 
+## Que répondre quand on insiste après un premier non ?
+
+« Tu peux prendre mon créneau vendredi ? » Tu réponds que tu n’es pas disponible, et la personne insiste. Tu peux reprendre la même limite sans ajouter de nouveau motif : « Je vois que tu cherches une solution. Vendredi, je ne pourrai pas. » Si tu es prêt à aider autrement, propose une option précise. Si tu n’en as pas, la phrase peut s’arrêter là. Quand la demande revient toutes les semaines, regarde aussi [comment répartir la charge mentale](/charge-mentale/) plutôt que renégocier chaque tâche.
+
 ## Questions fréquentes
 
 ### Pourquoi je dis toujours oui alors que je voudrais refuser ?
@@ -5353,7 +5497,7 @@ Plutôt que refuser net, tu peux demander de prioriser : « Je peux faire ça si
 # Sieste : combien de temps pour vraiment récupérer ?
 
 Adresse : https://www.contactapaisement-mental.fr/sieste-combien-de-temps/
-Mis à jour le 1 décembre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Il est 14 h, la réunion vient de finir et tes paupières pèsent une tonne. Tu as vingt minutes devant toi. Faut-il dormir, et combien de temps, pour te relever en forme plutôt que groggy ?
 
@@ -5458,6 +5602,10 @@ Au volant, n'attends pas. L'Inserm et l'Institut national du sommeil et de la vi
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin.
 
+## Compte à partir du réveil dont tu as besoin
+
+Si tu ne disposes que d’une demi-heure et que tu dois prendre un appel juste après, n’alloue pas toute la pause au sommeil. Garde quelques minutes pour émerger et te remettre en route. Il se peut aussi que tu ne t’endormes pas du tout : ce n’est pas un échec ni une raison de rallonger systématiquement la pause. Pour voir si tes siestes décalent ensuite ton coucher, ajoute leur heure et leur durée approximative à ton [agenda du sommeil](/agenda-du-sommeil/).
+
 ## Questions fréquentes
 
 ### Quelle est la durée idéale d'une sieste pour un adulte ?
@@ -5499,7 +5647,7 @@ Ce n'est pas un problème. Rester quelques minutes les yeux fermés, au calme, e
 # Alcool et sommeil : pourquoi le verre du soir abîme la nuit
 
 Adresse : https://www.contactapaisement-mental.fr/alcool-et-sommeil/
-Mis à jour le 6 décembre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Vendredi soir, une semaine chargée derrière toi. Un verre de vin, puis un deuxième, et tu t'endors comme une masse. Sauf qu'à 4 h, tu as les yeux grands ouverts, chaud, la bouche sèche, et le sommeil ne revient plus.
 
@@ -5608,6 +5756,10 @@ En cas d'hallucinations, de confusion ou de tremblements intenses après un arr�
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin.
 
+## Une soirée plus courte ou un sommeil plus calme ?
+
+Imagine deux lendemains de dîner : dans les deux cas, tu te lèves fatigué, mais un soir tu t’es couché bien plus tard et l’autre tu as surtout passé du temps éveillé en pleine nuit. Sur le moment, le résultat se ressemble. Dans ton [agenda du sommeil](/agenda-du-sommeil/), note séparément l’heure de coucher, l’alcool éventuel et les réveils dont tu te souviens. Le carnet aide à poser les bonnes questions ; il ne suffit pas à attribuer un réveil à l’alcool.
+
 ## Questions fréquentes
 
 ### Pourquoi je dors mal après avoir bu de l'alcool ?
@@ -5651,7 +5803,7 @@ Pas forcément tout arrêter, sauf avis médical. Réduire la quantité, garder 
 # Acouphènes et stress : pourquoi le sifflement s'aggrave et ce qui aide
 
 Adresse : https://www.contactapaisement-mental.fr/acouphenes-stress/
-Mis à jour le 6 décembre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Il est 23 h, la maison est calme, et c'est là que tu l'entends. Un sifflement aigu, dans une oreille ou dans la tête, qui semblait absent pendant la journée. Plus tu y prêtes attention, plus il prend de place, et le sommeil s'éloigne.
 
@@ -5755,6 +5907,10 @@ Pour une question sur l'audition ou les acouphènes, Surdités Info Service, la 
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin.
 
+## Au coucher, le bruit paraît différent : que peut-on en conclure ?
+
+Le sifflement t'a à peine marqué dans la rue, puis a pris toute la place une fois au lit. Cette différence ne suffit pas à dire que l'acouphène a changé ou que le stress l'a provoqué. Si tu veux en parler en consultation, raconte les deux situations plutôt que de comparer deux « volumes » de mémoire. Si c'est ensuite l'inquiétude qui t'empêche de dormir, la page sur les [pensées qui tournent le soir](/ruminations-le-soir/) traite cette difficulté à part.
+
 ## Questions fréquentes
 
 ### Les acouphènes peuvent-ils venir du stress ?
@@ -5796,7 +5952,7 @@ Pas forcément, mais il doit être vérifié par un médecin, qui pourra t'orien
 # Sport et anxiété : quel sport aide vraiment, et combien en faire
 
 Adresse : https://www.contactapaisement-mental.fr/sport-et-anxiete/
-Mis à jour le 7 décembre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Il est 18 h 30. La journée t'a laissé une barre dans la poitrine, tes pensées tournent déjà autour de demain. On t'a dit cent fois d'aller courir. Tu te demandes si ça sert vraiment à quelque chose, ou si c'est encore un conseil qu'on donne à tout le monde.
 
@@ -5894,6 +6050,10 @@ Si tu as des idées noires, appelle le 3114, le numéro national de prévention 
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin.
 
+## Comment comparer deux activités sans te juger sur tes performances
+
+Tu hésites entre une marche et une séance en salle ? Après chacune, note ce qui a compté pour toi : étais-tu à l’aise, le lieu te plaisait-il, et avais-tu envie d’y retourner ? Une séance n’est pas un verdict sur ton anxiété. La salle peut être agréable un jour et trop bruyante le lendemain. Dans le [journal d’humeur](/journal-humeur/), une courte note sur le contexte suffit pour retrouver ce qui a rendu l’activité agréable ou pénible.
+
 ## Questions fréquentes
 
 ### Quel est le meilleur sport contre l'anxiété ?
@@ -5940,7 +6100,7 @@ En général, non [9]. Seul un effort intense terminé moins d'une heure avant l
 # Vertiges et stress : quand l'anxiété fait tourner la tête
 
 Adresse : https://www.contactapaisement-mental.fr/vertiges-stress/
-Mis à jour le 8 décembre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Tu es dans la file du supermarché, un samedi en fin de matinée. La journée a été chargée, la semaine aussi. D'un coup, les rayons semblent s'éloigner, ta tête devient légère, tu as l'impression que le sol bouge un peu sous tes pieds. Tu te cramponnes au chariot. Ça passe au bout de quelques secondes, mais l'inquiétude, elle, reste.
 
@@ -6048,6 +6208,10 @@ Si l'anxiété est au premier plan, le [test de stress et d'anxiété](/test-str
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin.
 
+## « Ça tournait » ou « j'allais tomber » ?
+
+Si tu te rappelles l'épisode, essaie de retrouver la scène : la pièce semblait tourner quand tu t'es retourné dans le lit, ou tu as plutôt eu l'impression de défaillir quand tu t'es levé ? La différence aide à décrire ce que tu as vécu, pas à te diagnostiquer. Si tu te sens surtout dans le brouillard au lever, lis le guide sur la [fatigue au réveil](/reveil-fatigue-le-matin/), qui traite d'une autre sensation.
+
 ## Questions fréquentes
 
 ### Le stress peut-il donner des vertiges ?
@@ -6090,7 +6254,7 @@ Commence par ton médecin traitant. Il peut t'orienter vers un ORL ou un neurolo
 # Boule dans la gorge et stress : d'où vient cette gorge serrée
 
 Adresse : https://www.contactapaisement-mental.fr/boule-dans-la-gorge-stress/
-Mis à jour le 8 décembre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Lundi, 8 h 50. Tu attends ton tour pour présenter un dossier, et quelque chose se coince sous ta pomme d'Adam. Tu avales, ça reste. Tu bois une gorgée d'eau, ça passe sans problème, mais la sensation revient dès que tu poses le verre. Le soir, tu te surprends à palper ton cou devant le miroir.
 
@@ -6190,6 +6354,10 @@ Si l'angoisse prend beaucoup de place, le [test de stress et d'anxiété](/test-
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin.
 
+## Sensation de boule ou difficulté à avaler : les mots comptent
+
+« J'ai l'impression d'avoir quelque chose dans la gorge entre les repas » ne décrit pas la même chose que « une bouchée est restée bloquée quand j'ai essayé d'avaler ». Décris la situation avec tes mots, plutôt que d'appeler les deux « gorge serrée ». Si tu ressens aussi une oppression ou une gêne respiratoire, retrouve le passage consacré au souffle dans les [symptômes physiques du stress](/symptomes-physiques-du-stress/), sans t'en servir pour poser toi-même la cause.
+
 ## Questions fréquentes
 
 ### Le stress peut-il donner une boule dans la gorge ?
@@ -6231,7 +6399,7 @@ Aucun n'a fait ses preuves de façon solide [5]. En cas de reflux, un traitement
 # Tremblements et stress : pourquoi le corps tremble quand ça monte
 
 Adresse : https://www.contactapaisement-mental.fr/tremblements-stress/
-Mis à jour le 9 décembre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Vendredi, 9 h 55. Dans cinq minutes, tu présentes ton dossier devant toute l'équipe. Tu prends ton café, et la tasse cliquette contre la soucoupe. Tu poses tes feuilles sur la table pour que personne ne voie qu'elles bougent. Le soir, au calme, tes mains sont redevenues parfaitement stables.
 
@@ -6343,6 +6511,10 @@ Si l'angoisse prend beaucoup de place dans tes journées, le [test de stress et 
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin.
 
+## Quand ta main tremble, qu'essayais-tu de faire ?
+
+« Ça tremble » laisse de côté le détail qui frappe quand on le vit : une tasse difficile à tenir, une écriture inhabituelle, ou une main qui bouge alors qu'elle repose sur la table. Si tu dois décrire un épisode, raconte le geste plutôt que de qualifier toi-même le tremblement. La page sur les [signes physiques du stress](/symptomes-physiques-du-stress/) aide à mettre en mots les sensations qui peuvent l'accompagner.
+
 ## Questions fréquentes
 
 ### Le stress peut-il provoquer des tremblements ?
@@ -6390,7 +6562,7 @@ Le tremblement de Parkinson apparaît au repos, souvent d'un seul côté, et s'a
 # Démangeaisons et stress : quand l'angoisse fait gratter
 
 Adresse : https://www.contactapaisement-mental.fr/demangeaisons-stress/
-Mis à jour le 14 décembre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Mardi soir, 22 h 30. Tu relis un message de ton chef pour la troisième fois. Sans y penser, tu te grattes l'avant-bras, puis la nuque, puis de nouveau l'avant-bras. Le lendemain matin, il reste de fines traces rouges. Ta peau n'a rien de particulier, pourtant elle te démange dès que la pression monte.
 
@@ -6495,6 +6667,10 @@ Si l'angoisse prend beaucoup de place dans tes journées, le [test de stress et 
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin.
 
+## La marque est-elle apparue avant ou après le grattage ?
+
+Quand tu regardes ta peau après avoir gratté, tu ne vois pas forcément ce qu'il y avait au départ. Si tu notes un épisode, sépare ce que tu as ressenti et ce que tu as vu : « ça grattait sous la manche avant que je touche la peau », ou « j'ai vu une plaque, puis ça s'est mis à gratter ». C'est plus précis que « j'ai fait une réaction au stress » et laisse la cause ouverte.
+
 ## Questions fréquentes
 
 ### Le stress peut-il provoquer des démangeaisons sans boutons ?
@@ -6541,7 +6717,7 @@ Quand elles durent plus de quelques semaines, touchent tout le corps sans cause 
 # Cauchemars à répétition : pourquoi ils reviennent et que faire
 
 Adresse : https://www.contactapaisement-mental.fr/cauchemars-a-repetition/
-Mis à jour le 14 décembre 2026 — par Yacine
+Mis à jour le 18 décembre 2026 — par Yacine
 
 Jeudi, 4 h 10. Tu te réveilles en sursaut, le cœur qui cogne. Dans ton rêve, tu courais après un train sans jamais l'attraper, ou tu cherchais ton enfant dans une foule. Tu connais la suite par cœur, c'est la troisième fois ce mois-ci. Tu allumes, tu vérifies l'heure, et tu sais déjà que tu vas mettre longtemps à te rendormir.
 
@@ -6640,6 +6816,10 @@ L'Assurance maladie rappelle que les troubles du sommeil associés à des cauche
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin.
 
+## Le rêve se répète, mais pas toujours le scénario
+
+Une nuit, tu rates ton train ; la suivante, tu arrives trop tard à un examen. Le décor change, mais pas cette impression de ne jamais pouvoir rattraper le retard. Si tu veux garder une trace, un mot comme « trop tard » peut suffire. Inutile d’écrire le rêve en entier, surtout s’il te remue. Note à part ce que tu as ressenti au réveil : c’est souvent plus utile pour en parler que de chercher une signification au train ou à l’examen.
+
 ## Questions fréquentes
 
 ### Pourquoi je fais des cauchemars toutes les nuits ?
@@ -6709,6 +6889,10 @@ Si le problème revient les soirs où tu finis tard, compare deux journées : av
 
 Un retour particulièrement tardif ne suffit pas à définir une insomnie. Si tes difficultés se répètent et te gênent le lendemain, parle-en à ton médecin. Quelques notes sur les horaires de travail, de coucher et de lever peuvent aider à décrire ce que tu vis [2].
 
+## Quand la journée finit dans les transports
+
+Si tu rentres en transports en commun, note où reprendre demain avant de sortir de la rame, plutôt que de rouvrir le dossier une fois à la maison. Si tu conduis, attends d’être garé pour le faire. Pour une tâche qui tourne encore en boucle après le retour, le guide pour [déconnecter du travail](/deconnecter-du-travail/) montre comment noter précisément où reprendre.
+
 ## Questions fréquentes
 
 ### Dois-je supprimer complètement ma routine du soir ?
@@ -6758,6 +6942,10 @@ Un « il ne me reste que quatre heures » peut devenir une deuxième source de t
 ## Quand consulter ?
 
 Parles-en à ton médecin si ces difficultés reviennent aussi chez toi ou à chaque déplacement et qu’elles pèsent sur tes journées. Pour décrire le problème, note où tu dormais, ce qui t’a réveillé et comment tu te sentais le lendemain [2].
+
+## Demander une chambre plus calme sans refaire tes bagages à minuit
+
+Si le bruit vient des portes du couloir, demande une chambre éloignée de l’ascenseur. Si c’est la rue qui te tient éveillé, précise que tu cherches une chambre côté cour. Pour un séjour d’une seule nuit, tu peux aussi commencer par mieux fermer les rideaux et mettre hors de vue le réveil de la chambre. Si la nuit est déjà passée et que tu dois travailler, lis le [guide du lendemain d’une mauvaise nuit](/mauvaise-nuit-avant-travail/).
 
 ## Questions fréquentes
 
@@ -6816,6 +7004,10 @@ Relis tes lignes en te posant une question : **qu’est-ce qui revient, y compri
 
 Si les mauvaises nuits se répètent et gênent ton quotidien, parles-en à ton médecin traitant. N’attends pas d’avoir un tableau complet. Apporte ce que tu as déjà noté : cela aide à décrire la difficulté, sans permettre de poser un diagnostic à lui seul [1].
 
+## Sépare ce dont tu te souviens de ce que tu estimes
+
+« Réveil vers 4 h, rendormi quelque temps après » est une note exploitable. Si tu n’as pas regardé l’heure, écris « milieu de nuit, heure inconnue » plutôt que de donner 4 h par défaut. Marque les nuits d’hôtel ou de travail tardif à part : tu pourras les relire sans les confondre avec tes [réveils qui reviennent à la maison](/reveil-4h-du-matin/).
+
 ## Questions fréquentes
 
 ### Dois-je regarder l’heure à chaque réveil ?
@@ -6866,6 +7058,10 @@ Si tu somnoles déjà chez toi, organise un autre trajet : transports, une perso
 
 Si tu t’assoupis régulièrement en journée, même quand tu dors suffisamment, ou si la somnolence perturbe ton travail ou tes trajets, parles-en à ton médecin traitant. Des notes sur tes horaires et sur les moments où tu t’endors peuvent aider à préciser la situation [2].
 
+## Les mots pour décaler une tâche sans raconter ta nuit
+
+Tu n’es pas obligé de détailler ta nuit pour demander un changement : « Je ne suis pas en état d’assurer cette intervention en sécurité ce matin. Est-ce qu’on peut la déplacer ou la confier à quelqu’un d’autre ? » Pour une réunion non urgente, propose un créneau précis. Si la veille, c’est surtout la peur du réveil qui te tient éveillé, lis [quoi faire quand il faut se lever tôt](/impossible-dormir-lever-tot/).
+
 ## Questions fréquentes
 
 ### Dois-je maintenir toutes mes réunions ?
@@ -6911,6 +7107,10 @@ Si tu restes éveillé même quand la chambre redevient calme, distingue le déc
 ## Quand consulter ?
 
 Si le ronflement perturbe régulièrement le sommeil ou la vie de l’un de vous, le médecin traitant peut aider à faire le point. Des pauses respiratoires observées, des réveils avec sensation d’étouffement ou une somnolence importante en journée sont des raisons de consulter [2][3]. Un proche peut décrire ce qu’il a entendu ; il n’a pas à veiller toute la nuit pour surveiller ou compter les pauses.
+
+## Quand il n’y a pas de deuxième chambre
+
+Mettez-vous d’accord à l’avance sur ce que chacun accepte : réduire les autres bruits dans la pièce, choisir le côté du lit ou prévoir un autre endroit où se reposer quand c’est possible. Évite de lancer cette négociation au milieu d’un réveil. Si tu veux expliquer l’impact le lendemain, note le nombre approximatif de réveils dont tu te souviens dans l’[agenda du sommeil](/agenda-du-sommeil/), sans chercher à mesurer le ronflement.
 
 ## Questions fréquentes
 
