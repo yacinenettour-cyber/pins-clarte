@@ -32,16 +32,16 @@ Dans les deux cas, ne présente pas ces ressources comme un soin ni comme un tra
 
 Sur un site, un blog ou dans la description d'une vidéo, copie ce texte avec le lien :
 
-> Respiration guidée 4-6 : Clarté Mentale, [www.contactapaisement-mental.fr/respiration-guidee/](https://www.contactapaisement-mental.fr/respiration-guidee/). Musique : « <span lang="en">Deep Relaxation</span> », Kevin MacLeod (incompetech.com), licence CC BY 4.0. Bols chantants : Freesound, domaine public (CC0).
+> Respiration guidée 4-6 : Clarté Mentale, [www.contactapaisement-mental.fr/respiration-guidee/](https://www.contactapaisement-mental.fr/respiration-guidee/). Musique : « <span lang="en">Deep Relaxation</span> », Kevin MacLeod (incompetech.com), licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr). Bols chantants : Freesound, domaine public (CC0).
 
 Pour la fiche :
 
-> Fiche « 5 exercices de respiration pour se calmer » : Clarté Mentale, [www.contactapaisement-mental.fr/fiche-respiration/](https://www.contactapaisement-mental.fr/fiche-respiration/), licence CC BY-ND 4.0.
+> Fiche « 5 exercices de respiration pour se calmer » : Clarté Mentale, [www.contactapaisement-mental.fr/fiche-respiration/](https://www.contactapaisement-mental.fr/fiche-respiration/), licence [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/deed.fr).
 
 Pour un site, le code à coller :
 
 ```
-<p>Respiration guidée 4-6 : <a href="https://www.contactapaisement-mental.fr/respiration-guidee/">Clarté Mentale</a>. Musique : « Deep Relaxation », Kevin MacLeod (incompetech.com), licence CC BY 4.0. Bols chantants : Freesound (CC0).</p>
+<p>Respiration guidée 4-6 : <a href="https://www.contactapaisement-mental.fr/respiration-guidee/">Clarté Mentale</a>. Musique : « Deep Relaxation », Kevin MacLeod (incompetech.com), licence <a rel="license" href="https://creativecommons.org/licenses/by/4.0/deed.fr">CC BY 4.0</a>. Bols chantants : Freesound (CC0).</p>
 ```
 
 En séance ou en classe, tu peux joindre les crédits et le lien de licence au support remis aux participants. Sur papier, conserve la fiche complète avec ses crédits.
