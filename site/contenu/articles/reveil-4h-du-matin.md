@@ -140,7 +140,7 @@ Les mêmes repères valent. Ce qui compte surtout, c'est de savoir si tu te rend
 
 ## Pour aller plus loin
 
-Tes réveils de fin de nuit s'accompagnent souvent de pensées qui tournent en boucle ? Les techniques pour [arrêter de ruminer la nuit](/ruminations-le-soir/) sont expliquées pas à pas dans un autre article. Le guide gratuit « Quand le cerveau refuse de dormir » peut t'aider à apaiser ce mental qui s'emballe. Il propose une routine anti-rumination à faire au lit, des exercices pour calmer le mental le soir et un calendrier de 30 jours pour en faire une habitude. Sans matériel, à ton rythme.
+Tu t’es réveillé à cause d’un bruit, puis tu as passé une demi-heure à repenser au travail ? Le bruit et ce qui t’a gardé éveillé ne sont pas forcément la même chose. Si ce sont les pensées qui prennent le relais, lis [quoi faire quand elles tournent en boucle](/ruminations-le-soir/).
 
 Tu préfères essayer quelque chose avant ton prochain coucher ? [Découvre le premier exercice du programme en vidéo](/la-formation/#soir-1) : il est gratuit et ne demande pas d’inscription.
 
