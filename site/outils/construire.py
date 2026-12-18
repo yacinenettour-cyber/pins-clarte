@@ -20,7 +20,7 @@ import inspect
 import json
 import os
 import re
-from urllib.parse import quote
+from urllib.parse import quote, urlsplit
 import shutil
 import subprocess
 import sys
@@ -137,6 +137,14 @@ TYPES_SOURCES = [
     ("nhsinform.scot", "officiel", "NHS Inform, service d'information en santé de l'Écosse"),
     ("santepubliquefrance.fr", "officiel", "Santé publique France, agence nationale de santé publique"),
     ("nice.org.uk", "officiel", "NICE, institut national britannique pour l'excellence en santé"),
+    ("anses.fr", "officiel", "Anses, agence publique de sécurité sanitaire"),
+    ("cdc.gov", "officiel", "CDC, agence américaine de santé publique"),
+    ("travail-emploi.gouv.fr", "officiel", "Ministère du Travail"),
+    ("securite-routiere.gouv.fr", "officiel", "Sécurité routière, site officiel"),
+    ("service-public.fr", "officiel", "Service Public, site officiel de l’administration"),
+    ("reseau-morphee.fr", "documentation", "Réseau Morphée, ressource sur le sommeil"),
+    ("endocrine.org", "reference", "Endocrine Society, société savante"),
+    ("vidal.fr", "information", "Vidal, site d’information sur les médicaments"),
     ("alcool-info-service.fr", "officiel", "Alcool Info Service, service public d'aide à distance (Santé publique France)"),
     ("sports.gouv.fr", "officiel", "Ministère des Sports"),
     ("mind.org.uk", "information", "Mind, association britannique de santé mentale"),
@@ -157,15 +165,37 @@ FAMILLES_SOURCES = {"officiel": ("source officielle", "sources officielles"),
                     "reference": ("référence médicale", "références médicales"),
                     "etude": ("publication scientifique", "publications scientifiques"),
                     "information": ("site d'information", "sites d'information"),
-                    "association": ("association d'écoute", "associations d'écoute")}
+                    "association": ("association d'écoute", "associations d'écoute"),
+                    "documentation": ("ressource documentaire", "ressources documentaires")}
+
+
+# Dépôts et éditeurs reconnus : on ne classe que leurs chemins de publications.
+# Ajouter les autres sources au cas par cas, sans présumer leur nature à partir d'une URL inconnue.
+CHEMINS_PUBLICATIONS = {
+    "pubmed.ncbi.nlm.nih.gov": r"^/\d+",
+    "pmc.ncbi.nlm.nih.gov": r"^/articles/PMC\d+",
+    "europepmc.org": r"^/article/(?:MED|PMC)/",
+    "doi.org": r"^/10\.\d+/",
+    "bmcpsychiatry.biomedcentral.com": r"^/articles/10\.",
+    "link.springer.com": r"^/article/10\.",
+    "www.frontiersin.org": r"^/journals/[^/]+/articles/10\.",
+    "boris.unibe.ch": r"^/58304/?$",
+    "inequality.hks.harvard.edu": r"^/publications/cognitive-dimension-household-labor/?$",
+    "research-portal.uu.nl": r"^/en/publications/",
+    "shs.hal.science": r"^/halshs-01503920v1",
+}
 
 
 def type_source(url):
-    hote = re.sub(r"^https?://([^/]+).*$", r"\1", url).lower()
+    adresse = urlsplit(url)
+    hote = (adresse.hostname or "").rstrip(".").lower()
     for domaine, famille, libelle in TYPES_SOURCES:
         if hote == domaine or hote.endswith("." + domaine):
             return famille, libelle
-    return "etude", "Publication scientifique"
+    chemin = CHEMINS_PUBLICATIONS.get(hote)
+    if chemin and re.match(chemin, adresse.path):
+        return "etude", "Publication scientifique"
+    return "documentation", "Ressource documentaire"
 
 
 def bilan_sources(sources):
