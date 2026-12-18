@@ -129,6 +129,8 @@ C'est un rituel, toujours le même, qui annonce le coucher. L'Inserm recommande 
 
 Si tu préfères une routine toute prête, le guide gratuit présenté en fin d'article propose une routine anti-rumination à faire au lit.
 
+Si plusieurs nuits se ressemblent, inutile de remplir un tableau au milieu de la nuit. Tu peux reprendre au lever le [modèle d’agenda du sommeil](/agenda-du-sommeil/), qui montre comment noter une heure approximative ou laisser une case vide.
+
 ## Quand consulter ?
 
 Consulte ton médecin si tes difficultés à dormir reviennent au moins trois nuits par semaine depuis plus d'un mois, ou si tes pensées du soir s'accompagnent d'une tristesse persistante. Selon l'Inserm, les insomnies passagères liées au stress durent une ou quelques nuits et disparaissent avec leur cause [1] :
@@ -232,7 +234,7 @@ Note au matin l’heure approximative, ce que tu as remarqué au moment du réve
 - **Mardi :** « Réveil vers 4 h, une porte a claqué. Je me suis rendormi facilement. Journée habituelle. »
 - **Vendredi :** « Réveil vers 4 h, je ne sais pas pourquoi. J’ai pensé à la réunion, puis je suis resté longtemps éveillé. J’ai piqué du nez l’après-midi. »
 
-Dans le premier cas, tu as repéré un bruit. Dans le second, tu ne sais pas ce qui t’a réveillé, mais tu sais ce qui a suivi. C’est utile de les noter séparément. Et si la fatigue te gêne en journée, tu peux montrer ces notes à ton médecin.
+Dans le premier cas, tu as repéré un bruit. Dans le second, tu ne sais pas ce qui t’a réveillé, mais tu sais ce qui a suivi. C’est utile de les noter séparément. Et si la fatigue te gêne en journée, tu peux montrer ces notes à ton médecin. Pour comparer plusieurs nuits sans repartir de zéro, reprends la [ligne à recopier dans l’agenda du sommeil](/agenda-du-sommeil/#un-exemple-dagenda-rempli-sur-trois-nuits).
 
 ## Pourquoi se réveille-t-on à 4h du matin ?
 
@@ -1038,6 +1040,8 @@ Adresse : https://www.contactapaisement-mental.fr/dormir-jour-travail-nuit-bruit
 Mis à jour le 18 décembre 2026 — par Yacine
 
 Tu rentres à 7 h 30. Le soleil entre dans la chambre, la cage d’escalier s’anime et quelqu’un lance l’aspirateur. Tu as fini ta nuit de travail, mais tout le monde commence sa journée. La lumière et les bruits de la journée peuvent écourter ou interrompre ton sommeil [1]. Le plus utile est de préparer le terrain **avant** de partir travailler, pas d’essayer de tout régler en rentrant.
+
+Ce guide parle de dormir en journée après avoir travaillé toute la nuit. Si tu as seulement fini plus tard que d’habitude et que tu comptes dormir cette nuit, prends plutôt le guide sur [comment décrocher en rentrant tard du travail](/rentrer-tard-travail-dormir/).
 
 ## L'essentiel
 
@@ -3400,6 +3404,8 @@ Commence par ce qui dépend de toi : le café, l'alcool et le bruit de la chambr
 | Bruit | Sommeil perturbé et somnolence le lendemain [9] | Réduire la source si possible, bouchons d'oreilles [10] |
 | Apnées, jambes sans repos | Un trouble du sommeil à soigner [3] | Consulter ton médecin |
 
+Avant de chercher un accessoire, distingue le bruit que tu entends chez toi de ce qui change loin de chez toi. Si c’est la personne à côté de toi qui te réveille, le guide [dormir avec quelqu’un qui ronfle](/dormir-avec-quelqu-un-qui-ronfle/) propose quoi discuter à deux. Si ça t’arrive surtout en déplacement, lis plutôt [que faire la première nuit à l’hôtel](/premiere-nuit-hotel-dormir-ailleurs/).
+
 ### Les bouchons d'oreilles
 
 Ils ont quelques preuves en leur faveur. En 2018, une équipe de l'Université Comenius de Bratislava, en Slovaquie, a passé en revue 19 études et 1 379 participants, dans une revue de recherche sur le sommeil. La plupart montraient que les bouchons d'oreilles et le masque pour les yeux amélioraient la qualité du sommeil ressentie, surtout chez des patients en réanimation. Les mesures objectives du sommeil, elles, n'ont pas été confirmées [10]. Ces études portent beaucoup sur l'hôpital, très bruyant. Chez toi, l'effet sera peut-être plus modeste, mais l'essai ne coûte presque rien.
@@ -3805,6 +3811,8 @@ Trois choses rendent l'inertie plus forte, selon cette même revue [2] :
 - **le fait d'être du soir** : les personnes qui ont naturellement envie de se coucher tard mettent plus de temps à s'en remettre.
 
 L'équipe d'Emory note aussi qu'il est plus souvent difficile de se réveiller quand on traverse un trouble de l'humeur, comme une dépression [1].
+
+Si c’est une seule nuit qui a mal tourné, le sujet est différent : il faut surtout décider quoi maintenir ou reporter. Voici [comment organiser ta journée de travail après une mauvaise nuit](/mauvaise-nuit-avant-travail/).
 
 ## Inertie du sommeil, manque de sommeil ou trouble à vérifier : comment faire la différence ?
 
@@ -6995,6 +7003,10 @@ Le soir, complète la même ligne avec une sieste ou un assoupissement qui t’a
 | Mercredi | 22 h 50 → ? | Aucun souvenir | 6 h 45 / 6 h 50 | Reposé ; pas de sieste |
 
 *Exemple fictif, à recopier ou à adapter.* Dans ce tableau, la sieste du mardi est notée **après** la nuit décrite : elle ne peut pas expliquer les réveils qui l’ont précédée. Ce détail évite de lire à l’envers ce qui s’est passé.
+
+**Une ligne à copier dans les notes de ton téléphone :**
+
+> Date : … · J’ai essayé de dormir à … · Endormissement estimé : … · Réveils (nombre et durée approximative) : … · Dernier réveil : … · Lever : … · État au réveil : … · À ajouter plus tard : sieste ou coup de fatigue …
 
 ## Que regarder à la fin de la période ?
 
