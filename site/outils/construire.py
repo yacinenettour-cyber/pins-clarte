@@ -1043,9 +1043,9 @@ def construire_formation():
 <p class="chapo">{e(f['sous_titre'])}</p>
 <p><a href="#soir-1">Essayer le premier exercice, sans inscription ↓</a></p>
 {prix}
-<h2>Tu te reconnais dans ces soirées ?</h2>
+<h2>Quand la journée continue au lit</h2>
 {liste(f['reconnais'])}
-<p>Ce n'est pas un manque de volonté. Quand la journée a été lourde, le corps peut rester en mode alerte au moment de se coucher : le cœur bat un peu vite, la respiration reste haute, et le mental continue de « surveiller ». Chercher à forcer le sommeil entretient souvent cette alerte. Le programme part de là : aider le corps à se sentir en sécurité, soir après soir, pour que le sommeil puisse revenir. Pour comprendre ce mécanisme, tu peux lire <a href="/calmer-son-systeme-nerveux/">comment calmer son système nerveux</a> et <a href="/ruminations-le-soir/">pourquoi le cerveau s'emballe le soir</a>.</p>
+<p>Tu éteins la lumière et tu repenses à un message du travail, puis à ce que tu dois faire demain. Le programme propose de commencer par une seule chose à essayer ce soir. Si tu veux d’abord comprendre ce qui se passe, lis <a href="/ruminations-le-soir/">l’article sur les pensées qui reviennent au coucher</a> ou <a href="/calmer-son-systeme-nerveux/">les repères sur le stress et le système nerveux</a>.</p>
 <section id="soir-1" aria-labelledby="titre-soir-1" style="margin:30px 0;padding:clamp(12px,3vw,26px);border:1px solid var(--lisere-fort);border-radius:var(--rayon);background:var(--verre)">
 <p class="surtitre">Aperçu gratuit · Soir 1 sur 28</p>
 <h2 id="titre-soir-1" style="margin:10px 0 8px">Deux soupirs guidés avant d’éteindre</h2>
@@ -1080,8 +1080,8 @@ def construire_formation():
 <div><h2>C'est pour toi si…</h2>{liste(f['pour_toi'], 'oui')}</div>
 <div><h2>Ce n'est pas pour toi si…</h2>{liste(f['pas_pour_toi'], 'non')}</div>
 </div>
-<h2>Pas de faux avis ici</h2>
-<p>Le programme est récent : je n'ai pas encore de témoignages à te montrer, et je préfère te le dire plutôt que d'en inventer. C'est pour ça que la garantie de 7 jours existe : tu testes chez toi, le soir, sans risque. — {e(SITE['auteur']['nom'])}, <a href="/a-propos/">Clarté Mentale</a></p>
+<h2>Avant de choisir</h2>
+<p>Je n’ai pas encore de témoignages clients à partager. Pour te faire une idée du format, tu peux <a href="#soir-1">essayer le premier exercice</a> avant de décider.</p>
 {prix}
 <section class="faq"><h2>Questions fréquentes</h2>{faq}</section>
 <p class="avertissement">Ce programme propose des outils de bien-être. Il ne constitue ni un traitement médical ni une thérapie et ne remplace pas l'avis d'un professionnel de santé. Si tes difficultés de sommeil durent depuis plusieurs mois ou s'accompagnent d'un moral très bas, parles-en à ton médecin.</p>
