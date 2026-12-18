@@ -6,7 +6,7 @@ slug: procrastination-anxiete
 mot_cle: procrastination anxiété
 guide: aucun
 date: 2026-11-13
-maj: 2026-11-13
+maj: 2026-12-18
 image: Femme assise sur un canapé en cuir, un téléphone dans une main et une tasse dans l'autre, les yeux sur l'écran
 ---
 ## L'essentiel
@@ -107,6 +107,10 @@ La thérapie cognitive et comportementale a montré des résultats contre la pro
 Si tu as des idées de te faire du mal, appelle le 3114, numéro national de prévention du suicide, gratuit, 24 h/24 et 7 j/7 [12]. En cas de danger immédiat, c'est le 15 ou le 112.
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
+
+## Avant de « répondre au mail », écris le premier geste
+
+Un mail compliqué reste dans ta boîte depuis trois jours. « Répondre » mélange plusieurs décisions. Commence par ouvrir le fil et noter ce qu’on te demande. S’il manque une information, une bonne première réponse peut être : « J’ai bien lu, il me manque la date de livraison pour te répondre. » Si le mail est prêt et que tu le relis uniquement pour trouver une formule parfaite, ce n’est plus le même obstacle. Et si la tâche te suit jusque chez toi, le [rituel pour fermer la journée de travail](/deconnecter-du-travail/) peut t’aider à noter où reprendre.
 
 ## Questions fréquentes
 ### La procrastination, c'est de la paresse ?

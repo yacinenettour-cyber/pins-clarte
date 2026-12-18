@@ -5,7 +5,7 @@ description: Charge mentale : définition, origine du terme, symptômes physique
 slug: charge-mentale
 mot_cle: charge mentale
 guide: sommeil
-maj: 2026-10-25
+maj: 2026-12-18
 image: Femme assise à la table de la cuisine en fin de journée, en train d'écrire une liste dans un carnet ouvert, une tasse fumante à côté, lumière chaude et ambiance calme
 ---
 ## L'essentiel
@@ -130,6 +130,10 @@ Quand la charge mentale finit par t'user, un psychologue peut t'aider à démêl
 Si ton travail est en cause, tu peux aussi demander à voir le médecin du travail à tout moment, y compris pendant un arrêt, et sans en informer ton employeur si la visite a lieu en dehors des heures de travail [6]. Si tu as des idées noires ou suicidaires, appelle le 3114, le numéro national de prévention du suicide, gratuit, 24 h/24 et 7 j/7.
 
 Si la charge mentale vient avec des inquiétudes permanentes, le [test d'anxiété gratuit](/test-stress-anxiete/) peut t'aider à voir si ces symptômes justifient d'en parler à un professionnel.
+
+## Qui pense au repas avant qu’il soit sur la table ?
+
+« Tu peux passer faire les courses ? » partage le trajet jusqu’au magasin, mais pas forcément le fait de vérifier le placard, de décider quoi manger et de faire la liste. Une autre répartition serait : « Tu t’occupes du repas de jeudi, du choix du menu aux courses. » Choisissez une seule tâche pour commencer. Si tu continues à relancer, demande-toi quelle étape est encore restée de ton côté. Pour trouver les mots sans rouvrir tout le débat, voici des exemples pour [poser une limite sans culpabiliser](/dire-non-sans-culpabiliser/).
 
 ## Questions fréquentes
 ### Qui a inventé l'expression « charge mentale » ?

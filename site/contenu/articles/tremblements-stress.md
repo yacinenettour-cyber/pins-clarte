@@ -6,7 +6,7 @@ slug: tremblements-stress
 mot_cle: tremblements stress
 guide: sommeil
 date: 2026-12-09
-maj: 2026-12-09
+maj: 2026-12-18
 image: Deux mains qui entourent une tasse blanche posée sur une table brillante, sur fond noir, en noir et blanc
 ---
 ## L'essentiel
@@ -117,6 +117,10 @@ Appelle le 15 ou le 112 tout de suite si le tremblement s'accompagne brutalement
 Si l'angoisse prend beaucoup de place dans tes journées, le [test de stress et d'anxiété](/test-stress-anxiete/) donne des repères à apporter en consultation. Et si le moral lâche, le 3114 répond jour et nuit, comme les autres lignes de la page [ressources d'urgence](/ressources-urgence/).
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin.
+
+## Quand ta main tremble, qu'essayais-tu de faire ?
+
+« Ça tremble » laisse de côté le détail qui frappe quand on le vit : une tasse difficile à tenir, une écriture inhabituelle, ou une main qui bouge alors qu'elle repose sur la table. Si tu dois décrire un épisode, raconte le geste plutôt que de qualifier toi-même le tremblement. La page sur les [signes physiques du stress](/symptomes-physiques-du-stress/) aide à mettre en mots les sensations qui peuvent l'accompagner.
 
 ## Questions fréquentes
 ### Le stress peut-il provoquer des tremblements ?

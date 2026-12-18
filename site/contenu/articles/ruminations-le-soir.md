@@ -1,11 +1,11 @@
 ---
 titre: Ruminations le soir : que faire quand ton cerveau s’emballe ?
-titre_seo: Ruminations le soir : quand le cerveau s’emballe la nuit
-description: Ton cerveau s’emballe la nuit ? Apprends à distinguer ce qui revient en boucle de ce qui demande une action, et choisis quoi essayer quand le sommeil ne vient pas.
+titre_seo: Ruminations le soir : que faire quand le cerveau tourne ?
+description: Tu rejoues ta journée au moment de dormir ? Essaie deux lignes dans un carnet et choisis quoi laisser à demain, sans lutter pour vider ta tête.
 slug: ruminations-le-soir
 mot_cle: ruminations le soir
 guide: sommeil
-maj: 2026-10-25
+maj: 2026-12-18
 image: Jeune femme allongée dans son lit à la lumière tamisée d'une lampe de chevet, les yeux ouverts et le regard pensif, un carnet et un stylo posés sur la table de nuit, ambiance calme aux tons chauds
 ---
 ## L'essentiel
@@ -152,6 +152,10 @@ Si tes pensées deviennent des idées noires, appelle le 3114, le numéro nation
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
 
 Si tes pensées tournent aussi dans la journée, le [test d'anxiété gratuit (GAD-7)](/test-stress-anxiete/) t'aide à faire le point en 2 minutes. Il ne pose pas de diagnostic, mais il indique si tes symptômes justifient d'en parler à un professionnel.
+
+## Quelle phrase noter quand tu t’en veux pour une conversation ?
+
+Dans le carnet, « j’ai été nul » est trop vague pour choisir quoi faire. Essaie plutôt « je regrette d’avoir coupé la parole à Léa ». Si tu veux réparer quelque chose, note un geste précis pour demain. Si rien ne demande de réponse ce soir, laisse la deuxième ligne vide. Ça t’évite de transformer l’exercice en relecture complète de ta journée.
 
 ## Questions fréquentes
 

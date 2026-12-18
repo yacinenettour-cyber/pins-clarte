@@ -1,11 +1,11 @@
 ---
 titre: Réveil à 4 h du matin : quoi faire cette nuit et si ça se répète
-titre_seo: Réveil à 4 h du matin : que faire pour se rendormir ?
-description: Tu te réveilles à 4 h sans réussir à te rendormir ? Voici quoi faire sur le moment, les causes possibles à observer et les signes qui justifient un avis médical.
+titre_seo: Réveil à 4 h du matin : comment se rendormir ?
+description: Tu ouvres les yeux à 4 h et le sommeil ne revient pas ? Que faire cette nuit, quoi noter si cela se répète, et quand en parler à ton médecin.
 slug: reveil-4h-du-matin
 mot_cle: réveil à 4 h du matin
 guide: sommeil
-maj: 2026-10-29
+maj: 2026-12-18
 image: Chambre plongée dans la pénombre bleutée de l'aube, une personne allongée sous la couette, le visage détendu, un réveil retourné face contre la table de nuit et des rideaux épais à peine entrouverts
 ---
 ## L'essentiel
@@ -108,6 +108,10 @@ Si des idées noires accompagnent ces nuits, appelle le 3114, le numéro nationa
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
 
 Pour situer ce que tu ressens, tu peux passer le [test d'anxiété GAD-7](/test-stress-anxiete/). Il prend 2 minutes, donne un score de 0 à 21 et des repères pour savoir quand consulter.
+
+## 4 h du matin n’a pas le même sens pour tout le monde
+
+Pour quelqu’un qui s’est couché à 20 h 30, 4 h correspond à une nuit déjà bien entamée. Pour quelqu’un rentré à minuit, c’est bien plus tôt dans sa nuit. Note la durée approximative du temps passé éveillé et ce qui se passe ensuite : rendormissement, somnolence au lever, ou journée habituelle. Ça décrit mieux le problème à suivre que l’heure seule ; le [journal de sommeil](/agenda-du-sommeil/) permet de garder ces repères sans les noter en pleine nuit.
 
 ## Questions fréquentes
 

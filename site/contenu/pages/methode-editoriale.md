@@ -61,6 +61,10 @@ Une seule page à ce jour : le [test de stress et d'anxiété](/test-stress-anxi
 
 Pour les pages non relues, chaque article suit la méthode décrite sur cette page, et toute erreur signalée est corrigée.
 
+## Remonter d’une affirmation à sa source
+
+Dans un article, le petit numéro à côté d’une affirmation mène à la référence correspondante. Si tu veux en vérifier la portée, regarde qui a été étudié et ce qui a réellement été mesuré. Par exemple, une variation de fréquence respiratoire pendant un exercice ne répond pas à la question « est-ce qu’on dort mieux plusieurs semaines plus tard ? ». Quand une formulation te semble aller plus loin que la source, tu peux signaler le passage avec son lien.
+
 ## Comment signaler une erreur ?
 
 Écris-moi à [yavo88@hotmail.com](mailto:yavo88@hotmail.com) en précisant l'article et le passage concerné. Si l'erreur est confirmée, je corrige l'article et sa date de mise à jour change.

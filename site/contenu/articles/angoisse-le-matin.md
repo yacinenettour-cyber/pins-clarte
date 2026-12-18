@@ -6,7 +6,7 @@ slug: angoisse-le-matin
 mot_cle: angoisse le matin
 guide: sommeil
 date: 2026-10-21
-maj: 2026-10-29
+maj: 2026-12-18
 image: Personne assise au bord de son lit le matin, le visage dans les mains, dans une chambre baignée de lumière douce
 ---
 ## L'essentiel
@@ -97,6 +97,10 @@ Pour ce suivi, tu peux prendre rendez-vous directement avec un psychologue, sans
 Si tu as des idées noires ou suicidaires, appelle le 3114, le numéro national de prévention du suicide, gratuit, 24 h/24 et 7 j/7 [13]. Une douleur dans la poitrine ou un malaise, c'est le 15 ou le 112.
 
 Pour faire le point, le [test de stress et d'anxiété](/test-stress-anxiete/) (questionnaire GAD-7) prend 2 minutes, et tes réponses restent sur ton appareil.
+
+## Quand le premier mail prend toute la place
+
+Tu viens d'ouvrir les yeux et tu prépares déjà ta réponse à un message compliqué. Si tu veux l'écrire, commence par une phrase qui décrit le problème (« je dois annoncer un retard »), puis une phrase qui fixe le prochain geste (« à 9 h, je vérifie le nouveau délai »). L'idée n'est pas de régler le dossier depuis ton lit. Si tes matins difficiles suivent surtout des nuits très courtes, lis aussi la page sur le [réveil avec de la fatigue](/reveil-fatigue-le-matin/).
 
 ## Questions fréquentes
 

@@ -6,7 +6,7 @@ slug: reveil-fatigue-le-matin
 mot_cle: réveil fatigué le matin
 guide: sommeil
 date: 2026-11-04
-maj: 2026-11-04
+maj: 2026-12-18
 image: Femme assise dans son lit sous une couette rayée, une main posée sur les yeux pour se protéger du soleil du matin qui entre dans la chambre
 ---
 ## L'essentiel
@@ -98,6 +98,10 @@ Si le matin est lourd parce que le moral est bas depuis un moment, un psychologu
 Si des idées noires accompagnent cette fatigue, appelle le 3114. C'est le numéro national de prévention du suicide, gratuit et joignable 24 h/24 et 7 j/7 [9].
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin.
+
+## « Fatigué au réveil » : à quel moment ça passe ?
+
+Fais la différence entre « je suis dans le brouillard pendant que je m’habille » et « je lutte encore pour rester éveillé en fin de matinée ». Pour ta note du jour, ajoute un deuxième point, par exemple « à 10 h : ça va mieux » ou « toujours très somnolent ». Si ça revient, cette différence donne un renseignement concret à partager lors d’une consultation, à côté des informations de ton [agenda du sommeil](/agenda-du-sommeil/).
 
 ## Questions fréquentes
 

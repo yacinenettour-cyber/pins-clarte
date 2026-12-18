@@ -1,12 +1,12 @@
 ---
 titre: Palpitations et stress : pourquoi le cœur s'emballe et que faire
-titre_seo: Palpitations et stress : que faire et quand consulter
-description: Palpitations dues au stress ou à l'angoisse : pourquoi le cœur s'emballe, ce qui aide, quels examens et les signes qui doivent faire appeler le 15.
+titre_seo: Palpitations et stress : que faire, quand consulter ?
+description: Cœur qui s’emballe, coups forts ou battements irréguliers : comment décrire tes palpitations et reconnaître les situations où demander un avis médical.
 slug: palpitations-stress
 mot_cle: palpitations stress
 guide: sommeil
 date: 2026-11-08
-maj: 2026-11-08
+maj: 2026-12-18
 image: Femme assise sur un canapé gris, les mains jointes posées sur le genou
 ---
 ## L'essentiel
@@ -152,6 +152,10 @@ Consulte ton médecin traitant si [2][4] :
 Si le bilan montre que l'anxiété est en cause et qu'elle prend de la place dans ta vie, un psychologue peut t'aider. Certaines séances sont remboursées avec Mon soutien psy, et la liste des psychologues partenaires est sur [monsoutienpsy.ameli.fr](https://monsoutienpsy.ameli.fr/). Le [test de stress et d'anxiété](/test-stress-anxiete/) du site permet de faire le point en 2 minutes. Si tu as des idées noires, le 3114, numéro national de prévention du suicide, répond gratuitement 24 h/24 et 7 j/7 [10].
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin.
+
+## Quand tu dis « un raté », qu'as-tu ressenti exactement ?
+
+Un battement isolé qui semble manquer, une série de coups forts ou un rythme qui paraît accélérer sans s'arrêter : les mots « j'ai des palpitations » peuvent couvrir ces trois situations. Décris ce que tu as senti, sans essayer de reconnaître un trouble du rythme toi-même. Le moment où ça arrive et les signes associés comptent aussi : retrouve les repères médicaux dans [Quand consulter ?](#quand-consulter).
 
 ## Questions fréquentes
 

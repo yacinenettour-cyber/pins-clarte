@@ -100,6 +100,11 @@ Les comptes donnent un rapport entre les temps, pas une durée imposée. Si 7 te
 
 Pour aller plus loin : [Respiration pour dormir](/respiration-pour-dormir/).
 
+<section class="fiche-partage" aria-labelledby="support-fiche">
+<h2 id="support-fiche">Quel support garder à portée de main ?</h2>
+<p>Le PDF A4 sert si tu veux retrouver les étapes sur papier, par exemple dans une salle de pause où tu n’as pas ton téléphone. Pour découvrir un rythme sans compter, ouvre plutôt le <a href="/exercices-respiration/">minuteur visuel gratuit</a>. Le papier explique le geste ; le minuteur indique quand passer au temps suivant. Pour connaître la licence applicable avant de distribuer la fiche, consulte les <a href="/ressources-libres/">conditions de réutilisation</a>.</p>
+</section>
+
 ## Quand consulter ?
 
 Ces exercices aident à traverser un moment de stress, ils ne soignent pas un trouble anxieux. Parles-en à ton médecin traitant si ton anxiété dure, revient sous forme de crises ou t'empêche de vivre normalement [8]. Même chose si tu as du mal à dormir au moins trois nuits par semaine depuis plus d'un mois [9].

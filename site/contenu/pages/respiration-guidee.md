@@ -54,6 +54,10 @@ Ces audios ont été montés par Clarté Mentale : une musique de détente et de
 - Tu préfères suivre un rythme à l'écran ? Les [exercices de respiration](/exercices-respiration/) proposent un minuteur visuel pour la cohérence cardiaque, la respiration carrée et la 4-7-8.
 - Si, une fois au lit, ce sont tes pensées qui tournent, le [guide gratuit](/guides-gratuits/) « Quand le cerveau refuse de dormir » propose une routine anti-rumination à faire au lit et un calendrier de 30 jours.
 
+## Trois durées, mais est-ce le même rythme ?
+
+Les trois pistes gardent le même rythme : quatre secondes d’inspiration, six d’expiration, sans pause imposée. Avant de mettre le casque, tu peux regarder une fois le schéma sous le lecteur puis télécharger la durée que tu veux garder hors connexion. Si tu préfères un repère visuel en direct, le [minuteur](/exercices-respiration/) propose notamment un rythme 5-5, différent de ces pistes.
+
 ## Quand consulter ?
 
 La respiration lente aide à traverser un moment de stress, mais elle ne soigne pas un trouble anxieux. Consulte ton médecin traitant si ton anxiété dure, revient sous forme de crises ou t'empêche de vivre normalement : l'Assurance maladie rappelle qu'il est difficile de juger seul de son état psychologique [4]. Le [test de stress et d'anxiété](/test-stress-anxiete/) peut t'aider à faire le point avant d'en parler.

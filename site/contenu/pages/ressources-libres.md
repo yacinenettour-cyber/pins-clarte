@@ -60,3 +60,7 @@ Je ne suis pas professionnel de santé. Les consignes de la fiche et des audios 
 ## Une précaution à transmettre
 
 Respirer lentement aide à traverser un moment de stress, mais ne soigne pas un trouble anxieux. Si les personnes que tu accompagnes ont la tête qui tourne ou se sentent mal à l'aise, elles reprennent leur respiration habituelle. En cas de maladie du cœur ou des poumons, mieux vaut demander d'abord à son médecin si ces exercices conviennent. Les numéros d'aide sont sur la page [ressources d'urgence](/ressources-urgence/).
+
+## Un atelier sans connexion : préparer l’audio et la fiche
+
+Télécharge le fichier MP3 avant la séance et teste la lecture sur l’appareil qui servira sur place. Si tu prépares aussi un support écrit pour l’atelier, ajoute le crédit indiqué sur cette page, ainsi qu’un lien vers le [mode d’emploi des audios](/respiration-guidee/) pour que chacun puisse le retrouver. Pour la version papier, distribue le PDF complet, sans couper les sources.

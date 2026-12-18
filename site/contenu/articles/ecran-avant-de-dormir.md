@@ -6,7 +6,7 @@ slug: ecran-avant-de-dormir
 mot_cle: écran avant de dormir adulte
 guide: sommeil
 date: 2026-11-04
-maj: 2026-11-04
+maj: 2026-12-18
 image: Main qui tient un smartphone allumé dans une chambre plongée dans le noir, l'écran éclairant les draps d'une lumière bleutée
 ---
 ## L'essentiel
@@ -74,6 +74,10 @@ Si c'est l'inquiétude qui te garde éveillé et que tu prends ton téléphone p
 Si des idées noires reviennent la nuit, appelle le 3114. C'est le numéro national de prévention du suicide, gratuit et joignable 24 h/24 et 7 j/7 [8].
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin.
+
+## Le téléphone te tient éveillé de deux manières bien différentes
+
+Tu arrives à éteindre après vingt minutes de lecture, mais quand tu attends une réponse à un message, tu reprends le téléphone trois fois. Dans ce cas, teste d’abord la coupure des notifications plutôt que de mettre toutes tes lectures du soir dans le même panier. Si c’est surtout l’enchaînement automatique des vidéos qui décale ton coucher, fixe le point d’arrêt avant d’en lancer une. C’est le problème traité dans le guide sur la [procrastination du coucher](/procrastination-du-coucher/).
 
 ## Questions fréquentes
 

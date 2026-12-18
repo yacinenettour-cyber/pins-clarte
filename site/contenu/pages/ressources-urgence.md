@@ -86,3 +86,7 @@ Le 114 est accessible par SMS, par application ou par internet [1].
 5. [Fil Santé Jeunes — service anonyme et gratuit pour les 12-25 ans](https://www.filsantejeunes.com/)
 6. [Nightline — santé mentale des étudiants](https://www.nightline.fr/)
 7. [Remboursement de séances chez le psychologue : dispositif Mon soutien psy — Assurance maladie (ameli.fr)](https://www.ameli.fr/assure/remboursements/rembourse/remboursement-seance-psychologue-mon-soutien-psy)
+
+## Garder ces coordonnées à portée de main
+
+Tu peux enregistrer cette page dans les favoris de ton téléphone. Les numéros ci-dessus concernent la France. La page [À propos](/a-propos/) explique les limites de Clarté Mentale : le site ne répond pas aux demandes d’aide immédiate.

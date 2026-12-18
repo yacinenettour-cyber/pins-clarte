@@ -6,7 +6,7 @@ slug: vertiges-stress
 mot_cle: vertiges stress
 guide: sommeil
 date: 2026-12-08
-maj: 2026-12-08
+maj: 2026-12-18
 image: Jeune homme aux yeux fermés, la main plaquée sur le visage, appuyé contre un mur blanc dans une pièce sombre
 ---
 ## L'essentiel
@@ -113,6 +113,10 @@ Dans les autres cas, prends rendez-vous chez ton médecin traitant dans les jour
 Si l'anxiété est au premier plan, le [test de stress et d'anxiété](/test-stress-anxiete/) te donne des repères en deux minutes pour en parler avec ton médecin. Quand les idées deviennent sombres, le 3114 répond jour et nuit, comme les autres numéros de la page [ressources d'urgence](/ressources-urgence/).
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin.
+
+## « Ça tournait » ou « j'allais tomber » ?
+
+Si tu te rappelles l'épisode, essaie de retrouver la scène : la pièce semblait tourner quand tu t'es retourné dans le lit, ou tu as plutôt eu l'impression de défaillir quand tu t'es levé ? La différence aide à décrire ce que tu as vécu, pas à te diagnostiquer. Si tu te sens surtout dans le brouillard au lever, lis le guide sur la [fatigue au réveil](/reveil-fatigue-le-matin/), qui traite d'une autre sensation.
 
 ## Questions fréquentes
 ### Le stress peut-il donner des vertiges ?

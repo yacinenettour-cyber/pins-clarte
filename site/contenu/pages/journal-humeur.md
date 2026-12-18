@@ -20,6 +20,10 @@ Une seule note par jour : si tu enregistres de nouveau le même jour, la note pr
 
 Elles sont enregistrées dans ton navigateur, sur cet appareil uniquement : ni l'éditeur du site ni personne d'autre ne peut les lire. Elles disparaissent si tu effaces les données du site dans ton navigateur. Pour les garder ou les retrouver sur un autre appareil, utilise « Enregistrer une copie » puis « Reprendre une copie ». Le bouton « Tout effacer » supprime toutes tes notes de cet appareil.
 
+## Qu’écrire les jours où tu n’as rien à raconter ?
+
+Tu peux garder les trois notes et laisser le commentaire vide. Quand il y a un détail à garder, choisis quelque chose que tu sais : « réunion décalée », « réveil à 4 h » ou « longue marche », plutôt que « tout est allé mal ». Si deux choses reviennent ensemble sur le graphique, c’est une piste à observer, pas une preuve que l’une cause l’autre. Pour suivre les heures de coucher et de lever en détail, utilise plutôt l’[agenda du sommeil](/agenda-du-sommeil/).
+
 ## Quand consulter ?
 
 Ce journal n'est pas un outil de diagnostic. Si ton humeur est triste, si tu as perdu l'envie ou si tu te sens inhabituellement fatigué presque tous les jours depuis au moins deux semaines, consulte ton médecin sans attendre [1]. Avec le dispositif Mon soutien psy, tu peux aussi être accompagné par un psychologue partenaire, avec jusqu'à 12 séances par an prises en charge [4].

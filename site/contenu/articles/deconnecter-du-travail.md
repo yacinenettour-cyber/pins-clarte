@@ -6,7 +6,7 @@ slug: deconnecter-du-travail
 mot_cle: comment déconnecter du travail le soir
 guide: sommeil
 date: 2026-11-10
-maj: 2026-11-10
+maj: 2026-12-18
 image: Femme assise sur un canapé en fin de journée, un ordinateur portable sur les genoux, la tête appuyée sur la main, l'air las
 ---
 ## L'essentiel
@@ -115,6 +115,10 @@ Tu peux aussi voir directement un psychologue. Certaines séances sont rembours�
 Si tu as des idées de te faire du mal, appelle le 3114, gratuit, 24 h/24 et 7 j/7 [12]. En cas de danger immédiat, c'est le 15 ou le 112.
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
+
+## Un message du boulot tombe après le dîner : je fais quoi ?
+
+Si le message peut attendre ta prochaine plage de travail, note simplement où reprendre : « Demain, ouvrir la pièce jointe et confirmer le délai. » Une consigne précise est plus facile à retrouver qu’un vague « à traiter ». Si tes horaires prévoient une astreinte, garde le canal d’urgence convenu avec l’équipe : l’idée n’est pas de laisser passer un appel attendu. Si le message n’est plus là mais que tu refais l’échange en boucle, la page sur les [ruminations du soir](/ruminations-le-soir/) traite ce problème-là.
 
 ## Questions fréquentes
 

@@ -723,8 +723,16 @@ def construire_article(a, tous):
         photo = (f'<figure class="photo photo-tete">' + teinte(f'<img src="{src}" srcset="{src_p} 640w, {src} 1200w" '
                  f'sizes="(max-width: 760px) 100vw, 740px" width="{l}" height="{h}" alt="{e(a["alt"])}" '
                  f'fetchpriority="high">', a) + '</figure>')
-    proches = sorted((b for b in tous if b["slug"] != a["slug"]),
-                     key=lambda b: (b["categorie"] != a["categorie"], b["guide"] != a["guide"], b["titre"]))[:3]
+    # Préférer les renvois éditoriaux du texte à l'ordre alphabétique du catalogue.
+    par_slug = {b["slug"]: b for b in tous}
+    renvois = list(dict.fromkeys(re.findall(r"\]\(/([a-z0-9-]+)/", a["corps_md"] + "\n" + a["suite"])))
+    renvois = [slug for slug in renvois if slug in par_slug and slug != a["slug"]]
+    autres = [b for b in tous if b["slug"] != a["slug"] and b["slug"] not in renvois]
+    def priorite(b):
+        cible = f"/{a['slug']}/"
+        retour = cible in (b["corps_md"] + b["suite"])
+        return (not retour, b["categorie"] != a["categorie"], b["guide"] != a["guide"], b["titre"])
+    proches = ([par_slug[slug] for slug in renvois] + sorted(autres, key=priorite))[:3]
     lies = ('<section><h2 id="a-lire-aussi">À lire aussi</h2>' + grille(proches) + "</section>")
     th = theme_de(a)
     nav_html, schema_ariane = ariane([("Accueil", "/")] + ([(th["nom"], f"/{th['slug']}/")] if th else [("Articles", "/articles/")])
@@ -916,7 +924,8 @@ def construire_liste(articles):
     nav_html, schema_ariane = ariane([("Accueil", "/"), ("Articles", None)])
     contenu = f"""<div class="large">{nav_html}
 <h1>Tous les articles</h1>
-<p class="chapo">Stress, système nerveux, sommeil, charge mentale : des articles complets, sourcés et mis à jour.</p>
+<p class="chapo">Cherche un article à partir de la situation que tu vis : la tête pleine au coucher, un symptôme qui t’inquiète ou les tâches auxquelles tu penses pour tout le monde.</p>
+<p>Pour passer d’un texte à un exercice, ouvre les <a href="/ressources-libres/">audios et la fiche imprimable</a>. Pour noter plusieurs nuits, utilise l’<a href="/agenda-du-sommeil/">exemple d’agenda à recopier</a>.</p>
 <h2 id="par-ou-commencer">Par où commencer ?</h2>
 <ul>
 <li>Ton mental tourne au moment de dormir : <a href="/ruminations-le-soir/">ruminations le soir</a>, puis <a href="/respiration-pour-dormir/">respiration pour dormir</a>.</li>
@@ -1000,6 +1009,8 @@ def construire_guides():
 <p>L'inscription se fait sur une page sécurisée hébergée par systeme.io. Tu peux te désinscrire en un clic à tout moment.</p>
 <h2 id="pour-qui">À qui s'adresse ce guide ?</h2>
 <p>Ce guide s'adresse aux personnes dont le mental s'emballe au moment de dormir : pensées qui tournent en boucle, soucis du lendemain qui reviennent dès que la lumière s'éteint, difficulté à « couper » après une journée chargée. Si c'est ton cas, l'article sur les <a href="/ruminations-le-soir/">ruminations le soir</a> explique pourquoi le cerveau s'emballe à ce moment-là.</p>
+<h2 id="choisir-le-bon-support">Lire le guide ou essayer l’exercice tout de suite ?</h2>
+<p>Si tu veux un document à garder, choisis le guide PDF. Si tu n’as que quelques minutes, teste d’abord <a href="/la-formation/#soir-1">le premier exercice en accès libre</a> : il est disponible en vidéo sous-titrée et en texte, sans inscription. Tu peux choisir le support après l’avoir essayé.</p>
 <h2 id="contenu-du-guide">Que contient le guide ?</h2>
 <p>Le guide « {e(g['titre'])} » est un PDF pratique, pensé pour le soir, sans matériel :</p>
 <ul class="liste">{points}</ul>
@@ -1070,6 +1081,8 @@ def construire_formation():
 <a class="bouton" href="https://lp.contactapaisement-mental.fr/tonguide?utm_source=site&amp;utm_medium=page&amp;utm_campaign=apercu-formation&amp;utm_content=soir-1">Recevoir le guide gratuit</a>
 </div>
 </section>
+<h2>Ce qu’il te faut pour faire le premier soir</h2>
+<p>Un endroit où tu peux t’installer et quelques minutes suffisent pour essayer l’aperçu. Tu n’as pas besoin d’acheter le programme pour voir si le rythme te convient. Si tu veux d’abord comprendre ce qui se passe au milieu de la nuit, lis les <a href="/reveil-4h-du-matin/">repères sur les réveils nocturnes</a>.</p>
 <h2>Ce que contient le programme</h2>
 <p>6 modules, près de 30 leçons courtes et sans jargon, des audios guidés et un kit de fiches à imprimer. Accès depuis ton téléphone, ta tablette ou ton ordinateur.</p>
 <div class="modules">{modules}</div>
@@ -1719,7 +1732,11 @@ def empreinte_fiche():
     h = hashlib.sha1()
     for f in (os.path.join(RACINE, "contenu", "pages", "fiche-respiration.md"), os.path.join(FICHE_DOSSIER, "fiche.css"),
               os.path.join(RACINE, "contenu", "style.css"), os.path.join(RACINE, "outils", "fiche_pdf.js")):
-        h.update(open(f, "rb").read())
+        contenu = open(f, "rb").read()
+        if f.endswith("/pages/fiche-respiration.md"):
+            # Le repère de navigation ajouté pour l'écran est masqué à l'impression.
+            contenu = re.sub(rb'<section class="fiche-partage" aria-labelledby="support-fiche">.*?</section>\n\n', b"", contenu, count=1, flags=re.S)
+        h.update(contenu)
     h.update(inspect.getsource(construire_fiche).encode("utf-8"))
     for f in (_profil, _carre, _motifs, _fleche, schema_html, visuel_html):  # schémas et illustrations (22/10/2026)
         h.update(inspect.getsource(f).encode("utf-8"))
@@ -1849,7 +1866,8 @@ def construire_videos():
 <h1>Relaxations guidées en vidéo</h1>
 <p class="chapo">Pour les soirs où lire ne suffit pas, voici des relaxations à écouter allongé : une voix douce te guide, puis une musique calme continue jusqu'au sommeil. Elles sont gratuites, sur ma <a href="{e(SITE["youtube"])}">chaîne YouTube</a>.</p>
 <ul class="grille" role="list">{"".join(cartes)}</ul>
-<p>Chaque vidéo reprend une méthode expliquée, sources à l'appui, dans un article du site. Pour respirer sans écran, les <a href="/respiration-guidee/">audios de respiration guidée</a> se téléchargent gratuitement.</p>
+<h2>Si tu veux suivre sans regarder l’écran</h2>
+<p>Chaque vidéo reprend une méthode expliquée, sources à l'appui, dans un article du site. Pour essayer une consigne écrite plutôt qu’une vidéo, ouvre la <a href="/fiche-respiration/">fiche des exercices à imprimer</a>. Pour respirer sans écran, les <a href="/respiration-guidee/">audios de respiration guidée</a> se téléchargent gratuitement.</p>
 <p class="avertissement">À écouter allongé, au calme, jamais en conduisant. Ces vidéos ne remplacent pas un avis médical : si tes difficultés de sommeil durent ou pèsent sur tes journées, parles-en à ton médecin. Je ne suis pas professionnel de santé.</p>
 </div>"""
     schema = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Relaxations guidées en vidéo",

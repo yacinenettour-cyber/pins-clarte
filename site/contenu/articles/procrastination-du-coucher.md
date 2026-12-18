@@ -5,7 +5,7 @@ description: Procrastination du coucher (ou du sommeil) : ses causes, le lien av
 slug: procrastination-du-coucher
 mot_cle: procrastination du coucher
 guide: sommeil
-maj: 2026-10-25
+maj: 2026-12-18
 image: Une chambre le soir éclairée par une petite lampe à la lumière chaude, une main qui pose un téléphone écran retourné sur la table de nuit, à côté d'un livre papier
 ---
 ## L'essentiel
@@ -99,6 +99,10 @@ Ce travail, tu peux le faire avec un psychologue, et tu as la possibilité de pr
 Cet article t'informe, il ne remplace pas un avis médical.
 
 Si tu repousses le coucher parce que le lit rime avec inquiétudes, le [test de stress et d'anxiété](/test-stress-anxiete/) t'aide à y voir plus clair en 2 minutes, sans rien envoyer.
+
+## Si te coucher signifie perdre le seul moment à toi
+
+Après le dîner, tu as enfin le choix de ce que tu fais. Un rappel « au lit ! » mal placé ressemble alors à une contrainte de plus. Essaie de réserver le temps libre un peu plus tôt et de lui donner une fin choisie : finir le chapitre, par exemple, plutôt que fermer l’application au hasard. Si tu te couches déjà à l’heure que tu veux, mais que tu passes ensuite un long moment éveillé, le problème n’est plus le report du coucher. Lis plutôt [que faire quand le cerveau rumine le soir](/ruminations-le-soir/).
 
 ## Questions fréquentes
 ### Pourquoi parle-t-on de « revanche » du soir ?

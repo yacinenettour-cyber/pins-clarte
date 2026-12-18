@@ -6,7 +6,7 @@ slug: alcool-et-sommeil
 mot_cle: alcool et sommeil
 guide: sommeil
 date: 2026-12-06
-maj: 2026-12-06
+maj: 2026-12-18
 image: Bouteille de vin et verre de vin rouge posés sur une table basse, devant un canapé, en fin de journée
 ---
 ## L'essentiel
@@ -114,6 +114,10 @@ Le médecin n'est pas la seule porte. Les centres de soins, d'accompagnement et 
 En cas d'hallucinations, de confusion ou de tremblements intenses après un arrêt, appelle le 15 ou le 112 sans attendre [8]. Les autres numéros utiles sont sur la page [ressources d'urgence](/ressources-urgence/).
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin.
+
+## Une soirée plus courte ou un sommeil plus calme ?
+
+Imagine deux lendemains de dîner : dans les deux cas, tu te lèves fatigué, mais un soir tu t’es couché bien plus tard et l’autre tu as surtout passé du temps éveillé en pleine nuit. Sur le moment, le résultat se ressemble. Dans ton [agenda du sommeil](/agenda-du-sommeil/), note séparément l’heure de coucher, l’alcool éventuel et les réveils dont tu te souviens. Le carnet aide à poser les bonnes questions ; il ne suffit pas à attribuer un réveil à l’alcool.
 
 ## Questions fréquentes
 ### Pourquoi je dors mal après avoir bu de l'alcool ?

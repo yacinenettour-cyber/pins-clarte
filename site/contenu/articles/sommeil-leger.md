@@ -6,7 +6,7 @@ slug: sommeil-leger
 mot_cle: sommeil léger
 guide: sommeil
 date: 2026-10-26
-maj: 2026-10-26
+maj: 2026-12-18
 image: Femme allongée sur le dos dans un lit aux draps clairs, vue d'en haut, les yeux grands ouverts et les bras le long du corps, dans une lumière chaude de chambre le soir
 ---
 ## L'essentiel
@@ -100,6 +100,10 @@ Quand le stress est en toile de fond de ces nuits hachées, tu peux aussi aller 
 Si des idées noires accompagnent ces nuits, appelle le 3114, le numéro national de prévention du suicide. Il est gratuit et joignable 24 h/24 et 7 j/7 [12].
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
+
+## Est-ce la moindre chose qui te réveille, ou toujours la même ?
+
+Si tu ouvres les yeux chaque fois qu’une porte claque à 6 h, regarde d’abord ce qui se passe autour de toi. Si tu ne repères rien et que c’est surtout le réveil fatigué qui te fait dire « mon sommeil est trop léger », sépare les deux observations dans tes notes. Tu peux décrire quand et comment tu te réveilles sans essayer d’identifier toi-même tes phases. Pour préciser le symptôme du matin, lis [pourquoi on se réveille fatigué](/reveil-fatigue-le-matin/).
 
 ## Questions fréquentes
 

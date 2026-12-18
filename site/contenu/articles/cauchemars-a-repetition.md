@@ -6,7 +6,7 @@ slug: cauchemars-a-repetition
 mot_cle: cauchemars à répétition
 guide: sommeil
 date: 2026-12-14
-maj: 2026-12-14
+maj: 2026-12-18
 image: Une femme assise en tailleur sur son lit dans une chambre sombre, de profil, face à une fenêtre à la lumière bleutée
 ---
 ## L'essentiel
@@ -104,6 +104,10 @@ Le médecin cherchera ce qui entretient les cauchemars. Pour les cauchemars fré
 L'Assurance maladie rappelle que les troubles du sommeil associés à des cauchemars augmentent le risque suicidaire chez les personnes qui souffrent d'un trouble psychique [2]. Si tu as des idées noires, appelle le 3114, numéro national de prévention du suicide, gratuit et ouvert 24 heures sur 24 [2]. En cas de danger immédiat, c'est le 15 ou le 112. Les autres lignes d'écoute sont sur la page [ressources d'urgence](/ressources-urgence/).
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin.
+
+## Le rêve se répète, mais pas toujours le scénario
+
+Une nuit, tu rates ton train ; la suivante, tu arrives trop tard à un examen. Le décor change, mais pas cette impression de ne jamais pouvoir rattraper le retard. Si tu veux garder une trace, un mot comme « trop tard » peut suffire. Inutile d’écrire le rêve en entier, surtout s’il te remue. Note à part ce que tu as ressenti au réveil : c’est souvent plus utile pour en parler que de chercher une signification au train ou à l’examen.
 
 ## Questions fréquentes
 ### Pourquoi je fais des cauchemars toutes les nuits ?

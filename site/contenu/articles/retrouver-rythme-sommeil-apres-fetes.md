@@ -6,6 +6,7 @@ slug: retrouver-rythme-sommeil-apres-fetes
 date: 2026-12-17
 mot_cle: retrouver son rythme de sommeil après les fêtes
 guide: sommeil
+maj: 2026-12-18
 ---
 ## L'essentiel
 - Choisis une heure de lever que tu peux tenir, tout en gardant assez de temps pour dormir.
@@ -34,6 +35,10 @@ Tu n’as pas besoin d’une routine complète. Prépare deux affaires pour dema
 
 ## Quand consulter ?
 Parle-en à ton médecin si les nuits difficiles se répètent et te gênent la journée, si tu t’assoupis involontairement malgré un temps de sommeil suffisant, ou si on te signale des pauses respiratoires pendant ton sommeil. Ne mets pas systématiquement ces signes sur le compte des fêtes [4][5].
+
+## Choisis un repère qui tient aussi les jours sans travail
+
+Si tu te lèves à 7 h pour travailler mais que tu prévois de dormir jusqu’à midi au premier jour libre, regarde ce qui te pousse à décaler autant : une sortie prévue, ou simplement le besoin de récupérer après une semaine trop courte ? Ces deux situations ne se règlent pas en changeant le coucher de la même façon. Note les jours travaillés et les jours libres dans ton [agenda du sommeil](/agenda-du-sommeil/) et compare leur rythme réel.
 
 ## Questions fréquentes
 ### Peut-on recaler son sommeil en une seule nuit ?

@@ -6,6 +6,7 @@ slug: dormir-avec-quelqu-un-qui-ronfle
 date: 2026-12-18
 mot_cle: dormir avec quelqu'un qui ronfle
 guide: sommeil
+maj: 2026-12-18
 ---
 ## L'essentiel
 - Pour cette nuit, choisis une solution simple : des bouchons bien tolérés si tu n’as pas d’alerte à entendre, ou un autre couchage si vous en avez un [1].
@@ -29,6 +30,10 @@ Si tu restes éveillé même quand la chambre redevient calme, distingue le déc
 ## Quand consulter ?
 
 Si le ronflement perturbe régulièrement le sommeil ou la vie de l’un de vous, le médecin traitant peut aider à faire le point. Des pauses respiratoires observées, des réveils avec sensation d’étouffement ou une somnolence importante en journée sont des raisons de consulter [2][3]. Un proche peut décrire ce qu’il a entendu ; il n’a pas à veiller toute la nuit pour surveiller ou compter les pauses.
+
+## Quand il n’y a pas de deuxième chambre
+
+Mettez-vous d’accord à l’avance sur ce que chacun accepte : réduire les autres bruits dans la pièce, choisir le côté du lit ou prévoir un autre endroit où se reposer quand c’est possible. Évite de lancer cette négociation au milieu d’un réveil. Si tu veux expliquer l’impact le lendemain, note le nombre approximatif de réveils dont tu te souviens dans l’[agenda du sommeil](/agenda-du-sommeil/), sans chercher à mesurer le ronflement.
 
 ## Questions fréquentes
 ### Est-ce que tout ronflement indique une apnée du sommeil ?

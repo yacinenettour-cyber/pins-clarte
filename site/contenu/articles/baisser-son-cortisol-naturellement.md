@@ -6,7 +6,7 @@ slug: baisser-son-cortisol-naturellement
 date: 2026-10-09
 mot_cle: baisser son cortisol naturellement
 guide: cortisol
-maj: 2026-10-13
+maj: 2026-12-18
 image: Femme d'une trentaine d'années qui marche d'un pas tranquille sur un chemin de parc au soleil du matin, visage détendu, arbres et lumière douce en arrière-plan, sans texte
 ---
 ## L'essentiel
@@ -152,6 +152,10 @@ Va voir ton médecin si tes difficultés de sommeil ou ta fatigue durent malgré
 Pour des symptômes physiques, commence toujours par ton médecin, qui pourra écarter une autre cause. Ensuite, si le stress reste en toile de fond, un psychologue peut t'aider à le travailler, et tu peux prendre rendez-vous directement avec lui. Certaines séances sont remboursées par l'Assurance maladie dans le cadre du dispositif Mon soutien psy, et l'annuaire des psychologues partenaires est sur [monsoutienpsy.ameli.fr](https://monsoutienpsy.ameli.fr/).
 
 Si le stress s'accompagne d'idées noires, appelle le 3114, numéro national de prévention du suicide, joignable 24 h/24. En cas de danger immédiat, compose le 15 ou le 112.
+
+## Avant d'acheter un produit « anti-cortisol », regarde sa promesse
+
+Une vidéo peut enchaîner « tu dors mal », « ton cortisol est haut » et « voici ce qu'il te faut ». Ce sont trois affirmations différentes. Même si la première décrit bien tes nuits, elle ne valide ni la deuxième ni la troisième. Si ton souci concret est de rester éveillé après le coucher, le [guide sur le cortisol et le sommeil](/cortisol-et-sommeil/) aide à distinguer ce qu'on sait sur l'hormone de ce qu'une mauvaise nuit ne permet pas de déduire.
 
 ## Questions fréquentes
 

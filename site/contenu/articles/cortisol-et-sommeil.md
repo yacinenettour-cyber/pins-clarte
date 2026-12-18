@@ -6,7 +6,7 @@ slug: cortisol-et-sommeil
 mot_cle: cortisol et sommeil
 guide: cortisol
 date: 2026-10-09
-maj: 2026-10-25
+maj: 2026-12-18
 image: Femme qui dort paisiblement dans un lit aux draps blancs, les yeux fermés, un léger sourire, lumière douce du matin
 ---
 ## L'essentiel
@@ -117,6 +117,10 @@ Si c'est le stress qui abîme tes nuits, pense aussi au psychologue. Tu peux pre
 Si tu as des idées noires ou suicidaires, appelle le 3114, le numéro national de prévention du suicide, gratuit et joignable 24 h/24. En cas de danger immédiat, compose le 15 ou le 112.
 
 Si c'est le stress qui t'empêche de dormir, le [test d'anxiété gratuit (GAD-7)](/test-stress-anxiete/) te donne en 2 minutes un score et des repères pour savoir s'il vaut mieux en parler à ton médecin.
+
+## Ce que l’heure du réveil ne peut pas te dire
+
+Tu peux te réveiller à la même heure deux nuits de suite avec des circonstances très différentes : une chambre devenue trop chaude d’un côté, une soirée où tu as travaillé tard de l’autre. L’heure est une observation, pas une mesure de cortisol. Si tu veux mieux décrire ce qui se passe, note ce dont tu te souviens juste avant et après le réveil, sans chercher une explication à chaud. Le guide sur le [réveil à 4 h](/reveil-4h-du-matin/) distingue justement ce que tu peux observer de ce que tu ne peux pas en déduire.
 
 ## Questions fréquentes
 

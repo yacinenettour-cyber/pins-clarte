@@ -6,7 +6,7 @@ slug: gestion-des-emotions
 mot_cle: gestion des émotions adulte
 guide: sommeil
 date: 2026-11-04
-maj: 2026-11-04
+maj: 2026-12-18
 image: Vue de dessus d'une femme en pull blanc qui écrit dans un petit carnet sur une table en marbre, à côté d'une tasse de café et de deux biscuits
 ---
 ## L'essentiel
@@ -86,6 +86,10 @@ Un psychologue peut t'aider à travailler sur ces mécanismes. Les thérapies co
 Si tu as des idées noires, appelle le 3114. C'est le numéro national de prévention du suicide, gratuit et joignable 24 h/24 et 7 j/7 [6].
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
+
+## Un message sec : séparer ce qui s’est passé de ce qu’on imagine
+
+Tu reçois « On en reparlera » et tu le lis comme un reproche. Trois lignes suffisent pour démêler le moment : **le fait**, « j’ai reçu ces trois mots » ; **ce que j’y lis**, « cette personne m’en veut » ; **ce que je ressens**, « je suis inquiet ». Tu peux ensuite demander « Tu pensais à quel moment pour en parler ? » plutôt que répondre à un reproche qui n’a pas été formulé. Si la même situation revient, le [journal d’humeur](/journal-humeur/) permet de garder une note brève sans raconter toute ta journée.
 
 ## Questions fréquentes
 

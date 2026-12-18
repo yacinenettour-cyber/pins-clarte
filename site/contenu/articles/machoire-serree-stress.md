@@ -6,7 +6,7 @@ slug: machoire-serree-stress
 mot_cle: mâchoire serrée stress
 guide: sommeil
 date: 2026-10-27
-maj: 2026-10-27
+maj: 2026-12-18
 image: Femme aux cheveux châtains qui tient une compresse blanche contre sa joue et sa mâchoire, le regard fatigué, dans une lumière claire
 ---
 ## L'essentiel
@@ -123,6 +123,10 @@ Pour des symptômes physiques, commence toujours par ton médecin ou ton dentist
 Si des idées noires accompagnent ce stress, appelle le 3114, le numéro national de prévention du suicide. Il est gratuit et joignable 24 h/24 et 7 j/7 [13].
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin, d'un dentiste ou d'un psychologue.
+
+## Mâchoire serrée devant l'écran, douleur au réveil : deux scènes à distinguer
+
+Si tu te surprends à serrer les dents en tapant un message, tu peux préciser l'activité et le moment. Une mâchoire douloureuse au réveil est une autre observation : elle ne te montre pas ce qui s'est passé pendant la nuit. Garde ces deux descriptions séparées si tu en parles à ton dentiste. Si c'est la fin de journée qui déborde jusque dans la soirée, le guide pour [déconnecter du travail](/deconnecter-du-travail/) propose des pistes adaptées à cette situation.
 
 ## Questions fréquentes
 

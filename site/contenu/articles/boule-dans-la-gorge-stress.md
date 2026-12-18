@@ -6,7 +6,7 @@ slug: boule-dans-la-gorge-stress
 mot_cle: boule dans la gorge stress
 guide: sommeil
 date: 2026-12-08
-maj: 2026-12-08
+maj: 2026-12-18
 image: Bas du visage d'une femme dans la pénombre, la main posée sur le cou, en débardeur noir
 ---
 ## L'essentiel
@@ -105,6 +105,10 @@ Appelle le 15 ou le 112 si tu as une grande difficulté à respirer, si tu suffo
 Si l'angoisse prend beaucoup de place, le [test de stress et d'anxiété](/test-stress-anxiete/) donne des repères à apporter en consultation. Et si le moral s'effondre, le 3114 répond jour et nuit, tout comme les autres numéros de la page [ressources d'urgence](/ressources-urgence/).
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin.
+
+## Sensation de boule ou difficulté à avaler : les mots comptent
+
+« J'ai l'impression d'avoir quelque chose dans la gorge entre les repas » ne décrit pas la même chose que « une bouchée est restée bloquée quand j'ai essayé d'avaler ». Décris la situation avec tes mots, plutôt que d'appeler les deux « gorge serrée ». Si tu ressens aussi une oppression ou une gêne respiratoire, retrouve le passage consacré au souffle dans les [symptômes physiques du stress](/symptomes-physiques-du-stress/), sans t'en servir pour poser toi-même la cause.
 
 ## Questions fréquentes
 ### Le stress peut-il donner une boule dans la gorge ?

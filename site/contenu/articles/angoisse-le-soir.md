@@ -6,7 +6,7 @@ slug: angoisse-le-soir
 date: 2026-10-10
 mot_cle: angoisse le soir
 guide: sommeil
-maj: 2026-10-25
+maj: 2026-12-18
 image: Personne assise dans son lit la nuit, les mains sur les tempes, l'air inquiet, dans une chambre sombre
 ---
 ## L'essentiel
@@ -116,6 +116,10 @@ Pour ce suivi, tu peux prendre rendez-vous directement avec un psychologue, sans
 Une douleur dans la poitrine, un malaise ou un essoufflement inhabituel, c'est le 15 ou le 112. Ne fais pas le diagnostic toi-même. Si tu as des idées noires ou suicidaires, appelle le 3114, le numéro national de prévention du suicide, gratuit, 24 h/24 et 7 j/7 [11].
 
 Pour faire le point, le [test de stress et d'anxiété](/test-stress-anxiete/) (questionnaire GAD-7) prend 2 minutes, et tes réponses restent sur ton appareil.
+
+## Le souci de demain n'a pas besoin d'une réponse ce soir
+
+Tu repenses à un rendez-vous. Tu peux te demander si tu crains un point précis (« je ne sais pas comment commencer ») ou si tu essaies de prévoir toute la conversation. Dans le premier cas, noter ta première phrase suffit pour l'instant. Dans le second, garde une question à reprendre demain au lieu d'écrire toutes les réponses possibles. Le [carnet du soir contre les ruminations](/ruminations-le-soir/) détaille cette manière de choisir quoi noter.
 
 ## Questions fréquentes
 

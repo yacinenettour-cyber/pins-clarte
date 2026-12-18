@@ -6,7 +6,7 @@ slug: a-quelle-heure-arreter-le-cafe
 mot_cle: à quelle heure arrêter le café
 guide: sommeil
 date: 2026-11-11
-maj: 2026-11-11
+maj: 2026-12-18
 image: Femme qui boit une tasse de café près d'une fenêtre, le regard tourné vers l'extérieur
 ---
 ## L'essentiel
@@ -127,6 +127,10 @@ Consulte aussi si :
 Quand le stress est au cœur du problème, tu peux aussi voir directement un psychologue. Il t'aidera à démêler ce qui t'empêche de dormir, avec par exemple une thérapie cognitive et comportementale. Certaines séances sont remboursées avec Mon soutien psy, et l'annuaire est sur [monsoutienpsy.ameli.fr](https://monsoutienpsy.ameli.fr/).
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un pharmacien.
+
+## Quel café supprimer en premier ?
+
+Si tu bois un café à 8 h, un autre après le déjeuner et un dernier en quittant le travail, il n’est pas nécessaire de changer les trois pour voir ce que ça donne. Teste d’abord le remplacement du dernier, sans avancer en même temps ton coucher ni supprimer ta sieste. Quand tu relis ton [agenda du sommeil](/agenda-du-sommeil/), compare plutôt des journées qui se ressemblent : un dimanche sans réveil ne dit pas grand-chose sur ton mardi de travail.
 
 ## Questions fréquentes
 

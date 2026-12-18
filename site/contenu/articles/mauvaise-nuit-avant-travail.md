@@ -6,6 +6,7 @@ slug: mauvaise-nuit-avant-travail
 date: 2026-12-18
 mot_cle: mauvaise nuit avant le travail
 guide: sommeil
+maj: 2026-12-18
 ---
 ## L'essentiel
 - Si tu luttes pour garder les yeux ouverts, ne conduis pas. Au volant, arrête-toi dès que tu peux le faire en sécurité [1].
@@ -33,6 +34,10 @@ Si tu somnoles déjà chez toi, organise un autre trajet : transports, une perso
 ## Quand consulter ?
 
 Si tu t’assoupis régulièrement en journée, même quand tu dors suffisamment, ou si la somnolence perturbe ton travail ou tes trajets, parles-en à ton médecin traitant. Des notes sur tes horaires et sur les moments où tu t’endors peuvent aider à préciser la situation [2].
+
+## Les mots pour décaler une tâche sans raconter ta nuit
+
+Tu n’es pas obligé de détailler ta nuit pour demander un changement : « Je ne suis pas en état d’assurer cette intervention en sécurité ce matin. Est-ce qu’on peut la déplacer ou la confier à quelqu’un d’autre ? » Pour une réunion non urgente, propose un créneau précis. Si la veille, c’est surtout la peur du réveil qui te tient éveillé, lis [quoi faire quand il faut se lever tôt](/impossible-dormir-lever-tot/).
 
 ## Questions fréquentes
 

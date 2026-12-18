@@ -5,7 +5,7 @@ description: Comment calmer et réguler son système nerveux ? Soupir physiologi
 slug: calmer-son-systeme-nerveux
 mot_cle: calmer son système nerveux
 guide: sommeil
-maj: 2026-10-29
+maj: 2026-12-18
 image: Femme assise près d'une fenêtre en fin de journée, les yeux fermés, une main posée sur le ventre, en train d'expirer lentement dans une lumière douce et chaude
 ---
 ## L'essentiel
@@ -128,6 +128,10 @@ Pour un système nerveux qui reste en alerte, tu n'es pas obligé de commencer p
 Une douleur dans la poitrine ou un malaise inhabituel, c'est le 15 ou le 112. Ne fais pas le diagnostic toi-même. Si tu as des idées noires ou suicidaires, appelle le 3114, le numéro national de prévention du suicide, gratuit, 24 h/24 et 7 j/7.
 
 Pour savoir où tu en es, le [questionnaire GAD-7](/test-stress-anxiete/), un outil validé de repérage de l'anxiété, se remplit en ligne en 2 minutes, et tes réponses restent sur ton appareil. Si ton stress vient surtout du travail et que tu te sens à bout, jette aussi un œil aux [signes du burn-out](/signes-du-burn-out/).
+
+## Choisir un exercice selon l'endroit où tu es
+
+Au bureau, tu n'as pas forcément trois minutes au calme. Chez toi, tu as peut-être le temps d'écouter un audio mais pas envie de lire une longue consigne. Choisis l'option que tu peux vraiment faire : une pause assise sans matériel ou une [respiration guidée](/respiration-guidee/) si tu préfères te laisser guider. Le but de cette pause n'est pas de vérifier que ton corps réagit d'une certaine façon.
 
 ## Questions fréquentes
 ### Comment réguler son système nerveux ?

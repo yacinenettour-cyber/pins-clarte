@@ -6,7 +6,7 @@ slug: stress-trous-de-memoire
 mot_cle: stress et trous de mémoire
 guide: sommeil
 date: 2026-11-15
-maj: 2026-11-15
+maj: 2026-12-18
 image: Jeune femme en pull brun assise sur des marches, la main près des lèvres, le regard perdu au loin
 ---
 ## L'essentiel
@@ -112,6 +112,10 @@ Une parole qui devient confuse d'un coup, un visage qui tombe d'un côté, un br
 Le [test de stress et d'anxiété](/test-stress-anxiete/) du site permet de faire un premier point sur ton niveau d'anxiété en deux minutes. Il ne mesure pas la mémoire.
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin.
+
+## Un exemple précis vaut mieux que « j'oublie tout »
+
+Oublier où tu as posé tes clés en répondant au téléphone n'est pas la même scène qu'oublier complètement un rendez-vous que tu avais préparé. Quand ça se répète, une phrase qui décrit l'épisode est plus utile qu'une note globale sur ta mémoire : elle dit ce que tu faisais et comment tu t'es aperçu de l'oubli. Si tu remarques surtout ces oublis après de courtes nuits, l'article sur le [réveil avec de la fatigue](/reveil-fatigue-le-matin/) permet d'explorer ce contexte.
 
 ## Questions fréquentes
 ### Est-ce que le stress peut faire perdre la mémoire ?

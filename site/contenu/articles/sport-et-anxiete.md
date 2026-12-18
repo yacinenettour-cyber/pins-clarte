@@ -6,7 +6,7 @@ slug: sport-et-anxiete
 mot_cle: sport et anxiété
 guide: sommeil
 date: 2026-12-07
-maj: 2026-12-07
+maj: 2026-12-18
 image: Personne vue de dos qui marche seule sur une large allée de parc, entre des pelouses et de grands arbres au printemps
 ---
 ## L'essentiel
@@ -103,6 +103,10 @@ Consulte aussi avant d'aller plus loin si tu as une douleur dans la poitrine, un
 Si tu as des idées noires, appelle le 3114, le numéro national de prévention du suicide, gratuit, jour et nuit. Les autres numéros sont sur la page des [ressources d'urgence](/ressources-urgence/).
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin.
+
+## Comment comparer deux activités sans te juger sur tes performances
+
+Tu hésites entre une marche et une séance en salle ? Après chacune, note ce qui a compté pour toi : étais-tu à l’aise, le lieu te plaisait-il, et avais-tu envie d’y retourner ? Une séance n’est pas un verdict sur ton anxiété. La salle peut être agréable un jour et trop bruyante le lendemain. Dans le [journal d’humeur](/journal-humeur/), une courte note sur le contexte suffit pour retrouver ce qui a rendu l’activité agréable ou pénible.
 
 ## Questions fréquentes
 ### Quel est le meilleur sport contre l'anxiété ?

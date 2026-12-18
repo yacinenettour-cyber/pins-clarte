@@ -6,7 +6,7 @@ slug: respiration-carree
 mot_cle: respiration carrée
 guide: sommeil
 date: 2026-11-05
-maj: 2026-11-05
+maj: 2026-12-18
 image: Jeune femme en tee-shirt blanc, les yeux fermés, qui inspire calmement devant un mur clair
 ---
 ## L'essentiel
@@ -123,6 +123,10 @@ Tu peux aussi aller voir directement un psychologue. Certaines séances sont pri
 Une douleur dans la poitrine, un malaise ou un essoufflement qui ne passe pas, c'est le 15 ou le 112, sans attendre. Si tu as des idées noires, appelle le 3114, le numéro national de prévention du suicide, gratuit et joignable 24 h/24 et 7 j/7 [10].
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
+
+## Faut-il remplir ses poumons ou bloquer son souffle à tout prix ?
+
+Non. Dans la respiration carrée, les quatre temps indiquent le rythme : ils ne fixent pas la quantité d’air que tu dois inspirer. Sur le [minuteur visuel](/exercices-respiration/), le cercle t’évite de compter. Si ce sont les deux pauses qui te gênent, tu peux choisir un rythme sans pause plutôt que t’appliquer à tenir les quatre temps. Pour suivre un rythme sans regarder d’écran, les [audios 4-6](/respiration-guidee/) proposent une inspiration et une expiration, sans temps de rétention.
 
 ## Questions fréquentes
 

@@ -6,7 +6,7 @@ slug: pensees-intrusives
 mot_cle: pensées intrusives anxiété
 guide: sommeil
 date: 2026-11-09
-maj: 2026-11-09
+maj: 2026-12-18
 image: Femme pensive à une fenêtre, la main sous le menton
 ---
 ## L'essentiel
@@ -146,6 +146,10 @@ Certaines séances chez un psychologue sont remboursées avec Mon soutien psy, e
 Si tu as des idées de te faire du mal, appelle le 3114, gratuit, 24 h/24 et 7 j/7 [13]. En cas de danger immédiat, c'est le 15 ou le 112.
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
+
+## « Et si je me mettais à rire ? » : quand une idée surgit de nulle part
+
+En réunion, tu as soudain l’idée de rire au mauvais moment, alors que rien n’est drôle. L’idée qui te traverse et l’envie d’agir ne sont pas la même chose. Si, après la réunion, tu repasses chaque regard pour savoir si quelqu’un a remarqué quelque chose, tu es passé de l’idée surgie d’un coup à une réflexion qui tourne en boucle. Cet exemple ne donne pas de diagnostic ; il aide à décrire le moment. Quand la scène revient surtout au coucher, lis le guide sur les [ruminations du soir](/ruminations-le-soir/).
 
 ## Questions fréquentes
 

@@ -6,7 +6,7 @@ slug: alimentation-anti-stress
 mot_cle: alimentation anti-stress
 guide: cortisol
 date: 2026-10-09
-maj: 2026-10-25
+maj: 2026-12-18
 image: Bol de saumon grillé, quinoa, avocat, brocoli et salade sur une table en bois, carafe d'eau citronnée
 ---
 ## L'essentiel
@@ -129,6 +129,10 @@ Va voir ton médecin si la nourriture prend trop de place dans ta tête, ou si t
 Le plus souvent, le traitement de ces troubles réunit médecins, psychologues et diététiciens [18]. Si tu as des pensées suicidaires, appelle le 3114, le numéro national de prévention du suicide, gratuit, 24 h/24 et 7 j/7 [19].
 
 Si le stress pèse sur ta façon de manger, un psychologue peut aussi t'aider, et tu peux prendre rendez-vous directement avec lui. Certaines séances sont remboursées par l'Assurance maladie dans le cadre du dispositif Mon soutien psy, et l'annuaire des psychologues partenaires est sur [monsoutienpsy.ameli.fr](https://monsoutienpsy.ameli.fr/).
+## À 18 h, la question est parfois simplement : « Ai-je mangé ? »
+
+Tu rentres après un déjeuner pris sur le pouce et tu n'as pas envie de cuisiner. Pain, houmous et carottes, ou pâtes, petits pois et un œuf : pars de ce qu'il reste plutôt que de chercher un ingrédient « anti-stress ». Le point de départ, c'est un repas que tu as envie de manger. Si tu repousses souvent le dîner parce que la journée de travail déborde, le guide pour [marquer la fin de la journée](/deconnecter-du-travail/) s'attaque à ce problème-là.
+
 ## Questions fréquentes
 
 ### Que manger contre le stress et l'angoisse ?

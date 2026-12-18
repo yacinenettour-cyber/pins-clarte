@@ -6,7 +6,7 @@ slug: dire-non-sans-culpabiliser
 mot_cle: dire non sans culpabiliser
 guide: aucun
 date: 2026-11-24
-maj: 2026-11-24
+maj: 2026-12-18
 image: Femme pensive près d'une fenêtre, dans une lumière douce
 ---
 ## L'essentiel
@@ -109,6 +109,10 @@ La revue de Speed et de ses collègues rapporte que l'entraînement à l'affirma
 Si tu as des idées de te faire du mal, appelle le 3114, numéro national de prévention du suicide, gratuit, 24 h/24 et 7 j/7 [8]. En cas de danger immédiat, c'est le 15 ou le 112.
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
+
+## Que répondre quand on insiste après un premier non ?
+
+« Tu peux prendre mon créneau vendredi ? » Tu réponds que tu n’es pas disponible, et la personne insiste. Tu peux reprendre la même limite sans ajouter de nouveau motif : « Je vois que tu cherches une solution. Vendredi, je ne pourrai pas. » Si tu es prêt à aider autrement, propose une option précise. Si tu n’en as pas, la phrase peut s’arrêter là. Quand la demande revient toutes les semaines, regarde aussi [comment répartir la charge mentale](/charge-mentale/) plutôt que renégocier chaque tâche.
 
 ## Questions fréquentes
 ### Pourquoi je dis toujours oui alors que je voudrais refuser ?

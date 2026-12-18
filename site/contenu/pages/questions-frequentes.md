@@ -56,6 +56,10 @@ Non. Le test calcule ton score dans ton navigateur : rien n'est envoyé ni enreg
 
 Il suit le réglage de ton téléphone ou de ton ordinateur. Le bouton soleil/lune, en haut de chaque page, permet de changer ; ton choix reste enregistré sur ton appareil, et nulle part ailleurs.
 
+### Quel outil utiliser sans donner mon adresse e-mail ?
+
+Pour suivre un rythme en silence, ouvre le [minuteur de respiration](/exercices-respiration/). Pour écouter hors connexion, télécharge un [audio de respiration guidée](/respiration-guidee/). Pour garder une trace de tes journées, le [journal d’humeur](/journal-humeur/) ne demande pas de compte : ses notes sont stockées dans ton navigateur, et c’est à toi d’enregistrer une copie si tu veux les conserver ailleurs.
+
 ## Le guide gratuit et le programme
 
 ### Que se passe-t-il quand je m'inscris au guide gratuit ?

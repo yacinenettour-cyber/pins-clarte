@@ -5,7 +5,7 @@ description: Signes du burn-out : épuisement, cynisme, perte d'efficacité. Rep
 slug: signes-du-burn-out
 mot_cle: signes du burn-out
 guide: aucun
-maj: 2026-10-09
+maj: 2026-12-18
 image: Une personne assise à son bureau en fin de journée, la tête appuyée sur une main, le regard las tourné vers la fenêtre, lumière douce de fin d'après-midi, aucun écran lisible ni texte
 ---
 ## L'essentiel
@@ -115,6 +115,10 @@ Consulte ton médecin traitant ou le médecin du travail dès que ta fatigue per
 Cet article t'informe, il ne remplace pas un avis médical : seul un médecin peut évaluer ta situation.
 
 Si l'épuisement va de pair avec des inquiétudes ou des tensions, le [test d'anxiété GAD-7](/test-stress-anxiete/) mesure tes symptômes d'anxiété sur les deux dernières semaines. Il ne mesure pas le burn-out et ne remplace pas l'avis de ton médecin.
+
+## Ce qui a changé dans une journée de travail ordinaire
+
+Avant, tu traitais les demandes urgentes en arrivant. Maintenant, tu relis trois fois le premier message sans savoir quoi faire, et tu appréhendes la suite dès le dimanche. En parlant de ce changement, tu décris autre chose qu'une grosse semaine : tu donnes un point de comparaison. Si la difficulté est surtout de passer mentalement du travail à la maison, lis aussi [comment déconnecter après le travail](/deconnecter-du-travail/).
 
 ## Questions fréquentes
 ### Le burn-out est-il une maladie ?

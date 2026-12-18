@@ -6,7 +6,7 @@ slug: demangeaisons-stress
 mot_cle: démangeaisons stress
 guide: sommeil
 date: 2026-12-14
-maj: 2026-12-14
+maj: 2026-12-18
 image: Un homme en chemise bleue se gratte le dos de la main gauche avec les doigts de la main droite
 ---
 ## L'essentiel
@@ -110,6 +110,10 @@ Appelle le 15 ou le 112 sans attendre si ton visage, tes lèvres, ta langue ou t
 Si l'angoisse prend beaucoup de place dans tes journées, le [test de stress et d'anxiété](/test-stress-anxiete/) donne des repères à apporter en consultation. Et si le moral lâche, le 3114 répond jour et nuit, comme les autres lignes de la page [ressources d'urgence](/ressources-urgence/).
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin.
+
+## La marque est-elle apparue avant ou après le grattage ?
+
+Quand tu regardes ta peau après avoir gratté, tu ne vois pas forcément ce qu'il y avait au départ. Si tu notes un épisode, sépare ce que tu as ressenti et ce que tu as vu : « ça grattait sous la manche avant que je touche la peau », ou « j'ai vu une plaque, puis ça s'est mis à gratter ». C'est plus précis que « j'ai fait une réaction au stress » et laisse la cause ouverte.
 
 ## Questions fréquentes
 ### Le stress peut-il provoquer des démangeaisons sans boutons ?

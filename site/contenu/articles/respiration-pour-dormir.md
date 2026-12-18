@@ -6,7 +6,7 @@ slug: respiration-pour-dormir
 date: 2026-10-12
 mot_cle: respiration pour dormir
 guide: sommeil
-maj: 2026-10-29
+maj: 2026-12-18
 image: Personne allongée dans son lit, les yeux fermés, dans une chambre à la lumière douce
 ---
 ## L'essentiel
@@ -135,6 +135,10 @@ Et si c'est le mental qui t'empêche de dormir, tu peux aussi voir directement u
 Si des idées noires accompagnent ces nuits, appelle le 3114, le numéro national de prévention du suicide. Il est gratuit et joignable 24 h/24, 7 j/7 [12].
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
+
+## Quand compter te tient plus en éveil que ça ne t’apaise
+
+Si tu recommences à chaque erreur ou que tu surveilles constamment le compte, enlève le chiffre du premier essai. Tu peux écouter une [respiration guidée](/respiration-guidee/) pour ne plus avoir à garder le rythme, ou passer à un retour au calme qui ne demande pas de régler ton souffle. Ne force pas pour suivre l’audio : l’objectif n’est pas de réussir un exercice avant d’avoir le droit de dormir.
 
 ## Questions fréquentes
 

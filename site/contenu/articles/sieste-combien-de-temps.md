@@ -6,7 +6,7 @@ slug: sieste-combien-de-temps
 mot_cle: sieste combien de temps
 guide: sommeil
 date: 2026-12-01
-maj: 2026-12-01
+maj: 2026-12-18
 image: Femme allongée sur un canapé sous une couette, les yeux fermés, une tasse de thé posée à côté d'elle
 ---
 ## L'essentiel
@@ -110,6 +110,10 @@ Le NHS conseille de venir avec la personne qui partage ta chambre, si elle a rem
 Au volant, n'attends pas. L'Inserm et l'Institut national du sommeil et de la vigilance recommandent de s'arrêter pour une sieste dès les premiers signes de baisse de vigilance [7][8].
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin.
+
+## Compte à partir du réveil dont tu as besoin
+
+Si tu ne disposes que d’une demi-heure et que tu dois prendre un appel juste après, n’alloue pas toute la pause au sommeil. Garde quelques minutes pour émerger et te remettre en route. Il se peut aussi que tu ne t’endormes pas du tout : ce n’est pas un échec ni une raison de rallonger systématiquement la pause. Pour voir si tes siestes décalent ensuite ton coucher, ajoute leur heure et leur durée approximative à ton [agenda du sommeil](/agenda-du-sommeil/).
 
 ## Questions fréquentes
 ### Quelle est la durée idéale d'une sieste pour un adulte ?

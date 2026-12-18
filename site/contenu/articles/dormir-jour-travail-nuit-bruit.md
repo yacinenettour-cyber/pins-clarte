@@ -6,6 +6,7 @@ slug: dormir-jour-travail-nuit-bruit
 date: 2026-12-17
 mot_cle: dormir le jour après le travail de nuit malgré le bruit
 guide: sommeil
+maj: 2026-12-18
 ---
 ## L'essentiel
 - Prépare ta chambre avant de partir : coupe la lumière, choisis si possible la pièce la moins exposée au bruit, mets le téléphone en mode silencieux.
@@ -25,6 +26,10 @@ Si ton sommeil reste haché, note sur quelques jours tes heures de poste, l’he
 
 ## Quand consulter ?
 Si tu piques du nez en quittant le poste, **ne prends pas le volant** : attends dans un endroit sûr ou organise un autre retour. Si la somnolence survient en conduisant, arrête-toi dès que tu peux le faire en sécurité [4]. Parle à ton médecin traitant ou au médecin du travail si tu n’arrives régulièrement pas à dormir après tes postes, si tu t’assoupis malgré des temps de sommeil suffisants ou si ta vigilance te met en danger. Ce n’est pas forcément quelque chose qu’un meilleur rideau règle [1][4].
+
+## Que changer quand le même bruit te réveille chaque jour ?
+
+Si la sonnette te réveille précisément à l’heure des livraisons, commence par changer les consignes de livraison plutôt que par refaire toute la chambre. Si c’est le passage dans le couloir, mets-toi d’accord sur un trajet ou un moment plus calme. Garde les alertes essentielles audibles. En revanche, si les bruits viennent d’une personne qui dort dans la même pièce, la solution passe souvent par une discussion en dehors de la nuit : voir [dormir avec quelqu’un qui ronfle](/dormir-avec-quelqu-un-qui-ronfle/).
 
 ## Questions fréquentes
 ### Faut-il attendre midi pour se coucher après un poste de nuit ?

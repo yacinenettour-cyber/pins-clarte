@@ -6,7 +6,7 @@ slug: routine-du-soir-anti-stress
 date: 2026-10-09
 mot_cle: routine du soir
 guide: sommeil
-maj: 2026-10-25
+maj: 2026-12-18
 image: Chambre le soir éclairée par une petite lampe de chevet à lumière chaude ; une personne assise au bord du lit écrit dans un carnet, le téléphone posé loin du lit, ambiance calme et tamisée
 ---
 ## L'essentiel
@@ -89,6 +89,10 @@ Si, malgré une routine bien installée, le stress du soir ne lâche pas, un psy
 Si tu as des idées suicidaires, appelle le 3114, le numéro national de prévention du suicide, gratuit et joignable 24 h/24 [8]. En cas de danger immédiat, compose le 15.
 
 Cet article donne des repères généraux et ne remplace pas un avis médical.
+
+## La version de secours pour les soirs qui débordent
+
+Ta routine fonctionne peut-être les soirs où le dîner est fini à l’heure. Les autres soirs, n’essaie pas de récupérer toutes les étapes après coup. Choisis un seul signal de fin de journée, par exemple fermer l’ordinateur et noter la première tâche de demain avant de quitter la pièce. Si ton horaire varie parce que tu finis tard, le guide [rentrer tard du travail et dormir](/rentrer-tard-travail-dormir/) propose une version pensée pour ce retour à la maison.
 
 ## Questions fréquentes
 ### Quelle est la meilleure routine du soir pour bien dormir ?

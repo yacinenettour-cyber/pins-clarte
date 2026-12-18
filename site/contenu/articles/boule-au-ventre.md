@@ -6,7 +6,7 @@ slug: boule-au-ventre
 mot_cle: boule au ventre stress
 guide: sommeil
 date: 2026-10-25
-maj: 2026-10-25
+maj: 2026-12-18
 image: Personne assise, une main posée à plat sur le ventre, le regard baissé, dans une lumière douce
 ---
 ## L'essentiel
@@ -119,6 +119,10 @@ Une douleur dans la poitrine qui serre, avec ou sans essoufflement, sueurs, naus
 Si des idées noires accompagnent ce stress, appelle le 3114, le numéro national de prévention du suicide. Il est gratuit et joignable 24 h/24 et 7 j/7 [14]. Les autres numéros utiles sont sur la page [ressources d'urgence](/ressources-urgence/).
 
 Pour faire le point sur ton anxiété avant d'en parler, le [test de stress et d'anxiété](/test-stress-anxiete/) prend 2 minutes, et tes réponses restent sur ton appareil.
+
+## Décrire la sensation sans décider de sa cause
+
+« J'ai la boule au ventre » peut vouloir dire « c'est noué avant une réunion » ou « la gêne est toujours là, même le dimanche ». Si tu dois décrire ce que tu ressens, commence par l'endroit, le moment et ce qui change. Une note comme « gêne après le déjeuner, encore présente le soir » dit davantage que « stressé toute la journée », sans imposer une explication. La page sur les [symptômes physiques du stress](/symptomes-physiques-du-stress/) replace le ventre parmi les autres signes.
 
 ## Questions fréquentes
 

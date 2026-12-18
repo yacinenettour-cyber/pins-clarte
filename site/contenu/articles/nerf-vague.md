@@ -6,7 +6,7 @@ slug: nerf-vague
 date: 2026-10-09
 mot_cle: nerf vague
 guide: sommeil
-maj: 2026-10-25
+maj: 2026-12-18
 image: Personne assise en tailleur près d'une fenêtre, dans la lumière douce du matin, yeux fermés, une main posée sur le ventre, en train de respirer lentement ; décor sobre avec une plante verte, ambiance calme
 ---
 ## L'essentiel
@@ -103,6 +103,10 @@ Pour des symptômes physiques, commence toujours par ton médecin, qui pourra é
 Si tu as des idées suicidaires, appelle le 3114, le numéro national de prévention du suicide. Il est gratuit et joignable 24 h/24 [8].
 
 Cet article donne des repères généraux et ne remplace pas un avis médical.
+
+## « Activer le nerf vague » : une formule à décoder
+
+Une vidéo dit « active ton nerf vague » alors qu'elle te guide simplement pour respirer plus lentement. Distingue la consigne de la promesse : tu peux choisir une méthode de respiration qui te convient sans accepter l'explication spectaculaire qui l'accompagne. Le comparatif des [techniques de respiration pour dormir](/respiration-pour-dormir/) explique les différences entre les exercices et les limites des études.
 
 ## Questions fréquentes
 ### Comment activer le nerf vague rapidement en cas de stress ?

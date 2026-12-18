@@ -1,12 +1,12 @@
 ---
 titre: Symptômes physiques du stress : les signes, de la tête au ventre
-titre_seo: Symptômes physiques du stress : de la tête au ventre
-description: Symptômes physiques du stress, aigu ou chronique : tête, mâchoire, cœur, souffle, ventre, défenses. Les signes zone par zone, et quand consulter vite.
+titre_seo: Symptômes du stress : les signes physiques à repérer
+description: Tensions, tête lourde, ventre noué, sommeil perturbé : repère les signes physiques du stress et ceux qui justifient un avis médical ou un appel urgent.
 slug: symptomes-physiques-du-stress
 date: 2026-10-15
 mot_cle: symptômes physiques du stress
 guide: sommeil
-maj: 2026-10-29
+maj: 2026-12-18
 image: Personne de dos dans un champ au coucher du soleil, une main posée sur la nuque tendue
 ---
 ## L'essentiel
@@ -149,6 +149,10 @@ Pour des symptômes physiques, commence toujours par ton médecin, qui pourra é
 Si des idées noires accompagnent ce stress, appelle le 3114, le numéro national de prévention du suicide : gratuit, joignable 24 h/24 et 7 j/7 [12]. Les autres numéros utiles sont sur notre page [ressources d'urgence](/ressources-urgence/).
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
+
+## Quand plusieurs signes arrivent ensemble
+
+Pendant une réunion difficile, tu remarques que tu serres les dents et que ton ventre se noue. Décrire ce qui arrive ensemble, ce qui existait déjà et ce qui reste après la réunion permet de parler de symptômes concrets, sans conclure que tout a la même cause. Si c'est surtout la mâchoire qui te gêne, le guide sur les [dents serrées et le stress](/machoire-serree-stress/) approfondit ce signe. Pour une douleur thoracique ou un malaise, réfère-toi aux signaux d'alerte détaillés dans le tableau de cette page.
 
 ## Questions fréquentes
 

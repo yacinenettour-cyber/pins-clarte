@@ -79,6 +79,10 @@ Le GAD-7, lui, est libre de reproduction et dispose de seuils publiés [2, 3], c
 ## Qui a relu ce test ?
 Cette page a été relue le 26 octobre 2026 par [Pélagie Micalet](https://www.micaletpsychologueparis17.fr/), psychologue clinicienne formée aux thérapies comportementales et cognitives (TCC), spécialisée dans les troubles du sommeil et de l'anxiété, qui reçoit à Paris (17e). Sa relecture porte sur cette page uniquement : le questionnaire, les seuils du score et la partie « Quand consulter ? ». Elle a confirmé que le GAD-7 est l'échelle de référence et a signalé un défaut d'affichage sur téléphone (la réponse choisie semblait déjà cochée à la question suivante), corrigé le 27 octobre 2026. Elle n'est liée ni au guide gratuit ni au programme payant du site.
 
+## Le score et le profil répondent à deux questions différentes
+
+Le score du GAD-7 porte sur la fréquence de sept symptômes ces deux dernières semaines. Le profil de Clarté Mentale sert à choisir des ressources à lire : « nuits et ruminations », par exemple, n’est pas un diagnostic d’insomnie et ne change pas ton score. Si tu veux simplement retrouver ce qui s’est passé certains jours, le [journal d’humeur](/journal-humeur/) est un outil distinct du test.
+
 ## Quand consulter ?
 Consulte ton médecin traitant si ton score au GAD-7 atteint 10 ou plus [3], ou si ton anxiété dure, revient sous forme de crises ou t'empêche de vivre normalement [4]. Parles-en aussi à ton médecin si :
 

@@ -6,6 +6,7 @@ slug: premiere-nuit-hotel-dormir-ailleurs
 date: 2026-12-18
 mot_cle: première nuit à l’hôtel
 guide: sommeil
+maj: 2026-12-18
 ---
 ## L'essentiel
 - Repère les gênes concrètes de la chambre avant d’éteindre.
@@ -33,6 +34,10 @@ Un « il ne me reste que quatre heures » peut devenir une deuxième source de t
 ## Quand consulter ?
 
 Parles-en à ton médecin si ces difficultés reviennent aussi chez toi ou à chaque déplacement et qu’elles pèsent sur tes journées. Pour décrire le problème, note où tu dormais, ce qui t’a réveillé et comment tu te sentais le lendemain [2].
+
+## Demander une chambre plus calme sans refaire tes bagages à minuit
+
+Si le bruit vient des portes du couloir, demande une chambre éloignée de l’ascenseur. Si c’est la rue qui te tient éveillé, précise que tu cherches une chambre côté cour. Pour un séjour d’une seule nuit, tu peux aussi commencer par mieux fermer les rideaux et mettre hors de vue le réveil de la chambre. Si la nuit est déjà passée et que tu dois travailler, lis le [guide du lendemain d’une mauvaise nuit](/mauvaise-nuit-avant-travail/).
 
 ## Questions fréquentes
 

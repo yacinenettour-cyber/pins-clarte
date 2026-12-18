@@ -6,7 +6,7 @@ slug: acouphenes-stress
 mot_cle: acouphènes stress
 guide: sommeil
 date: 2026-12-06
-maj: 2026-12-06
+maj: 2026-12-18
 image: Femme vue de dos, cheveux bruns, la main posée contre l'oreille, face à un paysage de verdure flou
 ---
 ## L'essentiel
@@ -109,6 +109,10 @@ Si les acouphènes pèsent sur ton moral au point de te donner des idées noires
 Pour une question sur l'audition ou les acouphènes, Surdités Info Service, la plateforme nationale d'information et d'écoute, répond au 0 805 800 808, numéro gratuit [2].
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin.
+
+## Au coucher, le bruit paraît différent : que peut-on en conclure ?
+
+Le sifflement t'a à peine marqué dans la rue, puis a pris toute la place une fois au lit. Cette différence ne suffit pas à dire que l'acouphène a changé ou que le stress l'a provoqué. Si tu veux en parler en consultation, raconte les deux situations plutôt que de comparer deux « volumes » de mémoire. Si c'est ensuite l'inquiétude qui t'empêche de dormir, la page sur les [pensées qui tournent le soir](/ruminations-le-soir/) traite cette difficulté à part.
 
 ## Questions fréquentes
 ### Les acouphènes peuvent-ils venir du stress ?

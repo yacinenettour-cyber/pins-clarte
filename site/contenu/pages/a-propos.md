@@ -84,6 +84,10 @@ Le détail de ces règles, l'ordre de priorité des sources et la façon de me s
 - **Un guide gratuit**, « Quand le cerveau refuse de dormir », pour les soirs où le mental tourne en boucle. Tu le reçois par e-mail, puis quelques conseils pour tes soirées. Il est présenté sur la page [guide gratuit](/guides-gratuits/).
 - **Un programme payant**, « Quand le cerveau refuse de dormir » (paiement unique), pour calmer le mental le soir sur 28 soirs. C'est un outil de bien-être, pas un traitement. Tout est expliqué sur la page [la formation](/la-formation/).
 
+## Avant d’appliquer un conseil, regarde d’où il vient
+
+Tu retrouves les références sous chaque article. Elles ne jouent pas toutes le même rôle : une ressource publique peut donner des repères sur le moment où consulter ; une étude décrit un résultat dans un groupe précis. La [méthode éditoriale](/methode-editoriale/) explique comment cette différence est indiquée. Si une consigne paraît mal attribuée, utilise le contact ci-dessous et indique le titre de la page.
+
 ## Me contacter
 
 Par e-mail : [yavo88@hotmail.com](mailto:yavo88@hotmail.com). Si tu vois une erreur dans un article, écris-moi. Je vérifie, je corrige, et la date de mise à jour change. Les informations sur l'éditeur du site sont dans les [mentions légales](/mentions-legales/), et les réponses aux questions courantes (test, guide, vie privée) dans les [questions fréquentes](/questions-frequentes/).

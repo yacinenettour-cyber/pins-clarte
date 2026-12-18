@@ -61,6 +61,10 @@ Cette déclaration a été établie le 10 octobre 2026.
 | Outils | axe-core (test automatique), validateur HTML du W3C, mesure des contrastes au pixel, parcours au clavier, arbre d'accessibilité du navigateur, vérifications manuelles critère par critère |
 | Pages de l'échantillon | Accueil, tous les articles, articles « Nerf vague » et « Alimentation anti-stress », page thème « Mieux dormir », test de stress et d'anxiété, exercices de respiration, respiration guidée, journal d'humeur, recherche, glossaire, questions fréquentes, ressources d'urgence, la formation, guide gratuit, À propos, mentions légales, accessibilité |
 
+## Lire ou écouter avec un autre support
+
+Le [premier exercice de la formation](/la-formation/#soir-1) existe aussi en version texte, sous la vidéo. Les [audios de respiration](/respiration-guidee/) sont téléchargeables et leur rythme est expliqué sur la page. Pour un support à imprimer, la [fiche A4](/fiche-respiration/) est disponible séparément. Ces formats ne modifient pas les résultats de l’audit d’accessibilité de cette page.
+
 ## Retour d'information et contact
 
 Si tu n'arrives pas à accéder à un contenu ou à un service du site, écris à [yavo88@hotmail.com](mailto:yavo88@hotmail.com) : je t'oriente vers une solution, ou je t'envoie le contenu sous une autre forme.

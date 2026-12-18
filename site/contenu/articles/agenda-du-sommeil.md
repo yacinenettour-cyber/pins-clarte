@@ -6,6 +6,7 @@ slug: agenda-du-sommeil
 date: 2026-12-18
 mot_cle: agenda du sommeil
 guide: sommeil
+maj: 2026-12-18
 ---
 ## L'essentiel
 - Au matin, note les horaires, les réveils et ton ressenti, même après une bonne nuit.
@@ -39,6 +40,10 @@ Relis tes lignes en te posant une question : **qu’est-ce qui revient, y compri
 ## Quand consulter ?
 
 Si les mauvaises nuits se répètent et gênent ton quotidien, parles-en à ton médecin traitant. N’attends pas d’avoir un tableau complet. Apporte ce que tu as déjà noté : cela aide à décrire la difficulté, sans permettre de poser un diagnostic à lui seul [1].
+
+## Sépare ce dont tu te souviens de ce que tu estimes
+
+« Réveil vers 4 h, rendormi quelque temps après » est une note exploitable. Si tu n’as pas regardé l’heure, écris « milieu de nuit, heure inconnue » plutôt que de donner 4 h par défaut. Marque les nuits d’hôtel ou de travail tardif à part : tu pourras les relire sans les confondre avec tes [réveils qui reviennent à la maison](/reveil-4h-du-matin/).
 
 ## Questions fréquentes
 

@@ -6,7 +6,7 @@ slug: hypervigilance
 date: 2026-10-19
 mot_cle: hypervigilance
 guide: sommeil
-maj: 2026-10-25
+maj: 2026-12-18
 image: Femme allongée sur son lit, le visage à moitié caché par la couette, les yeux ouverts, aux aguets
 ---
 ## L'essentiel
@@ -106,6 +106,10 @@ Pour ce suivi, tu peux prendre rendez-vous directement avec un psychologue, sans
 Si des idées noires apparaissent, appelle le 3114, le numéro national de prévention du suicide. Il est gratuit et joignable 24 h/24, 7 j/7 [13]. Si tu es en danger, appelle le 15 ou le 112. Les autres numéros utiles, dont ceux pour les victimes de violences, sont sur notre page [ressources d'urgence](/ressources-urgence/).
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
+
+## Le soir, remarquer quand tu te mets à guetter
+
+Une porte claque dans l'immeuble. La question utile n'est pas de savoir si tu as réagi « trop fort », mais ce qui se passe après : tu reprends ta lecture ou tu tends l'oreille en attendant le prochain bruit ? Cette scène donne des mots à une expérience qui n'est pas toujours facile à raconter. À l'inverse, quand c'est toujours la même conversation qui revient, lis plutôt le guide sur les [ruminations du soir](/ruminations-le-soir/).
 
 ## Questions fréquentes
 

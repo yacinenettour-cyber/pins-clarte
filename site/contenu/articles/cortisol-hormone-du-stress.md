@@ -6,7 +6,7 @@ slug: cortisol-hormone-du-stress
 date: 2026-10-09
 mot_cle: cortisol hormone du stress
 guide: cortisol
-maj: 2026-10-29
+maj: 2026-12-18
 image: Personne assise au bord de son lit au petit matin, les pieds nus sur un parquet clair, qui s'étire face à une fenêtre où entre une lumière dorée de lever de soleil, ambiance calme et chaleureuse, sans texte
 ---
 ## L'essentiel
@@ -152,6 +152,10 @@ Pour des symptômes physiques, commence toujours par ton médecin, qui pourra é
 Appelle le 15 (ou le 112) en cas de douleur abdominale sévère, de faiblesse intense ou de malaise : chez une personne atteinte d'insuffisance surrénalienne, ces signes peuvent annoncer une crise surrénalienne [8]. Si le stress s'accompagne d'idées noires, le 3114, numéro national de prévention du suicide, répond 24 h/24.
 
 Aucun questionnaire ne mesure le cortisol. Le [test de stress et d'anxiété](/test-stress-anxiete/) t'aide en revanche à faire le point sur tes symptômes en 2 minutes, avec des repères pour savoir quand consulter. Si ce stress vient surtout du travail, lis aussi les [signes du burn-out et qui consulter](/signes-du-burn-out/).
+
+## Un graphique du cortisol ne mesure pas ton stress à ta place
+
+Un schéma où la courbe monte autour du réveil puis redescend décrit un rythme, pas le déroulé de ta journée. Il ne permet pas de lire ton taux à 8 h ni d'expliquer un réveil à 4 h. Si tu as rencontré le mot « cortisol » en cherchant pourquoi tu dors mal, le dossier [cortisol et sommeil](/cortisol-et-sommeil/) répond à cette question sans prétendre interpréter une analyse ou un symptôme.
 
 ## Questions fréquentes
 

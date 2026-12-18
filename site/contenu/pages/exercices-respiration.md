@@ -41,6 +41,10 @@ Dans l'essai de Stanford, c'est le « soupir cyclique » (une expiration longue)
 
 Respire sans forcer : l'air doit entrer et sortir sans effort. Les temps où l'on retient son souffle sont facultatifs ; s'ils te gênent, raccourcis-les ou choisis la cohérence cardiaque.
 
+## Une pause à l’écran, ou un exercice les yeux fermés ?
+
+Dans une pièce partagée, le cercle du minuteur te donne les repères sans son. Si tu veux garder les yeux fermés sans laisser le téléphone à côté de toi avec l’écran allumé, les [audios de respiration guidée](/respiration-guidee/) se téléchargent et utilisent deux sons de bols. Leur rythme 4-6 n’est pas le 5-5 du minuteur : dans les deux cas, un cycle dure dix secondes, mais la répartition entre l’inspiration et l’expiration change.
+
 ## Quand consulter ?
 
 La respiration lente aide à traverser un moment de stress, mais elle ne soigne pas un trouble anxieux. Si tu te sens mal pendant l'exercice, si la tête te tourne ou si tu manques d'air, arrête et reprends ta respiration habituelle. Si tu as une maladie du cœur ou des poumons, demande à ton médecin si ces exercices te conviennent. Si ton anxiété dure ou t'empêche de vivre normalement, parles-en à ton médecin traitant : l'Assurance maladie rappelle qu'il est difficile de juger seul de son état psychologique [4].

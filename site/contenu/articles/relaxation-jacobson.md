@@ -6,7 +6,7 @@ slug: relaxation-jacobson
 mot_cle: relaxation Jacobson
 guide: sommeil
 date: 2026-10-25
-maj: 2026-10-25
+maj: 2026-12-18
 image: Jeune femme allongée sur le dos dans un lit blanc, les yeux fermés, le corps détendu sous la couette
 ---
 ## L'essentiel
@@ -111,6 +111,10 @@ Si la tension revient soir après soir malgré la relaxation, un psychologue peu
 Si des idées noires accompagnent ces nuits, appelle le 3114, le numéro national de prévention du suicide. Il est gratuit et joignable 24 h/24, 7 j/7 [14].
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
+
+## Que remarquer quand tu relâches une main ?
+
+Prends le premier geste de la séance comme point de repère. Après avoir desserré la main, observe simplement si les doigts s’ouvrent ou si l’avant-bras reste appuyé contre le support. Tu n’as pas besoin de ressentir une détente spectaculaire. Si tu préfères suivre un repère extérieur plutôt que les sensations dans tes muscles, les [audios de respiration guidée](/respiration-guidee/) signalent le rythme par des sons.
 
 ## Questions fréquentes
 

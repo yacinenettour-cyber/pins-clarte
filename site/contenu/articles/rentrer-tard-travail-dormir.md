@@ -6,6 +6,7 @@ slug: rentrer-tard-travail-dormir
 date: 2026-12-18
 mot_cle: comment s’endormir quand on rentre tard du travail
 guide: sommeil
+maj: 2026-12-18
 ---
 ## L'essentiel
 - Fais seulement ce qui évite un souci demain : réveil, clés ou sac.
@@ -31,6 +32,10 @@ Si le problème revient les soirs où tu finis tard, compare deux journées : av
 ## Quand consulter ?
 
 Un retour particulièrement tardif ne suffit pas à définir une insomnie. Si tes difficultés se répètent et te gênent le lendemain, parle-en à ton médecin. Quelques notes sur les horaires de travail, de coucher et de lever peuvent aider à décrire ce que tu vis [2].
+
+## Quand la journée finit dans les transports
+
+Si tu rentres en transports en commun, note où reprendre demain avant de sortir de la rame, plutôt que de rouvrir le dossier une fois à la maison. Si tu conduis, attends d’être garé pour le faire. Pour une tâche qui tourne encore en boucle après le retour, le guide pour [déconnecter du travail](/deconnecter-du-travail/) montre comment noter précisément où reprendre.
 
 ## Questions fréquentes
 

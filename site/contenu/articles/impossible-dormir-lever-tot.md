@@ -6,6 +6,7 @@ slug: impossible-dormir-lever-tot
 date: 2026-12-17
 mot_cle: impossible de dormir quand je dois me lever tôt
 guide: sommeil
+maj: 2026-12-18
 ---
 ## L'essentiel
 - Règle ton réveil avant de te coucher, puis mets l’heure hors de vue.
@@ -22,6 +23,10 @@ Si tu te sens somnolent, reste tranquille. Si tu es bien réveillé et que tu te
 
 ## Quand consulter ?
 Parle à ton médecin si ces difficultés reviennent et perturbent tes journées. Les bonnes habitudes ne remplacent pas une prise en charge quand l’insomnie s’installe [2][4]. Si tu somnoles le lendemain, ne prends pas le volant [5].
+
+## Préparer le matin quand c’est lui qui te tient éveillé
+
+Repère la vérification qui revient chaque fois que tu fermes les yeux. « Est-ce que le réveil est mis ? » se règle une fois, avant de rejoindre le lit. « Et si j’étais complètement à plat demain ? » ne se règle pas en vérifiant l’heure : prévois plutôt une version simple de ton matin, par exemple préparer ton sac ce soir et remettre une tâche non urgente à plus tard. Le guide [après une mauvaise nuit avant le travail](/mauvaise-nuit-avant-travail/) prend le relais au réveil.
 
 ## Questions fréquentes
 ### Dois-je me coucher beaucoup plus tôt pour compenser ?

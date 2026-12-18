@@ -6,7 +6,7 @@ slug: fatigue-nerveuse
 mot_cle: fatigue nerveuse symptômes
 guide: aucun
 date: 2026-10-30
-maj: 2026-10-30
+maj: 2026-12-18
 image: Femme allongée dans un lit aux draps blancs, les yeux fermés, un bras étendu, dans la lumière du matin qui entre par la fenêtre
 ---
 ## L'essentiel
@@ -100,6 +100,10 @@ Si des idées noires accompagnent cette fatigue, appelle le 3114, le numéro nat
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
 
 Si tu te demandes si cette fatigue signifie que ton cortisol est trop haut ou trop bas, commence par [comprendre le rôle du cortisol et les limites d’un dosage isolé](/cortisol-hormone-du-stress/). La fatigue seule ne permet pas de déduire ton taux de cortisol.
+
+## Un week-end de repos ne donne pas toujours une réponse
+
+Le dimanche, tu as pu dormir plus longtemps, remettre du calme dans ta journée et ne pas ouvrir tes messages de travail. Si tu te sens mieux, difficile d'attribuer ce changement à une seule chose. Si tu restes fatigué, ça ne dit pas non plus pourquoi. Décris plutôt ce que tu n'arrives plus à faire comme avant. Si l'épuisement revient surtout au travail, les [signes du burn-out](/signes-du-burn-out/) abordent ce contexte particulier.
 
 ## Questions fréquentes
 

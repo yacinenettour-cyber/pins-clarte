@@ -70,6 +70,10 @@ La partie du système nerveux qui gère ce qui se passe sans que l'on y pense : 
 
 L'intervalle entre deux battements de cœur n'est jamais exactement le même ; une partie de ces variations reflète l'action du nerf vague sur le cœur. C'est l'indicateur indirect qu'utilisent les chercheurs pour estimer l'activité du nerf vague [14].
 
+## Quel mot chercher pour comprendre un exercice ou un résultat ?
+
+Tu as vu « 5-5 » en ouvrant le [minuteur de respiration](/exercices-respiration/) ? Commence par « cohérence cardiaque », puis lis « variabilité de la fréquence cardiaque » si tu veux comprendre ce que les études mesurent. Tu viens de faire le [test de stress et d’anxiété](/test-stress-anxiete/) ? Va directement à « GAD-7 ». L’entrée précise ce que le score décrit et pourquoi il ne suffit pas à poser un diagnostic.
+
 ## Sources
 1. [A brief measure for assessing generalized anxiety disorder: the GAD-7 — Archives of Internal Medicine (Spitzer et al., New York State Psychiatric Institute), 2006](https://europepmc.org/article/MED/16717171)
 2. [Instruction Manual: Instructions for Patient Health Questionnaire (PHQ) and GAD-7 Measures — manuel officiel des questionnaires PHQ et GAD-7 (Pfizer)](https://www.phqscreeners.com/images/sites/g/files/g10016261/f/201412/instructions.pdf)
