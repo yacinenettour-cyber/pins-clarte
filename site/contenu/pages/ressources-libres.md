@@ -1,9 +1,9 @@
 ---
 titre: Ressources gratuites à réutiliser : audios de respiration et fiche à imprimer
-titre_seo: Audios de respiration libres de droits et fiche à imprimer
-description: Audios de respiration guidée 4-6 et fiche de 5 exercices, gratuits et réutilisables (Creative Commons) en séance, en classe, en vidéo ou sur un site.
+titre_seo: Audios de respiration et fiche à imprimer | Creative Commons
+description: Télécharge 3 audios de respiration 4-6 sans voix et une fiche PDF A4 de 5 exercices. Gratuits, sans compte, avec licences Creative Commons et crédits.
 ---
-Tu accompagnes des personnes stressées, tu animes un atelier, tu enseignes ou tu tiens un site ? Les audios de respiration guidée et la fiche d'exercices de Clarté Mentale sont **gratuits et réutilisables**, sans inscription et sans rien demander. Une seule condition : citer la source avec un lien vers la page d'origine.
+Télécharge **3 audios MP3 de respiration guidée 4-6 sans voix** (3, 5 ou 10 minutes) ou **une fiche A4 de 5 exercices**. Les fichiers sont gratuits et accessibles sans compte. Les MP3 peuvent être adaptés avec attribution ; le PDF se partage à l’identique, avec attribution.
 
 ## Ce que tu peux réutiliser
 
@@ -16,9 +16,13 @@ Tu accompagnes des personnes stressées, tu animes un atelier, tu enseignes ou t
 
 Les audios sont sans voix : un bol clair invite à inspirer pendant 4 secondes, un bol plus grave à expirer pendant 6 secondes, sur une musique douce. Le mode d'emploi et les études sur ce rythme sont sur la page [respiration guidée](/respiration-guidee/). La fiche explique pas à pas la respiration 4-6, la cohérence cardiaque, le soupir physiologique, la respiration carrée et la 4-7-8 : voir la [fiche respiration](/fiche-respiration/).
 
+**Pour un podcast ou un atelier :** Commence par le MP3 de 3 minutes. Si tu diffuses un extrait plutôt que le fichier entier, indique que l’audio a été raccourci et conserve les crédits du montage et de la musique.
+
+**Pour une distribution sur papier :** Imprime les trois pages du PDF sans enlever les crédits ni modifier les consignes. Pour partager la ressource en ligne, renvoie vers la page de la fiche.
+
 ## Ce que les licences permettent
 
-**Les audios (CC BY 4.0)** : tu peux les diffuser en séance, en atelier ou en classe, les mettre dans une vidéo, un podcast, une application ou sur ton site, les couper ou les mixer, y compris dans un cadre professionnel. Il faut seulement créditer Clarté Mentale et la musique, comme indiqué plus bas.
+**Les audios (CC BY 4.0)** : tu peux les diffuser en séance, en atelier ou en classe, les mettre dans une vidéo, un podcast, une application ou sur ton site, les couper ou les mixer, y compris dans un cadre professionnel. Crédite Clarté Mentale pour le montage et Kevin MacLeod pour la musique, ajoute un lien vers la licence et indique si tu as modifié l’audio (par exemple « extrait raccourci »).
 
 **La fiche (CC BY-ND 4.0)** : tu peux l'imprimer, la photocopier, la distribuer, l'envoyer par e-mail ou la mettre en téléchargement, y compris dans un cadre professionnel, à condition de la garder **telle quelle**, sans modification. C'est un document sur la santé : une consigne changée ou une source retirée pourrait induire en erreur.
 
@@ -40,7 +44,7 @@ Pour un site, le code à coller :
 <p>Respiration guidée 4-6 : <a href="https://www.contactapaisement-mental.fr/respiration-guidee/">Clarté Mentale</a>. Musique : « Deep Relaxation », Kevin MacLeod (incompetech.com), licence CC BY 4.0. Bols chantants : Freesound (CC0).</p>
 ```
 
-En séance ou en classe, sans écran, dire le nom « Clarté Mentale » suffit. Sur papier, la fiche porte déjà sa source.
+En séance ou en classe, tu peux joindre les crédits et le lien de licence au support remis aux participants. Sur papier, conserve la fiche complète avec ses crédits.
 
 ## D'où viennent ces ressources ?
 
