@@ -24,6 +24,13 @@ Les ruminations le soir (on parle aussi de ruminations nocturnes), ce sont ces p
 
 **Si la pensée change toutes les trente secondes**, inutile d’écrire un roman. Choisis une seule activité calme : quelques pages sur papier, ou un exercice déjà familier si tu y prends plaisir. Si la liste te réveille davantage, laisse-la. Une petite étude de laboratoire sur l’écriture au coucher [4] ne montre pas que cela aide chacun.
 
+**Le carnet du soir : une pensée, une suite.** Exemple fictif, à recopier en deux lignes :
+
+- **Ce qui tourne :** « J’ai peur d’avoir mal expliqué mon idée en réunion. »
+- **La suite :** « Demain, après le café, je relis le compte rendu. S’il manque mon idée, j’envoie une phrase de précision. »
+
+S’il n’y a rien à faire pour l’instant, la deuxième ligne peut simplement dire : « Rien à décider ce soir. » Le but est de noter une suite, pas de trouver la bonne réponse avant de dormir. Si écrire t’amène à rejouer la scène, laisse le carnet de côté.
+
 Si écrire te relance dans tes pensées, tu peux essayer [les deux soupirs guidés du premier soir](/la-formation/#soir-1). L’exercice est gratuit et ne demande pas d’inscription.
 
 Si les pensées commencent après un réveil plutôt qu’au coucher, commence par les [repères pour te rendormir après un réveil à 4 h](/reveil-4h-du-matin/).
