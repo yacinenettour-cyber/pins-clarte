@@ -127,6 +127,8 @@ C'est un rituel, toujours le même, qui annonce le coucher. L'Inserm recommande 
 
 Si tu préfères une routine toute prête, le guide gratuit présenté en fin d'article propose une routine anti-rumination à faire au lit.
 
+Si plusieurs nuits se ressemblent, inutile de remplir un tableau au milieu de la nuit. Tu peux reprendre au lever le [modèle d’agenda du sommeil](/agenda-du-sommeil/), qui montre comment noter une heure approximative ou laisser une case vide.
+
 ## Quand consulter ?
 
 Consulte ton médecin si tes difficultés à dormir reviennent au moins trois nuits par semaine depuis plus d'un mois, ou si tes pensées du soir s'accompagnent d'une tristesse persistante. Selon l'Inserm, les insomnies passagères liées au stress durent une ou quelques nuits et disparaissent avec leur cause [1] :

@@ -14,6 +14,8 @@ maj: 2026-12-18
 
 Tu rentres à 7 h 30. Le soleil entre dans la chambre, la cage d’escalier s’anime et quelqu’un lance l’aspirateur. Tu as fini ta nuit de travail, mais tout le monde commence sa journée. La lumière et les bruits de la journée peuvent écourter ou interrompre ton sommeil [1]. Le plus utile est de préparer le terrain **avant** de partir travailler, pas d’essayer de tout régler en rentrant.
 
+Ce guide parle de dormir en journée après avoir travaillé toute la nuit. Si tu as seulement fini plus tard que d’habitude et que tu comptes dormir cette nuit, prends plutôt le guide sur [comment décrocher en rentrant tard du travail](/rentrer-tard-travail-dormir/).
+
 ## Prépare ta chambre avant le poste
 Commence par le bruit que tu peux réellement enlever. Le téléphone ? Coupe les notifications, en gardant joignables les personnes qui peuvent avoir besoin de toi en urgence. Les portes qui claquent du côté du palier ? Si tu as le choix, dors dans la pièce qui donne sur la cour. Et pour la lumière, ferme volets et rideaux avant de t’allonger. Si le jour entre par le haut des rideaux, un masque de sommeil peut te dépanner [1][2].
 

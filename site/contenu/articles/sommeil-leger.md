@@ -75,6 +75,8 @@ Commence par ce qui dépend de toi : le café, l'alcool et le bruit de la chambr
 | Bruit | Sommeil perturbé et somnolence le lendemain [9] | Réduire la source si possible, bouchons d'oreilles [10] |
 | Apnées, jambes sans repos | Un trouble du sommeil à soigner [3] | Consulter ton médecin |
 
+Avant de chercher un accessoire, distingue le bruit que tu entends chez toi de ce qui change loin de chez toi. Si c’est la personne à côté de toi qui te réveille, le guide [dormir avec quelqu’un qui ronfle](/dormir-avec-quelqu-un-qui-ronfle/) propose quoi discuter à deux. Si ça t’arrive surtout en déplacement, lis plutôt [que faire la première nuit à l’hôtel](/premiere-nuit-hotel-dormir-ailleurs/).
+
 ### Les bouchons d'oreilles
 
 Ils ont quelques preuves en leur faveur. En 2018, une équipe de l'Université Comenius de Bratislava, en Slovaquie, a passé en revue 19 études et 1 379 participants, dans une revue de recherche sur le sommeil. La plupart montraient que les bouchons d'oreilles et le masque pour les yeux amélioraient la qualité du sommeil ressentie, surtout chez des patients en réanimation. Les mesures objectives du sommeil, elles, n'ont pas été confirmées [10]. Ces études portent beaucoup sur l'hôpital, très bruyant. Chez toi, l'effet sera peut-être plus modeste, mais l'essai ne coûte presque rien.

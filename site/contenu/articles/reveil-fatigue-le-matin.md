@@ -34,6 +34,8 @@ Trois choses rendent l'inertie plus forte, selon cette même revue [2] :
 
 L'équipe d'Emory note aussi qu'il est plus souvent difficile de se réveiller quand on traverse un trouble de l'humeur, comme une dépression [1].
 
+Si c’est une seule nuit qui a mal tourné, le sujet est différent : il faut surtout décider quoi maintenir ou reporter. Voici [comment organiser ta journée de travail après une mauvaise nuit](/mauvaise-nuit-avant-travail/).
+
 ## Inertie du sommeil, manque de sommeil ou trouble à vérifier : comment faire la différence ?
 
 Ce tableau aide à y voir plus clair. Il ne remplace pas l'avis d'un médecin.
