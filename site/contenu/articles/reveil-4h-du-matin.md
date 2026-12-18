@@ -135,6 +135,8 @@ Les mêmes repères valent. Ce qui compte surtout, c'est de savoir si tu te rend
 
 Tes réveils de fin de nuit s'accompagnent souvent de pensées qui tournent en boucle ? Les techniques pour [arrêter de ruminer la nuit](/ruminations-le-soir/) sont expliquées pas à pas dans un autre article. Le guide gratuit « Quand le cerveau refuse de dormir » peut t'aider à apaiser ce mental qui s'emballe. Il propose une routine anti-rumination à faire au lit, des exercices pour calmer le mental le soir et un calendrier de 30 jours pour en faire une habitude. Sans matériel, à ton rythme.
 
+Tu préfères essayer quelque chose avant ton prochain coucher ? [Découvre le premier exercice du programme en vidéo](/la-formation/#soir-1) : il est gratuit et ne demande pas d’inscription.
+
 Si tu dors jusqu'au matin mais que l'angoisse te serre dès le réveil, lis l'article sur l'[angoisse le matin au réveil](/angoisse-le-matin/).
 
 Si ce n'est pas seulement en fin de nuit, mais toute la nuit que le moindre bruit te réveille, l'article sur le [sommeil léger](/sommeil-leger/) explique ce qui le fragilise et ce que valent bouchons d'oreilles et bruit blanc.
