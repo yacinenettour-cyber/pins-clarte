@@ -26,6 +26,15 @@ Les ruminations le soir (on parle aussi de ruminations nocturnes), ce sont ces p
 
 **Si la pensée change toutes les trente secondes**, inutile d’écrire un roman. Choisis une seule activité calme : quelques pages sur papier, ou un exercice déjà familier si tu y prends plaisir. Si la liste te réveille davantage, laisse-la. Une petite étude de laboratoire sur l’écriture au coucher [4] ne montre pas que cela aide chacun.
 
+**Le carnet du soir : une pensée, une suite.** Exemple fictif, à recopier en deux lignes :
+
+- **Ce qui tourne :** « J’ai peur d’avoir mal expliqué mon idée en réunion. »
+- **La suite :** « Demain, après le café, je relis le compte rendu. S’il manque mon idée, j’envoie une phrase de précision. »
+
+S’il n’y a rien à faire pour l’instant, la deuxième ligne peut simplement dire : « Rien à décider ce soir. » Le but est de noter une suite, pas de trouver la bonne réponse avant de dormir. Si écrire t’amène à rejouer la scène, laisse le carnet de côté.
+
+Si écrire te relance dans tes pensées, tu peux essayer [les deux soupirs guidés du premier soir](/la-formation/#soir-1). L’exercice est gratuit et ne demande pas d’inscription.
+
 Si les pensées commencent après un réveil plutôt qu’au coucher, commence par les [repères pour te rendormir après un réveil à 4 h](/reveil-4h-du-matin/).
 
 ## Pourquoi les ruminations arrivent-elles le soir, au moment de dormir ?
@@ -214,6 +223,13 @@ Tu ouvres les yeux, il est 4 h passées. Deux minutes plus tard, tu calcules dé
 
 Note au matin l’heure approximative, ce que tu as remarqué au moment du réveil (bruit, envie d’uriner, gêne, pensée), puis ton état dans la journée. Ne te réveille pas exprès pour remplir le carnet. Par exemple : « Réveil vers 4 h, j’avais soif ; beaucoup de mal à repartir ; somnolence dans l’après-midi. » Si le problème dure, ces repères peuvent aider à en parler avec ton médecin [9].
 
+**Deux nuits, la même heure, pas la même suite.** Exemples fictifs de notes prises au matin :
+
+- **Mardi :** « Réveil vers 4 h, une porte a claqué. Je me suis rendormi facilement. Journée habituelle. »
+- **Vendredi :** « Réveil vers 4 h, je ne sais pas pourquoi. J’ai pensé à la réunion, puis je suis resté longtemps éveillé. J’ai piqué du nez l’après-midi. »
+
+Dans le premier cas, tu as repéré un bruit. Dans le second, tu ne sais pas ce qui t’a réveillé, mais tu sais ce qui a suivi. C’est utile de les noter séparément. Et si la fatigue te gêne en journée, tu peux montrer ces notes à ton médecin.
+
 ## Pourquoi se réveille-t-on à 4h du matin ?
 
 La fin de nuit contient moins de sommeil profond [1], mais l’heure seule ne dit pas ce qui t’a réveillé. Le bruit, le stress ou l’alcool peuvent jouer selon les nuits [3, 5]. Une remontée naturelle du cortisol ne permet pas de lui attribuer le réveil [4].
@@ -376,6 +392,8 @@ En sept étapes, des horaires réguliers jusqu'à la respiration lente une fois 
 5. **22 h 30, vide ta tête sur papier.** Prends 5 minutes pour écrire, très précisément, ce que tu as à faire dans les jours qui viennent. À l'Université Baylor, au Texas, des chercheurs ont fait dormir 57 jeunes adultes en bonne santé dans leur laboratoire du sommeil (étude de 2018, parue dans une revue de psychologie expérimentale). Ceux qui notaient leurs tâches à venir s'endormaient plus vite que ceux qui racontaient ce qu'ils avaient déjà fait. Et plus leur liste était détaillée, plus ils s'endormaient vite [6]. Si ta liste est longue tous les soirs, l'article sur la [charge mentale](/charge-mentale/) donne des pistes pour la partager et l'alléger.
 6. **22 h 45, prépare ta chambre.** Il faut qu'elle soit sombre et silencieuse, entre 18 et 20 °C, et aérée chaque jour [1][4]. La nuit, la température de ton corps descend toute seule [3]. Une chambre fraîche l'accompagne dans ce sens.
 7. **Au lit, respire lentement.** Inspire par le nez pendant environ 4 secondes, puis souffle doucement pendant environ 6 secondes, et continue quelques minutes. Ça fait à peu près 6 respirations par minute, un rythme qui sollicite le [nerf vague](/nerf-vague/). C'est précisément celui qu'a étudié l'Université allemande du sport de Cologne en 2022, en rassemblant 223 études dans une revue de neurosciences. D'après ce travail, la respiration lente augmente la variabilité cardiaque liée au système nerveux parasympathique, celui du repos [7]. Tu préfères la [technique de respiration 4-7-8 pour dormir](/respiration-pour-dormir/) ? Elle est expliquée pas à pas, avec ce que valent ses études. Si c'est plutôt ton corps qui reste crispé, la [relaxation musculaire progressive de Jacobson](/relaxation-jacobson/) peut remplacer ou suivre cette respiration.
+
+Les soirs où tu n’as pas envie de compter tes respirations, tu peux suivre [les deux soupirs guidés avant d’éteindre](/la-formation/#soir-1), en accès libre.
 
 Une dernière chose, qu'on oublie souvent. Va te coucher quand le sommeil se montre (tu bâilles, tes paupières tombent, tes yeux piquent), et pas avant [1][4].
 
@@ -2346,6 +2364,8 @@ Le soupir cyclique, lui, a été testé à l'Université Stanford, face à la re
 - Un questionnaire sur les effets du sommeil dans la journée, en revanche, n'a montré de différence dans aucun groupe [3].
 
 Le soupir cyclique t'aidera donc plutôt à faire redescendre la pression en fin de journée qu'à t'endormir.
+
+Pour découvrir le geste sans suivre tout le protocole de l’étude, essaie [la courte vidéo des deux soupirs guidés](/la-formation/#soir-1), sans inscription.
 
 ## Et la méthode militaire pour dormir ?
 
@@ -6655,3 +6675,255 @@ Oui s'ils sont réguliers et gênent ton sommeil ou tes journées, s'ils rejouen
 9. [Cognitive-behavioral self-help treatment for nightmares: a randomized controlled trial — Psychotherapy and Psychosomatics (Lancee et al., Université d'Utrecht), 2010](https://pubmed.ncbi.nlm.nih.gov/20829648/)
 10. [Trial of Prazosin for Post-Traumatic Stress Disorder in Military Veterans — New England Journal of Medicine (Raskind et al., Université de Washington et Veterans Affairs), 2018](https://pubmed.ncbi.nlm.nih.gov/29414272/)
 11. [Assessment and treatment of nocturnal panic attacks — Sleep Medicine Reviews (Craske & Tsao, Université de Californie à Los Angeles), 2005](https://pubmed.ncbi.nlm.nih.gov/15893248/)
+
+---
+
+# Comment s’endormir quand on rentre tard du travail ?
+
+Adresse : https://www.contactapaisement-mental.fr/rentrer-tard-travail-dormir/
+Mis à jour le 18 décembre 2026 — par Yacine
+
+Quand tu rentres tard du travail, **garde une version courte de ta routine** : prépare ce dont tu as besoin pour demain, baisse la lumière et passe à une activité calme si tu n’as pas encore sommeil. Tu n’as pas besoin de rattraper toute ta soirée avant de te coucher [1].
+
+## L'essentiel
+
+- Fais seulement ce qui évite un souci demain : réveil, clés ou sac.
+- Passe à une activité qui ne relance pas le travail.
+- Mets-toi au lit quand tu sens la somnolence arriver [1].
+
+## À peine rentré : ferme la journée, pas tous les dossiers
+
+Si tu repenses à un message ou à une tâche, écris une seule ligne : **« Demain, je commence par… »**. « Appeler Luc à 9 h » donne un point de reprise plus clair que « régler le dossier ». L’idée n’est pas de tenir un journal chaque soir : c’est de ne plus avoir à garder le rappel en tête.
+
+Mets ton réveil, pose ton téléphone et baisse l’éclairage. Si tu as faim, prends quelque chose qui te convient plutôt que de repousser ton coucher pour préparer un repas compliqué. Garde pour demain ce qui n’a pas vraiment besoin d’être réglé ce soir.
+
+> **Exemple fictif.** Inès rentre à 22 h 50 et s’apprête à rouvrir l’ordinateur pour « juste vérifier » un mail. Elle note « 9 h : relire le devis avant de répondre », prépare ses clés et lit deux pages dans le salon. Une fois les paupières lourdes, elle va au lit. Son repère n’est pas une heure à respecter : c’est le moment où elle commence à piquer du nez.
+
+## Fatigué mais pas somnolent : évite le bras de fer
+
+Être vidé et être sur le point de s’endormir, ce n’est pas toujours pareil. Si tu es déjà au lit et que l’agacement monte, l’Assurance maladie conseille de te lever un moment, **si tu peux le faire sans risque**, de faire quelque chose de calme et de retourner au lit quand l’envie de dormir revient. Pas besoin de consulter l’heure pour décider [1].
+
+Si le problème revient les soirs où tu finis tard, compare deux journées : avais-tu pris un café inhabituellement tard ? As-tu repris le travail une fois rentré ? Change **une seule chose** sur les prochains retours pour voir ce qui te convient.
+
+## Quand consulter ?
+
+Un retour particulièrement tardif ne suffit pas à définir une insomnie. Si tes difficultés se répètent et te gênent le lendemain, parle-en à ton médecin. Quelques notes sur les horaires de travail, de coucher et de lever peuvent aider à décrire ce que tu vis [2].
+
+## Questions fréquentes
+
+### Dois-je supprimer complètement ma routine du soir ?
+
+Non. Garde ce qui t’aide à passer du travail au repos et raccourcis le reste. Une routine que tu peux réellement faire les soirs chargés vaut mieux qu’une longue liste que tu regardes avec appréhension en rentrant.
+
+### Et si je rentre au lever du jour après un service de nuit ?
+
+C’est une situation différente : tu essaies de dormir le jour, quand la lumière et le bruit sont plus présents. Le guide pour [dormir le jour après le travail de nuit](/dormir-jour-travail-nuit-bruit/) traite précisément de ce cas.
+
+## Sources
+
+1. [Comment mieux dormir à l’âge adulte ? — Assurance maladie](https://www.ameli.fr/assure/sante/themes/insomnie-adulte/vivre-insomnie)
+2. [Insomnie : consultation et bilan médical — Assurance maladie](https://www.ameli.fr/assure/sante/themes/insomnie-adulte/diagnostic-evolution)
+
+---
+
+# Première nuit à l’hôtel : que faire quand tu dors mal ailleurs ?
+
+Adresse : https://www.contactapaisement-mental.fr/premiere-nuit-hotel-dormir-ailleurs/
+Mis à jour le 18 décembre 2026 — par Yacine
+
+La première nuit à l’hôtel, commence par changer ce qui te gêne vraiment : **un filet de lumière, un bruit régulier ou une chambre trop chaude**. Ensuite, retrouve un geste que tu fais déjà chez toi avant de dormir. Une mauvaise nuit ailleurs n’est pas à elle seule un signe d’insomnie et ne dit pas comment se passera la suivante [1][2].
+
+## L'essentiel
+
+- Repère les gênes concrètes de la chambre avant d’éteindre.
+- Reprends un repère familier plutôt que d’inventer une nouvelle routine.
+- Si tu te réveilles, évite de calculer combien de temps il te reste à dormir [1].
+
+## Fais le tour de la chambre avant de te coucher
+
+Éteins la lumière principale et regarde l’espace depuis le lit : est-ce le voyant de la télé qui t’attire l’œil, ou la lumière qui passe entre les rideaux ? Ferme les rideaux ou utilise un masque si tu en as un. Si la ventilation est trop bruyante, vois avec la réception si le réglage peut être modifié ou si une chambre plus calme est disponible.
+
+Des bouchons d’oreilles peuvent atténuer les bruits [1]. N’en porte pas si tu dois pouvoir entendre une alarme de sécurité ou veiller sur quelqu’un. Ne couvre pas les détecteurs. Il ne s’agit pas de recréer ta chambre à l’identique, mais d’enlever une ou deux gênes évitables.
+
+## Retrouve un geste familier, même si le lit a changé
+
+Quelques pages du livre que tu lis chez toi, ton t-shirt de nuit habituel ou le même moment calme après t’être lavé les dents : choisis **un repère que tu connais déjà**. Si tu commences à t’assoupir, tu peux éteindre sans finir ton chapitre.
+
+> **Exemple fictif.** Malo arrive à l’hôtel la veille d’un rendez-vous. La porte de l’ascenseur le réveille, et il attrape son téléphone à chaque bruit. Il règle son alarme, retourne le téléphone et lit sous la lampe du fauteuil jusqu’à ce qu’il ait envie de se recoucher. Le lendemain, il demande si une chambre loin de l’ascenseur se libère. Il n’essaie plus de régler le bruit en surveillant l’heure.
+
+## Si tu te réveilles : ne lance pas le compte à rebours
+
+Un « il ne me reste que quatre heures » peut devenir une deuxième source de tension. Si tu es franchement réveillé et que tu t’agaces dans le lit, lis un peu dans une lumière douce si tu peux te lever sans risque, puis recouche-toi quand la somnolence revient [1].
+
+## Quand consulter ?
+
+Parles-en à ton médecin si ces difficultés reviennent aussi chez toi ou à chaque déplacement et qu’elles pèsent sur tes journées. Pour décrire le problème, note où tu dormais, ce qui t’a réveillé et comment tu te sentais le lendemain [2].
+
+## Questions fréquentes
+
+### Pourquoi je dors moins bien la première nuit ailleurs ?
+
+Des chercheurs ont observé en laboratoire un effet de première nuit : certains aspects du sommeil changeaient pendant la première séance dans un environnement inhabituel. Cela ne permet pas de prédire ta nuit d’hôtel. Le bruit, la lumière et le stress du déplacement peuvent aussi jouer [1][3].
+
+### Est-ce la même chose que le décalage horaire ?
+
+Non. Tu peux être gêné dans une chambre inconnue sans quitter ta ville. Si tu as traversé plusieurs fuseaux, le changement d’heure locale peut aussi perturber tes repères. Rendre la chambre plus calme ne règle pas à lui seul le décalage.
+
+## Sources
+
+1. [Comment mieux dormir à l’âge adulte ? — Assurance maladie](https://www.ameli.fr/assure/sante/themes/insomnie-adulte/vivre-insomnie)
+2. [Insomnie : consultation et bilan médical — Assurance maladie](https://www.ameli.fr/assure/sante/themes/insomnie-adulte/diagnostic-evolution)
+3. [Night Watch in One Brain Hemisphere during Sleep Associated with the First-Night Effect in Humans — Tamaki et al., Current Biology, 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4864126/)
+
+---
+
+# Agenda du sommeil : quoi noter le matin ?
+
+Adresse : https://www.contactapaisement-mental.fr/agenda-du-sommeil/
+Mis à jour le 18 décembre 2026 — par Yacine
+
+Dans un agenda du sommeil, note chaque matin l’heure à laquelle tu as essayé de dormir, ton temps d’endormissement estimé, tes réveils nocturnes, ton heure de lever et ton ressenti au réveil. Remplis-le de mémoire : une estimation suffit. Le but est de mieux décrire tes nuits, pas de leur donner une note de réussite [1][2].
+
+## L'essentiel
+
+- Au matin, note les horaires, les réveils et ton ressenti, même après une bonne nuit.
+- En fin de journée, ajoute les siestes ou un moment de somnolence notable.
+- Compare plusieurs nuits, sans tirer de conclusion d’une seule ligne.
+
+## Comment remplir ton agenda du sommeil en une minute ?
+
+Commence par **l’heure à laquelle tu as essayé de dormir**. Si tu as lu au lit de 22 h à 22 h 40, note 22 h 40. Puis estime le temps avant l’endormissement : « environ 20 min » ou « plus d’une demi-heure » suffit. Tu as un doute ? Écris « ? » plutôt que d’inventer une heure [1][2].
+
+Ajoute les réveils dont tu te souviens, avec leur durée approximative si tu la connais. Puis distingue le **dernier réveil** de **l’heure du lever** : être éveillé à 6 h 20 et sortir du lit à 7 h, ce sont deux informations différentes. Pour finir, choisis un mot pour ton état au réveil : reposé, moyen ou fatigué.
+
+Le soir, complète la même ligne avec une sieste ou un assoupissement qui t’a marqué. Tu peux aussi noter une seule circonstance utile, par exemple un bruit dans la rue ou un retour tardif.
+
+## Un exemple d’agenda rempli sur trois nuits
+
+| Matin | Essai de sommeil → endormissement | Réveils dans la nuit | Dernier réveil / lever | Ressenti et contexte |
+| --- | --- | --- | --- | --- |
+| Lundi | 22 h 45 → environ 20 min | 1, quelques minutes | 6 h 40 / 6 h 50 | Moyen ; pas de sieste |
+| Mardi | 23 h 30 → environ 45 min | 2, durée incertaine | 6 h 15 / 6 h 50 | Fatigué ; sieste vers 13 h |
+| Mercredi | 22 h 50 → ? | Aucun souvenir | 6 h 45 / 6 h 50 | Reposé ; pas de sieste |
+
+*Exemple fictif, à recopier ou à adapter.* Dans ce tableau, la sieste du mardi est notée **après** la nuit décrite : elle ne peut pas expliquer les réveils qui l’ont précédée. Ce détail évite de lire à l’envers ce qui s’est passé.
+
+## Que regarder à la fin de la période ?
+
+Relis tes lignes en te posant une question : **qu’est-ce qui revient, y compris les jours où ça va mieux ?** Compare tes jours travaillés et tes jours de repos si tu en as. Un contexte répété donne une piste, pas la preuve d’une cause. Le Réseau Morphée propose idéalement de tenir un agenda durant 15 jours à trois semaines avant une consultation [2].
+
+## Quand consulter ?
+
+Si les mauvaises nuits se répètent et gênent ton quotidien, parles-en à ton médecin traitant. N’attends pas d’avoir un tableau complet. Apporte ce que tu as déjà noté : cela aide à décrire la difficulté, sans permettre de poser un diagnostic à lui seul [1].
+
+## Questions fréquentes
+
+### Dois-je regarder l’heure à chaque réveil ?
+
+Non. Remplis l’agenda le matin, à partir de tes souvenirs. Une durée approximative, ou « je ne sais pas », est plus utile qu’une heure inventée [2].
+
+### Puis-je utiliser une montre connectée ?
+
+Tu n’en as pas besoin pour remplir ce tableau. Note ce que tu as vécu : les horaires approximatifs, les réveils dont tu te souviens et la façon dont tu te sens le lendemain.
+
+## Sources
+
+1. [Insomnie : consultation et bilan médical — Assurance maladie](https://www.ameli.fr/assure/sante/themes/insomnie-adulte/diagnostic-evolution)
+2. [Comment explorer l’insomnie ? Agenda du sommeil — Réseau Morphée](https://reseau-morphee.fr/le-sommeil-et-ses-troubles-informations/insomnies-apnees/insomnie/comment-explorer-linsomnie)
+
+---
+
+# Une mauvaise nuit avant le travail : comment organiser ta journée ?
+
+Adresse : https://www.contactapaisement-mental.fr/mauvaise-nuit-avant-travail/
+Mis à jour le 18 décembre 2026 — par Yacine
+
+Après une mauvaise nuit avant le travail, sécurise d’abord ton trajet et les tâches qui exigent une forte vigilance. Ensuite, garde une priorité vraiment nécessaire, reporte ce que tu peux et desserre ton agenda. L’idée n’est pas de retrouver ton énergie habituelle à tout prix : c’est de passer la journée sans prendre de risque.
+
+## L'essentiel
+
+- Si tu luttes pour garder les yeux ouverts, ne conduis pas. Au volant, arrête-toi dès que tu peux le faire en sécurité [1].
+- Choisis une priorité. Pour un travail important sans risque physique, prévois une relecture.
+- Garde de la marge et évite de remplir ta soirée de tout ce que tu as reporté.
+
+## Fatigue ou somnolence : pourquoi la différence compte
+
+Tu peux te sentir vidé sans avoir envie de t’endormir. La somnolence, elle, se manifeste par une difficulté à rester éveillé ou des assoupissements. Des paupières lourdes ou des bâillements répétés au volant sont des signaux à prendre au sérieux [1][2].
+
+Si tu somnoles déjà chez toi, organise un autre trajet : transports, une personne qui peut conduire ou une arrivée décalée si c’est possible. Si tu es déjà sur la route, ne cherche pas à gagner quelques kilomètres avec du café, de la musique ou une fenêtre ouverte. L’objectif immédiat est de t’arrêter en sécurité [1]. Si ton travail implique un véhicule, une machine ou un geste où un manque de vigilance pourrait blesser quelqu’un, signale le problème et demande un aménagement plutôt que d’essayer de compenser.
+
+## Trie la journée en trois lignes : garder, sécuriser, décaler
+
+**Garder :** une chose qui doit vraiment avancer aujourd’hui. Formule un résultat concret plutôt qu’un gros bloc : « envoyer la version relue » plutôt que « avancer sur le dossier ».
+
+**Sécuriser :** les décisions ou les envois où une erreur te coûterait du temps. Mets un temps de relecture dans ton agenda avant l’envoi ou demande à quelqu’un de vérifier un point précis.
+
+**Décaler :** un rendez-vous facultatif ou une tâche qui peut bouger sans conséquence. Si ton horaire ne dépend pas de toi, demande un réglage simple : « Est-ce que je peux traiter d’abord les demandes courantes et laisser la vérification pour demain ? »
+
+> **Exemple fictif.** Inès commence à piquer du nez au petit-déjeuner et prend le tram plutôt que sa voiture. Au travail, elle garde le dossier de midi, demande une relecture des chiffres et décale une réunion de préparation. Avant de partir, elle écrit la prochaine action sur le dossier pour ne pas l’avoir en tête toute la soirée.
+
+## Quand consulter ?
+
+Si tu t’assoupis régulièrement en journée, même quand tu dors suffisamment, ou si la somnolence perturbe ton travail ou tes trajets, parles-en à ton médecin traitant. Des notes sur tes horaires et sur les moments où tu t’endors peuvent aider à préciser la situation [2].
+
+## Questions fréquentes
+
+### Dois-je maintenir toutes mes réunions ?
+
+Si tu as la main sur ton agenda, garde celles où une décision est attendue ou où tu es indispensable. Pour une simple mise à jour, propose un message écrit ou une autre date.
+
+### Puis-je conduire si je suis somnolent mais que mon trajet est court ?
+
+Non. Si tu es somnolent avant de partir, choisis une autre solution. Si ça arrive en roulant, arrête-toi dès que tu peux le faire en sécurité [1].
+
+## Sources
+
+1. [Comment préserver sa capacité à conduire en sécurité ? — Sécurité routière](https://www.securite-routiere.gouv.fr/sites/default/files/2026-03/nv_depliant_sante_et_conduite-exe_v251107.pdf#page=2)
+2. [Somnolence et endormissements dans la journée : que faire ? — Assurance maladie](https://www.ameli.fr/assure/sante/themes/somnolence-diurne/que-faire-somnolence)
+
+---
+
+# Dormir avec quelqu’un qui ronfle : quoi faire cette nuit ?
+
+Adresse : https://www.contactapaisement-mental.fr/dormir-avec-quelqu-un-qui-ronfle/
+Mis à jour le 18 décembre 2026 — par Yacine
+
+Pour dormir avec quelqu’un qui ronfle, commence par séparer deux problèmes : **le bruit qui te réveille ce soir** et **le ronflement qui se répète**. Tu peux te mettre au calme pour protéger ta nuit. Si tu entends des pauses respiratoires ou des reprises de souffle qui ressemblent à un étouffement, n’en reste pas aux bouchons : parle de ce que tu as remarqué à la personne, pour qu’elle en discute avec son médecin [2][3].
+
+## L'essentiel
+
+- Pour cette nuit, choisis une solution simple : des bouchons bien tolérés si tu n’as pas d’alerte à entendre, ou un autre couchage si vous en avez un [1].
+- Le lendemain, décris ce que tu as entendu et son effet sur ta nuit, sans poser de diagnostic.
+- Des pauses respiratoires répétées, des reprises de souffle brusques ou une somnolence marquée en journée justifient d’en parler au médecin [2][3].
+
+## Cette nuit : fais le plus simple, pas le plus parfait
+
+Si le bruit est le seul problème sur le moment, les bouchons d’oreilles sont une option [1]. Essaie-les seulement s’ils sont confortables et si tu n’as pas besoin d’entendre une alerte, un enfant ou quelqu’un dont tu as la charge. S’il y a un autre couchage, vous pouvez aussi vous mettre d’accord pour l’utiliser ponctuellement. L’objectif, cette nuit, est de dormir, pas de trancher une question de couple à 2 h du matin.
+
+**Exemple fictif :** tu as une alarme importante à entendre et tu partages une chambre d’hôtel sans couchage séparé. Plutôt que de pousser le volume d’un bruit de fond, vous pouvez voir si le ronflement est moins gênant quand l’autre se tourne sur le côté, si cette position lui convient. Le NHS propose cette position comme une piste, pas comme un traitement universel [1].
+
+Si tu restes éveillé même quand la chambre redevient calme, distingue le déclencheur du reste : le bruit a pu te réveiller, mais ce sont peut-être maintenant les pensées qui te tiennent éveillé. Voici des [repères pour un réveil au milieu de la nuit](/reveil-4h-du-matin/).
+
+## Le lendemain : décris la nuit en deux phrases
+
+Évite de commencer par « tu ronfles trop ». Essaie plutôt : « Je me suis réveillé trois fois et je suis à plat ce matin. Est-ce qu’on se met d’accord sur un plan pour ce soir ? » Si tu as remarqué une pause suivie d’une forte reprise de souffle, dis-le simplement : c’est une observation utile à transmettre au médecin, pas une preuve d’apnée [2][3].
+
+## Quand consulter ?
+
+Si le ronflement perturbe régulièrement le sommeil ou la vie de l’un de vous, le médecin traitant peut aider à faire le point. Des pauses respiratoires observées, des réveils avec sensation d’étouffement ou une somnolence importante en journée sont des raisons de consulter [2][3]. Un proche peut décrire ce qu’il a entendu ; il n’a pas à veiller toute la nuit pour surveiller ou compter les pauses.
+
+## Questions fréquentes
+
+### Est-ce que tout ronflement indique une apnée du sommeil ?
+
+Non. Un ronflement peut exister sans apnée. Les pauses observées, les reprises de souffle et la somnolence en journée méritent un avis médical, même si on ne sait pas toute la nuit ce qui se passe [2][3].
+
+### Les bouchons d’oreilles règlent-ils le problème ?
+
+Ils peuvent atténuer le bruit pour la personne qui partage le lit, mais ils ne traitent pas le ronflement ni une éventuelle apnée [1][3]. Si la gêne revient nuit après nuit, mieux vaut en parler plutôt que d’augmenter le volume d’un bruit de fond.
+
+## Sources
+
+1. [Ronflement : gestes du quotidien et quand consulter — NHS](https://www.nhs.uk/symptoms/snoring/)
+2. [Ronflement de l’adulte : que faire et quand consulter ? — Assurance maladie](https://www.ameli.fr/assure/sante/themes/ronflements/bons-relexes)
+3. [Symptômes et diagnostic de l’apnée du sommeil — Assurance maladie](https://www.ameli.fr/node/392)
