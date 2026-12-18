@@ -6,6 +6,8 @@ maj: 2026-10-29
 ---
 Inspire 4 secondes, expire 6 secondes : 6 respirations par minute. Ces trois audios gratuits de respiration guidée, sans voix, te guident avec de vrais bols chantants sur une musique douce, à écouter les yeux fermés, même au lit.
 
+Les durées de 3, 5 et 10 minutes désignent le temps de respiration guidée. Avec le début musical et le fondu final, les fichiers durent environ 3 min 22 s, 5 min 22 s et 10 min 22 s.
+
 {{AUDIOS}}
 
 ## Comment utiliser ces audios ?
@@ -24,7 +26,7 @@ Respire sans forcer. Si tu te sens mal à l'aise ou si la tête te tourne, repre
 | Audio | Quand l'écouter | Ce qu'il contient |
 |---|---|---|
 | 3 minutes | Une montée de stress, une pause au travail | 18 respirations guidées |
-| 5 minutes | Le soir, avant de te coucher | 30 respirations guidées, la durée testée par l'Université Stanford [3] |
+| 5 minutes | Le soir, avant de te coucher | 30 respirations guidées |
 | 10 minutes | Au lit, pour t'endormir | 60 respirations guidées, des bols qui s'adoucissent dans le dernier tiers |
 
 ## Pourquoi respirer à 6 respirations par minute ?
