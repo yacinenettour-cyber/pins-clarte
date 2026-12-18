@@ -1669,7 +1669,7 @@ def lecteurs_audio():
         cycles = minutes * 6
         # Transcription (RGAA 4.1) : l'audio n'a pas de voix, son déroulé complet est décrit en texte.
         adoucis = " Dans le dernier tiers, les bols deviennent plus doux." if minutes == 10 else ""
-        transcription = (f"Audio sans voix de {minutes} minutes. Pendant les {DEBUT_CYCLES} premières secondes, la musique de détente "
+        transcription = (f"{minutes} minutes de respiration guidée, sans voix. Pendant les {DEBUT_CYCLES} premières secondes, la musique de détente "
                          f"(piano, harpe et synthétiseur doux) joue seule. Viennent ensuite {cycles} respirations de 10 secondes : "
                          f"un bol chantant clair marque le début de l'inspiration (4 secondes), puis un bol plus grave le début "
                          f"de l'expiration (6 secondes).{adoucis} À la fin, la musique s'éteint en fondu et un dernier bol résonne longuement.")
@@ -1690,7 +1690,7 @@ def construire_respiration():
     objets = [{"@context": "https://schema.org", "@type": "AudioObject", "name": f"Respiration guidée 4-6 — {m} minutes",
                "description": f"Respiration lente guidée sur une musique de détente, sans voix : inspirer 4 secondes, expirer 6 secondes, {m * 6} respirations.",
                "contentUrl": f"{URL}/audio/respiration-4-6-{m}-min.mp3", "encodingFormat": "audio/mpeg",
-               "duration": f"PT{m}M", "inLanguage": SITE["langue"], "isAccessibleForFree": True,
+               "duration": f"PT{m}M22S", "inLanguage": SITE["langue"], "isAccessibleForFree": True,
                "creator": {"@id": URL + "/#organisation"},
                "contributor": {"@type": "Person", "name": "Kevin MacLeod", "url": "https://incompetech.com/"},
                "license": "https://creativecommons.org/licenses/by/4.0/"} for m, _ in AUDIOS]
