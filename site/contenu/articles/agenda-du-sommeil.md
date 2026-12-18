@@ -33,6 +33,10 @@ Le soir, complète la même ligne avec une sieste ou un assoupissement qui t’a
 
 *Exemple fictif, à recopier ou à adapter.* Dans ce tableau, la sieste du mardi est notée **après** la nuit décrite : elle ne peut pas expliquer les réveils qui l’ont précédée. Ce détail évite de lire à l’envers ce qui s’est passé.
 
+**Une ligne à copier dans les notes de ton téléphone :**
+
+> Date : … · J’ai essayé de dormir à … · Endormissement estimé : … · Réveils (nombre et durée approximative) : … · Dernier réveil : … · Lever : … · État au réveil : … · À ajouter plus tard : sieste ou coup de fatigue …
+
 ## Que regarder à la fin de la période ?
 
 Relis tes lignes en te posant une question : **qu’est-ce qui revient, y compris les jours où ça va mieux ?** Compare tes jours travaillés et tes jours de repos si tu en as. Un contexte répété donne une piste, pas la preuve d’une cause. Le Réseau Morphée propose idéalement de tenir un agenda durant 15 jours à trois semaines avant une consultation [2].

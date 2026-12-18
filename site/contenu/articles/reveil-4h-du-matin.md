@@ -32,7 +32,7 @@ Note au matin l’heure approximative, ce que tu as remarqué au moment du réve
 - **Mardi :** « Réveil vers 4 h, une porte a claqué. Je me suis rendormi facilement. Journée habituelle. »
 - **Vendredi :** « Réveil vers 4 h, je ne sais pas pourquoi. J’ai pensé à la réunion, puis je suis resté longtemps éveillé. J’ai piqué du nez l’après-midi. »
 
-Dans le premier cas, tu as repéré un bruit. Dans le second, tu ne sais pas ce qui t’a réveillé, mais tu sais ce qui a suivi. C’est utile de les noter séparément. Et si la fatigue te gêne en journée, tu peux montrer ces notes à ton médecin.
+Dans le premier cas, tu as repéré un bruit. Dans le second, tu ne sais pas ce qui t’a réveillé, mais tu sais ce qui a suivi. C’est utile de les noter séparément. Et si la fatigue te gêne en journée, tu peux montrer ces notes à ton médecin. Pour comparer plusieurs nuits sans repartir de zéro, reprends la [ligne à recopier dans l’agenda du sommeil](/agenda-du-sommeil/#un-exemple-dagenda-rempli-sur-trois-nuits).
 
 ## Pourquoi se réveille-t-on à 4h du matin ?
 
