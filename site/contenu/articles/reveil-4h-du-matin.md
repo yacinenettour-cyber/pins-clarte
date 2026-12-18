@@ -27,6 +27,13 @@ Tu ouvres les yeux, il est 4 h passées. Deux minutes plus tard, tu calcules dé
 
 Note au matin l’heure approximative, ce que tu as remarqué au moment du réveil (bruit, envie d’uriner, gêne, pensée), puis ton état dans la journée. Ne te réveille pas exprès pour remplir le carnet. Par exemple : « Réveil vers 4 h, j’avais soif ; beaucoup de mal à repartir ; somnolence dans l’après-midi. » Si le problème dure, ces repères peuvent aider à en parler avec ton médecin [9].
 
+**Deux nuits, la même heure, pas la même suite.** Exemples fictifs de notes prises au matin :
+
+- **Mardi :** « Réveil vers 4 h, une porte a claqué. Je me suis rendormi facilement. Journée habituelle. »
+- **Vendredi :** « Réveil vers 4 h, je ne sais pas pourquoi. J’ai pensé à la réunion, puis je suis resté longtemps éveillé. J’ai piqué du nez l’après-midi. »
+
+Dans le premier cas, tu as repéré un bruit. Dans le second, tu ne sais pas ce qui t’a réveillé, mais tu sais ce qui a suivi. C’est utile de les noter séparément. Et si la fatigue te gêne en journée, tu peux montrer ces notes à ton médecin.
+
 ## Pourquoi se réveille-t-on à 4h du matin ?
 
 La fin de nuit contient moins de sommeil profond [1], mais l’heure seule ne dit pas ce qui t’a réveillé. Le bruit, le stress ou l’alcool peuvent jouer selon les nuits [3, 5]. Une remontée naturelle du cortisol ne permet pas de lui attribuer le réveil [4].
