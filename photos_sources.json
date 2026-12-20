@@ -9537,11 +9537,11 @@
   "url": "https://images.unsplash.com/flagged/photo-1555697752-da25a4b1025b?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 950,
-  "statut": "à trier"
+  "statut": "refusée le 20/12/2026 : homme détendu en plein jour, n'évoque pas l'endormissement du soir ; supprimée de photos_attente/"
  },
  "unsplash-PdPfWNW_GTM.jpg": {
   "theme": "sommeil",
-  "description": "personne allongée sous une couverture (candidate pour l'article « sursauts à l'endormissement » du site, 20/12/2026)",
+  "description": "personne recroquevillée sous une couette blanche, face à une grande baie vitrée donnant sur des arbres, à la tombée du jour (candidate pour l'article « sursauts à l'endormissement » du site, 20/12/2026)",
   "source": "Unsplash",
   "page": "https://unsplash.com/photos/PdPfWNW_GTM",
   "photographe": "Tatiana Rodriguez",
@@ -9549,7 +9549,8 @@
   "url": "https://images.unsplash.com/photo-1586294310477-243d2beb0be1?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 933,
-  "statut": "à trier"
+  "statut": "fonds/unsplash-PdPfWNW_GTM.jpg : article « sursaut-endormissement » du site (20/12/2026), réservée au site ; empreinte 16×16 comparée à 727 images (fonds/, site/, images_etsy/), la plus proche à 98/256 (sans rapport)",
+  "fichier": "fonds/unsplash-PdPfWNW_GTM.jpg"
  },
  "unsplash-G2VLwfSKs3I.jpg": {
   "theme": "sommeil",
@@ -9561,7 +9562,7 @@
   "url": "https://images.unsplash.com/photo-1555933181-038d59e79ea7?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 935,
-  "statut": "à trier"
+  "statut": "refusée le 20/12/2026 : homme torse nu, trop suggestif (règle : rien de suggestif) ; supprimée de photos_attente/"
  },
  "unsplash-hVdSfaCqH4s.jpg": {
   "theme": "sommeil",
@@ -9573,7 +9574,7 @@
   "url": "https://images.unsplash.com/photo-1631653646920-e1061dd84f16?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 933,
-  "statut": "à trier"
+  "statut": "refusée le 20/12/2026 : main floue au premier plan, cadrage déroutant pour l'article ; supprimée de photos_attente/"
  },
  "unsplash-0AAwfffNYYQ.jpg": {
   "theme": "sommeil",
@@ -9585,7 +9586,7 @@
   "url": "https://images.unsplash.com/photo-1698276575187-b6a4d80ebc0b?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 890,
-  "statut": "à trier"
+  "statut": "refusée le 20/12/2026 : femme éveillée au soleil du matin, hors sujet (endormissement du soir) ; supprimée de photos_attente/"
  },
  "unsplash-RJkwTv3G5DU.jpg": {
   "theme": "sommeil",
@@ -9597,7 +9598,7 @@
   "url": "https://images.unsplash.com/photo-1709546786438-e790f42d7e5e?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 933,
-  "statut": "à trier"
+  "statut": "refusée le 20/12/2026 : lumière violette très sombre, personne qui paraît jeune ; supprimée de photos_attente/"
  },
  "unsplash-pSGmANK36LQ.jpg": {
   "theme": "sommeil",
@@ -9609,6 +9610,6 @@
   "url": "https://images.unsplash.com/photo-1567112379645-ac968af1e220?ixlib=rb-4.1.0&w=1400&q=85&fm=jpg&fit=max",
   "largeur": 1400,
   "hauteur": 933,
-  "statut": "à trier"
+  "statut": "refusée le 20/12/2026 : gros plan d'un visage avec une bretelle visible, moins adapté (rien de suggestif) ; supprimée de photos_attente/"
  }
 }

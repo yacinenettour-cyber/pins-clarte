@@ -363,6 +363,12 @@
       "image": "pexels-6943437.jpg",
       "alt": "Femme éveillée dans son lit en pleine nuit",
       "credit": "Photo : Pexels"
+    },
+    "sursaut-endormissement": {
+      "categorie": "sommeil",
+      "image": "unsplash-PdPfWNW_GTM.jpg",
+      "alt": "Personne recroquevillée sous une couette blanche, face à une grande baie vitrée donnant sur des arbres, à la tombée du jour",
+      "credit": "Photo : Tatiana Rodriguez / Unsplash"
     }
   },
   "formation": {
@@ -481,6 +487,10 @@
         [
           "Le même mauvais rêve revient et te réveille la nuit",
           "cauchemars-a-repetition"
+        ],
+        [
+          "Ton corps sursaute au moment où tu t'endors",
+          "sursaut-endormissement"
         ],
         [
           "Tu sens que le stress abîme tes nuits",
