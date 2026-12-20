@@ -2074,3 +2074,50 @@ n'étaient qu'une ligne de tableau dans « Charge mentale » et « Cortisol horm
 - **Constat à signaler** : depuis le 27/10 (« Moins mais mieux »), `pins.yml` ne publie que les formats illustrés (`FORMATS_ILLUSTRES`) ; les épingles
   écrites avec les articles depuis (sans champ `format`, comme les deux de ce jour) restent donc en banque tant qu'on ne leur fabrique pas d'image
   illustrée.
+
+### 20/12/2026 — Article « Sursaut à l'endormissement » (créneau du dimanche 20/12)
+
+- **Rattrapage** : la dernière exécution de cette tâche (14/12) laissait 1 créneau en retard (lundi 14/12), puis les créneaux des 15, 16 et 17/12
+  n'ont pas eu d'article de cette tâche. Entre-temps, une autre session a publié 8 articles sommeil sur le site (`e6c36ba` du 17/12 : 3 articles ;
+  `c12f585` du 18/12 : 5 guides), en ligne et reliés au maillage. Décision : ils comptent pour les 4 créneaux des 14 à 17/12 (le rythme de 5 par
+  semaine est dépassé, et 4 articles de plus d'un coup sur des sujets sommeil voisins auraient surtout risqué la cannibalisation) ; un seul article
+  ce soir, celui du jour. **0 créneau en retard.** Constat à signaler : ces 8 articles ne figurent pas dans ce journal, sont courts (533 à 960 mots,
+  2 à 5 sources) et 7 sur 8 échouent au contrôle de style (`controle_style_article.py` : deux-points en série pour 5, « si tu » répété pour 1,
+  presque aucune phrase courte pour 1 ; seul `impossible-dormir-lever-tot` passe) : à reprendre lors des journées d'amélioration.
+- **Article** : `/sursaut-endormissement/` (thème Mieux dormir), mot-clé « sursaut endormissement » (suggestions Google du 20/12 : « sursaut
+  endormissement adulte, cause, stress, cœur, soubresauts endormissement, pourquoi sursaut endormissement », « secousse hypnique danger, traitement,
+  cœur, à répétition », « je sursaute en m'endormant ») ; aucune page ne visait ces recherches (« Hypervigilance » parle des sursauts de la journée).
+  Angle : définition (myoclonie hypnique physiologique), fréquence et vécu, lien avec stress et anxiété sans causalité, déclencheurs supposés non
+  prouvés, nicotine et antidépresseurs (cas isolés, dit), tableau sursaut / secousses amplifiées / jambes sans repos / mouvements périodiques / tête
+  qui explose / crise nocturne, se rendormir sans guetter, médicaments (clonazépam réservé aux cas sévères, sur prescription), quand consulter ;
+  guide sommeil avec pont honnête (« ne traite pas les secousses elles-mêmes »).
+- **Sources** (10), vérifiées une par une dans PubMed (efetch par Firecrawl) ou sur la page officielle : Grünberger 2026 (Université de Salzbourg,
+  PLOS Mental Health ; texte intégral lu : 194 adultes, 96 avec sursauts hebdomadaires, pourcentages de symptômes, 60-70 % et 10 % cités d'après la
+  classification internationale, déclencheurs « jamais vérifiés de façon systématique »), Manuel MSD « Myoclonies » (mars 2026), Chokroverty 2013
+  (JFK Medical Center et Seton Hall ; 10 personnes), Cuellar 2015 (Université d'Alabama), Kumar 2023 (hôpitaux universitaires indiens ; 4 cas),
+  Houter 2026 (Vrije Universiteit Amsterdam et OLVG ; snus), Sharpless 2015 (Université d'État de Washington ; 211 étudiants, 18 %), Espie 2006
+  (Université de Glasgow), Ameli jambes sans repos (17/04/2026), Baldelli et Provini 2021 (Université de Bologne). Chiffres retirés à la relecture
+  car non lus dans les sources : « plusieurs soirs par semaine », « ça retombe en quelques minutes ».
+- **Style** : `controle_style_article.py` : OK, 0 alerte (1 737 mots, 111 phrases) dès le 1er passage. Relecture à la main : « trois chercheuses »
+  remplacé (genre non connu), « jamais pendant le sommeil profond » nuancé (« d'après les enregistrements publiés »), exemple « Karim » présenté comme
+  exemple, une scène par partie.
+- **Photo** : `fonds/unsplash-PdPfWNW_GTM.jpg` (Tatiana Rodriguez, Unsplash, gratuite) : personne recroquevillée sous une couette face à une baie
+  vitrée, à la tombée du jour. 6 autres candidates refusées (torse nu, personne qui paraît jeune, bretelle visible, plein jour, matin, cadrage),
+  motifs dans `photos_sources.json`, supprimées de `photos_attente/` (téléchargement par `photos.yml`). Empreinte 16×16 comparée à 727 images : la
+  plus proche à 98/256. Réservée au site (liste `photos` et `sources` de `photos_utilisees_hors_historique.json`), hors `fonds_themes.json`.
+  Remarque : `outils/photos_uniques.py` ne lit que la liste `photos` ; les photos d'articles récentes n'étaient inscrites que dans `sources`
+  (protégées seulement parce qu'elles sont hors `fonds_themes.json`).
+- **Liens** : depuis « Angoisse le soir » (partie crise nocturne), « Hypervigilance » (Pour aller plus loin) et la page thème (« Par où
+  commencer ») ; l'article renvoie vers « Café », « Respiration pour dormir », « Palpitations », « Ruminations le soir », « Hypervigilance »,
+  « Angoisse le soir » et les ressources d'urgence. Les deux articles modifiés restent OK au contrôle de style.
+- **Vérifications** : titre 56 caractères, description 141, uniques sur 73 pages ; 0 lien interne cassé ; Nu (html5validator) : seulement
+  `fetchpriority` et `span` dans `summary`, déjà connus ; axe-core 4.10 : 0 violation en clair et en sombre (4 pages) ; 320 px sans débordement.
+  Publié (gh-pages), page en ligne vérifiée par Firecrawl (200, titre, image de partage). IndexNow : proxy de la session refusé, appel par Firecrawl
+  en échec : à demander dans la Search Console.
+- **Épingles** : aucune épingle non publiée ne traite du sujet (« Secousses à l'endormissement : pourquoi tu sursautes » est déjà publiée).
+  1 écrite, angle « se rendormir » : « Sursaut en s'endormant : 4 gestes pour te rendormir » (51 caractères, thème sommeil, 4 points courts,
+  `description` 472 et `description_article` 487 caractères, corps 392 et 407, 8 hashtags, fins uniques ; anti-doublons : pas de doublon).
+  `ARTICLES_SITE` complété ; harnais : bon lien sans guide, avec guide, avec 20 liens d'articles sur 14 jours ; YAML valide. `verifier_banque.py` :
+  0 doublon (318 titres). Comme les précédentes, elle n'a pas de `format` illustré et restera en banque tant qu'on ne lui fabrique pas d'image.
+- **Sujets** : n° 31 fait ; 2 ajoutés d'après les suggestions Google du 20/12 (n° 42 « paralysie du sommeil cause », n° 43 « mains moites
+  stress ») : 12 sujets restent « à écrire ».
