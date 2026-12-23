@@ -1,12 +1,18 @@
 ---
-titre: Exercices de respiration : minuteur de cohérence cardiaque
-titre_seo: Cohérence cardiaque et respiration carrée : minuteur gratuit
-description: Minuteur gratuit avec bols chantants et musique douce : cohérence cardiaque (5-5), respiration carrée et 4-7-8, et ce qu'en disent les études.
-maj: 2026-10-13
+titre: Cohérence cardiaque gratuite : minuteur de respiration
+titre_seo: Cohérence cardiaque gratuite : minuteur 5 min sans inscription
+description: Lance 5 minutes de cohérence cardiaque en ligne : cercle visuel, bols chantants ou sans son. Gratuit, sans compte, sur téléphone et ordinateur.
+maj: 2026-12-23
 ---
-Appuie sur « Commencer » et suis le cercle : il grandit quand tu inspires, rétrécit quand tu expires. La cohérence cardiaque, réglée par défaut, est la plus étudiée : autour de 6 respirations par minute, la variabilité cardiaque liée au nerf vague augmente [1].
+Le minuteur est gratuit et prêt pour une séance de **5 minutes de cohérence cardiaque**, sans inscription ni installation. Appuie sur « Commencer » : inspire doucement quand le cercle grandit, expire quand il rétrécit. Cinq secondes dans chaque sens, soit 6 respirations par minute. Si ce rythme te gêne, reprends une respiration naturelle. Tu peux aussi choisir 1 ou 3 minutes, avec les bols chantants, une musique douce ou sans son.
+
+La cohérence cardiaque est la technique proposée par défaut : autour de 6 respirations par minute, la variabilité cardiaque liée au nerf vague augmente pendant et après l’exercice [1].
 
 {{EXERCICES}}
+
+## Cohérence cardiaque 5 minutes : à quel moment l'utiliser ?
+
+Choisis un moment où tu n'as rien à surveiller : assis au calme avant une réunion, après le travail ou avant de commencer ta routine du soir. Une séance courte peut être plus facile à intégrer à tes journées. Ne cherche pas à inspirer le plus d'air possible ; le souffle doit rester confortable. Si tu préfères garder l'écran éteint, retrouve les [trois audios gratuits à télécharger](/respiration-guidee/).
 
 ## Quel exercice de respiration choisir ?
 
@@ -52,6 +58,10 @@ La respiration lente aide à traverser un moment de stress, mais elle ne soigne 
 En cas d'urgence (douleur dans la poitrine, essoufflement inhabituel, malaise), appelle le 15 ou le 112 [5]. Si tu as des pensées suicidaires, appelle le 3114, gratuit, 24 h/24 [6].
 
 ## Questions fréquentes
+
+### Puis-je faire la cohérence cardiaque gratuitement sur mon téléphone ?
+
+Oui. Le minuteur fonctionne dans le navigateur, sans créer de compte. Il propose trois durées (1, 3 ou 5 minutes) et des repères visuels ou sonores. Rien n'est enregistré par l'outil.
 
 ### Combien de temps faut-il pratiquer ?
 

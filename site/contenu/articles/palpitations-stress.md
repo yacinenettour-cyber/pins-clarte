@@ -1,12 +1,12 @@
 ---
 titre: Palpitations et stress : pourquoi le cœur s'emballe et que faire
-titre_seo: Palpitations et stress : que faire, quand consulter ?
-description: Cœur qui s’emballe, coups forts ou battements irréguliers : comment décrire tes palpitations et reconnaître les situations où demander un avis médical.
+titre_seo: Palpitations cardiaques et stress : que faire, quand consulter ?
+description: Palpitations au repos, après un stress ou la nuit : quels signes noter, quand consulter ou appeler le 15 ? Des repères sourcés et une fiche à recopier.
 slug: palpitations-stress
 mot_cle: palpitations stress
 guide: sommeil
 date: 2026-11-08
-maj: 2026-12-18
+maj: 2026-12-23
 image: Femme assise sur un canapé gris, les mains jointes posées sur le genou
 ---
 ## L'essentiel
@@ -81,9 +81,24 @@ D'abord, vérifier qu'il n'y a aucun signe d'urgence [2]. Ensuite, observer, ral
 
 - **Note ce qui se passe.** Est-ce que ça a commencé d'un coup ou peu à peu, combien de temps ça dure, est-ce que les battements te semblent réguliers, est-ce que ça arrive au repos ou à l'effort, après un stress ou une crise d'angoisse ? Ce sont les questions que propose l'Assurance maladie [2].
 - **Mesure si tu peux.** Avec un tensiomètre, note ta fréquence cardiaque pendant les palpitations. Une montre connectée qui fait un court enregistrement du cœur peut aussi servir [2]. C'est précieux, car l'électrocardiogramme fait au cabinet tombe rarement au moment des palpitations [3].
-- **Ralentis ta respiration.** L'Assurance maladie conseille la relaxation et les exercices respiratoires pour réduire le stress et l'anxiété quand ils sont en cause [2]. La [respiration carrée](/respiration-carree/) ou le [minuteur de respiration](/exercices-respiration/) du site donnent un rythme à suivre.
+- **Respire normalement, sans forcer.** Si un médecin a écarté une autre cause et que le stress est bien en jeu, la relaxation et les exercices respiratoires peuvent aider à réduire l'anxiété [2]. Une fois l'épisode passé, tu peux essayer le [minuteur de cohérence cardiaque gratuit](/exercices-respiration/) sans retenir ton souffle. Ne retarde pas une consultation pour faire cet exercice.
 
 Si un médecin a déjà identifié la cause des épisodes et t’a donné des consignes, suis-les. N’essaie pas seul une manœuvre destinée à un trouble du rythme non diagnostiqué.
+
+### Une note à recopier pour ton rendez-vous
+
+Quand tu ne ressens plus rien, il est parfois difficile de raconter ce qui s'est passé. L'Assurance maladie recommande de décrire le début, la durée, la fréquence et les circonstances de l'épisode [2]. Voici un modèle à garder dans ton téléphone, sans attendre de le remplir en cas d'urgence.
+
+| À noter | Exemple fictif |
+|---|---|
+| Date et heure | Mardi, vers 15 h |
+| Début, fin, durée | Début soudain, environ deux minutes |
+| Sensation | Coups forts et rapprochés, rythme difficile à décrire |
+| Situation | Assis, après un café, message de travail stressant |
+| Autres signes | À compléter : malaise, douleur, essoufflement, ou aucun signe remarqué |
+| Pouls ou tracé, si tu en disposes | À joindre sans chercher à interpréter le résultat |
+
+Une note comme celle-ci aide à décrire les faits, pas à déterminer si ton cœur va bien. Si les palpitations reviennent, prends rendez-vous chez ton médecin [2][4]. En cas de signe d'alerte, appelle le 15 ou le 112.
 
 ### Au quotidien
 

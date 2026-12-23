@@ -1,12 +1,12 @@
 ---
 titre: Symptômes physiques du stress : les signes, de la tête au ventre
-titre_seo: Symptômes du stress : les signes physiques à repérer
-description: Tensions, tête lourde, ventre noué, sommeil perturbé : repère les signes physiques du stress et ceux qui justifient un avis médical ou un appel urgent.
+titre_seo: Symptômes du stress : signes physiques et quand consulter
+description: Mal de tête, tensions, palpitations, ventre noué, fatigue : tableau des symptômes physiques du stress, repères pour les décrire et signes d'alerte.
 slug: symptomes-physiques-du-stress
 date: 2026-10-15
 mot_cle: symptômes physiques du stress
 guide: sommeil
-maj: 2026-12-18
+maj: 2026-12-23
 image: Personne de dos dans un champ au coucher du soleil, une main posée sur la nuque tendue
 ---
 ## L'essentiel
@@ -48,6 +48,12 @@ Ils touchent surtout la tête, les muscles, le cœur, la respiration, le ventre 
 | Ventre | Coliques, appétit et digestion perturbés, nausées [1][2][8] | Sang dans les selles, selles noires, perte de poids sans le vouloir, fièvre : médecin rapidement [9] |
 | Défenses | Rhumes plus fréquents en période de stress prolongé [10][11] | Symptômes qui durent ou t'inquiètent : médecin traitant, seul à pouvoir écarter une autre cause [2] |
 | Sommeil et énergie | Troubles du sommeil, fatigue, somnolence dans la journée [1][2] | Symptômes qui durent ou t'inquiètent : médecin traitant [2] |
+
+## Quels sont les autres symptômes du stress ?
+
+Les signes ne sont pas uniquement physiques. Selon l'INRS, ils peuvent aussi toucher les émotions (irritabilité, anxiété), la concentration et la manière dont on se comporte (par exemple, s'isoler ou changer ses habitudes) [1]. Ces changements ne prouvent pas à eux seuls que le stress est en cause.
+
+Si tu cherches à faire le point sur une inquiétude qui revient souvent, le [questionnaire gratuit sur le stress et l'anxiété](/test-stress-anxiete/) est un repère, pas un diagnostic. Pour un symptôme physique nouveau, persistant ou préoccupant, le médecin reste le premier interlocuteur.
 
 ## La tête : le mal de tête de tension
 
@@ -126,7 +132,15 @@ Pour faire le point sur ton anxiété, le [test de stress et d'anxiété](/test-
 
 Le plus utile est de décrire un **changement par rapport à ton état habituel**. Par exemple : « Depuis trois semaines, j’ai la nuque tendue en fin de journée et je dors moins bien. La tension diminue certains jours de repos, mais pas tous. » Ce genre de détail est plus utile qu’une liste de symptômes cochés. L’INRS décrit notamment des douleurs, des troubles digestifs et des difficultés de sommeil quand les situations stressantes persistent [1].
 
-Si tu veux prendre une note, garde trois repères : **où** tu le ressens, **quand** ça apparaît et **ce que ça t’empêche de faire**. Un symptôme qui revient dans une situation tendue n’est pas forcément dû au stress. S’il devient fréquent, s’aggrave ou te gêne, parle-en à un médecin. Si c’est surtout l’épuisement qui t’inquiète, le [guide sur la fatigue nerveuse](/fatigue-nerveuse/) propose un exemple de relevé à apporter en consultation.
+Si tu veux prendre une note, garde trois repères : **où** tu le ressens, **quand** ça apparaît et **ce que ça t’empêche de faire**. Tu peux reprendre ce format lors d’un rendez-vous :
+
+| Repère | Exemple fictif |
+|---|---|
+| Ce qui a changé | Nuque tendue depuis trois semaines |
+| Quand et à quelle fréquence | En fin de journée, quatre jours cette semaine |
+| Ce qui gêne | Difficulté à m'endormir, besoin de pauses |
+
+Ne tiens pas ce relevé si cela te pousse à vérifier ton corps sans cesse ; une seule note utile suffit. Il ne faut pas attendre plusieurs jours pour consulter un symptôme inquiétant. Un symptôme qui revient dans une situation tendue n’est pas forcément dû au stress. S’il devient fréquent, s’aggrave ou te gêne, parle-en à un médecin. Si c’est surtout l’épuisement qui t’inquiète, le [guide sur la fatigue nerveuse](/fatigue-nerveuse/) propose un exemple de relevé à apporter en consultation.
 
 ## Quand consulter ?
 
@@ -176,7 +190,7 @@ Seul un médecin peut le dire, puisque aucun de ces signes n'appartient au stres
 
 ## Pour aller plus loin
 
-Une fois qu'un médecin a écarté une autre cause, notre article pour [calmer son système nerveux](/calmer-son-systeme-nerveux/) détaille les gestes les mieux étudiés pour faire redescendre le corps (respiration lente, relaxation musculaire, marche). Et pour comprendre pourquoi un stress qui dure finit par peser sur le corps, il y a notre article sur le [cortisol, l'hormone du stress](/cortisol-hormone-du-stress/).
+Une fois qu'un médecin a écarté une autre cause, notre article pour [calmer son système nerveux](/calmer-son-systeme-nerveux/) détaille des gestes étudiés, dont la marche et la relaxation musculaire. Si tu veux faire une pause, le [minuteur de cohérence cardiaque gratuit](/exercices-respiration/) propose une respiration lente de cinq minutes, sans inscription. Il s’agit d’un outil de bien-être, pas d’un traitement. Et pour comprendre pourquoi un stress qui dure finit par peser sur le corps, il y a notre article sur le [cortisol, l'hormone du stress](/cortisol-hormone-du-stress/).
 
 Si ce stress te suit jusqu'au lit, avec des pensées qui tournent au moment d'éteindre la lumière, le guide gratuit « Quand le cerveau refuse de dormir » propose une routine anti-rumination à faire directement au lit, des exercices pour calmer le mental le soir et un calendrier de 30 jours, sans matériel.
 

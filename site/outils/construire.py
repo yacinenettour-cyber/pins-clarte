@@ -1500,7 +1500,7 @@ EXERCICES_HTML = """<div class="exercice" id="exercice">
 <div class="ex-texte"><p class="ex-etape" role="status">Prêt</p><p class="ex-compte" aria-hidden="true"></p></div></div>
 <div class="ex-barre" aria-hidden="true"><span></span></div>
 <p class="ex-statut" role="status" hidden></p>
-<p class="ex-infos"><span class="ex-rythme">Inspire 5 s · expire 5 s</span> · reste <span class="ex-reste">3:00</span></p>
+<p class="ex-infos"><span class="ex-rythme">Inspire 5 s · expire 5 s</span> · reste <span class="ex-reste">5:00</span></p>
 <button type="button" class="ex-lancer bouton">Commencer</button>
 <p class="ex-reglages">Réglages</p>
 <div class="ex-choix" role="group" aria-label="Choisis ton exercice">
@@ -1510,8 +1510,8 @@ EXERCICES_HTML = """<div class="exercice" id="exercice">
 </div>
 <div class="ex-choix ex-duree" role="group" aria-label="Durée de l'exercice">
 <button type="button" data-minutes="1" aria-pressed="false">1 min</button>
-<button type="button" data-minutes="3" aria-pressed="true">3 min</button>
-<button type="button" data-minutes="5" aria-pressed="false">5 min</button>
+<button type="button" data-minutes="3" aria-pressed="false">3 min</button>
+<button type="button" data-minutes="5" aria-pressed="true">5 min</button>
 </div>
 <div class="ex-choix ex-son" role="group" aria-label="Son pendant l'exercice">
 <button type="button" data-son="bols" aria-pressed="true">Bols chantants</button>

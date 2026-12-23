@@ -14,7 +14,7 @@
   var REPERE = { "in": "inspire", out: "expire", haut: "retiens", bas: "retiens" };
   var MUSIQUE = "/audio/musique-detente-minuteur.mp3";
   var reduit = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var motif = "coherence", minutes = 3, son = "bols", enCours = false, debut = 0, raf = 0, phaseAffichee = -1, total = 0, verrou = null;
+  var motif = "coherence", minutes = 5, son = "bols", enCours = false, debut = 0, raf = 0, phaseAffichee = -1, total = 0, verrou = null;
   var audio = null, jetonMusique = 0;
   var cercle = zone.querySelector(".ex-cercle"), etape = zone.querySelector(".ex-etape"), compte = zone.querySelector(".ex-compte"),
       barre = zone.querySelector(".ex-barre span"), bouton = zone.querySelector(".ex-lancer"), reste = zone.querySelector(".ex-reste"),
