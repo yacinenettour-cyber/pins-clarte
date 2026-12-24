@@ -442,6 +442,13 @@ s.setAttribute("data-cf-beacon",@CONFIG@);document.body.appendChild(s);})();"""
     return "<script>" + script.replace("@CONFIG@", json.dumps(json.dumps({"token": jeton}))) + "</script>"
 
 
+def balise_ga4(chemin):
+    """Charge localement la CMP ; aucune transmission Google avant le consentement."""
+    if chemin in {"/journal-humeur/", "/test-stress-anxiete/", "/recherche/", "/ressources-urgence/", "/404.html"}:
+        return ""
+    return '<script src="/mesure-ga4.js" defer></script>'
+
+
 def theme_de(a):
     return SITE.get("themes", {}).get(a["categorie"])
 
@@ -559,6 +566,7 @@ def page(titre, description, chemin, contenu, schemas=(), image_og=None, type_og
 </script>
 {f"<script>{chr(10)}{SOURCES_JS}{chr(10)}</script>" if 'class="repli-sources"' in contenu else ""}
 {balise_mesure()}
+{balise_ga4(chemin)}
 </body>
 </html>
 """
@@ -925,6 +933,7 @@ def construire_accueil(articles):
 <a class="saut" href="#contenu">Aller au contenu</a>
 {corps}
 {balise_mesure()}
+{balise_ga4("/")}
 </body>
 </html>
 """
@@ -2104,6 +2113,7 @@ def main():
     if os.path.isdir(SORTIE):
         shutil.rmtree(SORTIE)
     os.makedirs(SORTIE)
+    shutil.copyfile(os.path.join(RACINE, "contenu", "mesure-ga4.js"), os.path.join(SORTIE, "mesure-ga4.js"))
     dossier = os.path.join(RACINE, "contenu", "articles")
     articles = [lire_article(os.path.join(dossier, f)) for f in sorted(os.listdir(dossier)) if f.endswith(".md")]
     ordre = list(SITE["articles"])

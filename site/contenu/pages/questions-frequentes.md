@@ -72,7 +72,7 @@ Non. « Quand le cerveau refuse de dormir » est un programme de bien-être paya
 
 ### Le site utilise-t-il des cookies ?
 
-Non. Les visites sont comptées de façon globale avec Cloudflare Web Analytics, un outil sans cookie. Le détail est dans les [mentions légales](/mentions-legales/).
+Cloudflare Web Analytics compte les visites sans cookie. En complément, Google Analytics 4 ne dépose de cookies et ne mesure les visites que si tu donnes ton accord, révocable depuis les préférences de statistiques. Le détail est dans les [mentions légales](/mentions-legales/).
 
 ## Sources
 1. [Quels sont les numéros en cas d'urgence (Samu, pompiers...) et les numéros d'écoute ? — Service-Public.fr, 2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F33954)
