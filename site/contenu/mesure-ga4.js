@@ -39,8 +39,7 @@
     gtag("consent", "default", {analytics_storage:"granted",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
     gtag("set", {allow_google_signals:false,allow_ad_personalization_signals:false,ads_data_redaction:true,url_passthrough:false,page_location:origin,page_title:"Clarté Mentale",page_referrer:ref});
     gtag("js", new Date());
-    gtag("config", id, {send_page_view:false,page_location:origin,page_title:"Clarté Mentale",page_referrer:ref,allow_google_signals:false,allow_ad_personalization_signals:false,cookie_expires:15552000,cookie_update:false});
-    gtag("event", "page_view", {page_location:origin,page_title:"Clarté Mentale",page_referrer:ref});
+    gtag("config", id, {send_page_view:true,page_location:origin,page_title:"Clarté Mentale",page_referrer:ref,allow_google_signals:false,allow_ad_personalization_signals:false,cookie_expires:15552000,cookie_update:false});
     var script = element("script");
     script.async = true; script.referrerPolicy = "no-referrer";
     script.src = "https://www.googletagmanager.com/gtag/js?id=" + id;
