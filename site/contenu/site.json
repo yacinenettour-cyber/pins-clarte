@@ -364,6 +364,12 @@
       "alt": "Femme éveillée dans son lit en pleine nuit",
       "credit": "Photo : Pexels"
     },
+    "insomnie-dimanche-soir": {
+      "categorie": "sommeil",
+      "image": "insomnie-dimanche-soir.jpg",
+      "alt": "Chambre paisible au crépuscule, lit aux textiles vert sauge, lampe allumée et réveil retourné sur la table de chevet",
+      "credit": "Illustration générée pour Clarté Mentale (IA)"
+    },
     "sursaut-endormissement": {
       "categorie": "sommeil",
       "image": "unsplash-PdPfWNW_GTM.jpg",
@@ -491,6 +497,10 @@
         [
           "Ton corps sursaute au moment où tu t'endors",
           "sursaut-endormissement"
+        ],
+        [
+          "Tu dors mal surtout le dimanche avant la reprise",
+          "insomnie-dimanche-soir"
         ],
         [
           "Tu sens que le stress abîme tes nuits",

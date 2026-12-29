@@ -53,6 +53,8 @@ Non. Une matinée plus longue après une soirée n’annule pas tout. Si tes hor
 ## Pour aller plus loin
 Si tu dors assez mais que tu te sens encore [fatigué en te réveillant](/reveil-fatigue-le-matin/), le décalage d’horaire n’est pas la seule piste à explorer. Et si les horaires reviennent mais que tes pensées reprennent dès que tu éteins, commence par l’article sur les [ruminations du soir](/ruminations-le-soir/).
 
+Si ce décalage revient chaque semaine, plutôt que seulement après les fêtes, lis aussi [pourquoi le sommeil tarde le dimanche soir](/insomnie-dimanche-soir/).
+
 ## Sources
 1. [Comment mieux dormir à l’âge adulte ? — Assurance maladie](https://www.ameli.fr/assure/sante/themes/insomnie-adulte/vivre-insomnie) Source officielle.
 2. [10 recommandations de nos médecins du sommeil pour bien dormir — Institut national du sommeil et de la vigilance](https://institut-sommeil-vigilance.org/10-recommandations-de-nos-medecins-du-sommeil-pour-bien-dormir/) Source institutionnelle.
