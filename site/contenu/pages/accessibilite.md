@@ -11,9 +11,15 @@ Cette déclaration s'applique au site www.contactapaisement-mental.fr.
 
 Le site www.contactapaisement-mental.fr est **partiellement conforme** avec le RGAA version 4.1 : un audit interne des 106 critères donne un taux de conformité de **97 %**.
 
-Cet audit a été fait le 10 octobre 2026 par l'éditeur du site lui-même, pas par un auditeur indépendant. Aucun défaut n'y a été constaté sur les critères applicables ; les 2 critères comptés non conformes sont ceux qui demandent un test avec un vrai lecteur d'écran, pas encore fait.
+Cet audit a été fait le 10 octobre 2026 par l'éditeur du site lui-même, pas par un auditeur indépendant. **Il portait sur l'ancienne version du site.** Le design a changé le 1er janvier 2027 : depuis, seul le test automatique a été refait, et l'audit complet reste à refaire. Aucun défaut n'y a été constaté sur les critères applicables ; les 2 critères comptés non conformes sont ceux qui demandent un test avec un vrai lecteur d'écran, pas encore fait.
 
 ## Résultats des tests
+
+### Depuis la refonte du 1er janvier 2027
+
+Le test automatique axe-core (règles WCAG 2.1, niveaux A et AA) a été passé sur 16 pages, en mode clair et en mode sombre, sur ordinateur et sur téléphone de 360 pixels de large. Il n'a relevé aucune erreur sur ces 64 analyses, et aucune page ne défile horizontalement. Un outil automatique ne repère qu'une partie des problèmes.
+
+### Audit du 10 octobre 2026, sur l'ancienne version
 
 L'audit interne révèle que :
 
@@ -30,7 +36,7 @@ L'audit interne révèle que :
 | Structure | Un seul titre principal par page, intertitres sans saut de niveau, zones de page balisées, listes et citations balisées, passages en anglais signalés |
 | Zoom, petits écrans et espacement | Aucun défilement horizontal à 320 pixels de large, au zoom 200 % ni en paysage ; aucun texte coupé quand on augmente l'espacement des lettres, des mots et des lignes |
 | Tableaux | En-têtes de colonnes et de lignes déclarés ; sur téléphone, chaque cellule affiche l'intitulé de sa colonne |
-| Animations | Bouton pour mettre en pause l'animation de l'accueil ; animations réduites quand l'appareil le demande |
+| Animations | Animations réduites quand l'appareil le demande. L'ancienne animation de l'accueil a été retirée en janvier 2027 : le réveil ne bouge que si on le touche |
 | Test de stress et d'anxiété | Réponses sous forme de boutons qui annoncent leur état ; le focus passe sur chaque nouvelle question ; version papier quand JavaScript est désactivé |
 | Journal d'humeur et minuteur de respiration | Choix qui annoncent leur état (avec une coche visible), champs obligatoires indiqués par écrit, message d'erreur qui dit ce qui manque, confirmation avant de remplacer ou d'effacer des notes ; sons du minuteur facultatifs, l'étape restant écrite à l'écran |
 | Audios de respiration | Sans parole ; une transcription sous chaque audio décrit tout son déroulé |
@@ -52,7 +58,7 @@ L'audit interne révèle que :
 
 ## Établissement de cette déclaration
 
-Cette déclaration a été établie le 10 octobre 2026.
+Cette déclaration a été établie le 10 octobre 2026 et mise à jour le 1er janvier 2027.
 
 | Élément | Détail |
 |---|---|
