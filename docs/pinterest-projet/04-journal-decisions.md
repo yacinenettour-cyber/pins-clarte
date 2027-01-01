@@ -2121,3 +2121,17 @@ n'étaient qu'une ligne de tableau dans « Charge mentale » et « Cortisol horm
   0 doublon (318 titres). Comme les précédentes, elle n'a pas de `format` illustré et restera en banque tant qu'on ne lui fabrique pas d'image.
 - **Sujets** : n° 31 fait ; 2 ajoutés d'après les suggestions Google du 20/12 (n° 42 « paralysie du sommeil cause », n° 43 « mains moites
   stress ») : 12 sujets restent « à écrire ».
+
+### 01/01/2027 — Refonte du site : design personnel, titres et textes sans tics
+
+Consignes de l'utilisateur : « les pages ne doivent pas faire ia enleve tout les pattern ia », « le design doit pas faire ia […] il doit etre personalisé », « rend le site plus beau sans faire ia », puis « je veux tout en ligne ».
+
+- **Design** : bleu nuit (#16213D) et jaune lampe (#FFD166), polices Vollkorn (titres) et Atkinson Hyperlegible Next (texte), photos réelles en grand. Objet central de l'accueil : le réveil qu'on retourne contre le mur, tiré du vécu de l'auteur (`vecu-auteur.md`). Ne pas remettre : petites majuscules au-dessus des titres, mot coloré dans un titre, dégradés, halos, verre dépoli, ombres, cartes arrondies, pastilles, flèches dans les boutons, points médians.
+- **Gabarits** : accueil, articles et pages partagent `style.css` + `menu.css` + `theme.css`, et l'en-tête vient de `entete_html()` (`construire.py`).
+- **Titres** : 51 H1 réécrits avec des formes variées, 11 `titre_seo` revus d'après les volumes de recherche ; adresses inchangées.
+- **Textes** : 52 articles conformes à `controle_style_article.py` ; phrase sur le guide retirée du corps de 28 articles (les deux encarts suffisent) ; liens ajoutés entre articles. Sources et appels de source identiques à la version précédente.
+- **Images** : 2 photos d'articles et 5 aquarelles générées par IA retirées. Photos d'accueil et de la page formation réservées dans `photos_utilisees_hors_historique.json`.
+- **Agenda du sommeil à imprimer** : `site/contenu/agenda/` (HTML + PDF, à régénérer avec Chromium si le HTML change).
+- **Prix (37 €)** affiché sur `/la-formation/` et dans ses données structurées.
+- **Numéro de téléphone** : l'utilisateur ne veut pas en afficher, ne pas le reproposer.
+- Contrôle : 64 vues (16 pages, 2 thèmes, ordinateur et téléphone), 0 défaut axe WCAG 2.1 AA, 0 lien cassé.

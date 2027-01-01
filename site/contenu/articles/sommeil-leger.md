@@ -1,12 +1,12 @@
 ---
-titre: Sommeil léger : pourquoi tu te réveilles au moindre bruit, et ce qui aide
+titre: Sommeil léger, quand le moindre bruit te réveille
 titre_seo: Sommeil léger : réveillé au moindre bruit, que faire ?
 description: Sommeil léger, réveil au moindre bruit ? Ce qui le rend fragile (âge, stress, café, alcool), ce que valent bouchons et bruit blanc, et quand consulter.
 slug: sommeil-leger
 mot_cle: sommeil léger
 guide: sommeil
 date: 2026-10-26
-maj: 2026-12-18
+maj: 2027-01-01
 image: Femme allongée sur le dos dans un lit aux draps clairs, vue d'en haut, les yeux grands ouverts et les bras le long du corps, dans une lumière chaude de chambre le soir
 ---
 ## L'essentiel
@@ -83,11 +83,11 @@ Ils ont quelques preuves en leur faveur. En 2018, une équipe de l'Université C
 
 ### Le bruit blanc
 
-Il n'a pas encore fait ses preuves. Une équipe de l'Université de Pennsylvanie a passé en revue 38 études sur le bruit continu (bruit blanc ou proche) pour dormir, dans une synthèse publiée en 2021 par une revue de médecine du sommeil. Les résultats allaient dans tous les sens, de l'amélioration à la gêne. Selon leurs critères, la qualité des preuves que ce bruit améliore le sommeil est très faible, et il pourrait aussi nuire au sommeil et à l'audition [11]. Si tu l'utilises et qu'il t'aide, garde un volume bas.
+Il n'a pas encore fait ses preuves. Une équipe de l'Université de Pennsylvanie a passé en revue 38 études sur le bruit continu (bruit blanc ou proche) pour dormir, dans une synthèse publiée en 2021 par une revue de médecine du sommeil. Les résultats allaient dans tous les sens, de l'amélioration à la gêne. Selon leurs critères, la qualité des preuves que ce bruit améliore le sommeil est très faible, et il pourrait aussi nuire au sommeil et à l'audition [11]. S'il t'aide, garde un volume bas.
 
 ### Ce qu'on peut faire au moment du réveil
 
-Si tu ne te rendors pas, ne reste pas des heures à attendre. L'Institut national du sommeil et de la vigilance conseille de te lever si tu ne dors toujours pas au bout d'environ 20 minutes, puis de revenir au lit quand le sommeil revient [3]. Une respiration lente ou une [relaxation musculaire progressive](/relaxation-jacobson/) peuvent aussi t'aider à relâcher le corps, et l'article sur la [respiration pour dormir](/respiration-pour-dormir/) explique celles qui ont des études derrière elles.
+Ne reste pas des heures à attendre. L'Institut national du sommeil et de la vigilance conseille de te lever si tu ne dors toujours pas au bout d'environ 20 minutes, puis de revenir au lit quand le sommeil revient [3]. Une respiration lente ou une [relaxation musculaire progressive](/relaxation-jacobson/) peuvent aussi t'aider à relâcher le corps, et l'article sur la [respiration pour dormir](/respiration-pour-dormir/) explique celles qui ont des études derrière elles.
 
 ## Quand consulter ?
 
@@ -105,7 +105,7 @@ Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psycholog
 
 ## Est-ce la moindre chose qui te réveille, ou toujours la même ?
 
-Si tu ouvres les yeux chaque fois qu’une porte claque à 6 h, regarde d’abord ce qui se passe autour de toi. Si tu ne repères rien et que c’est surtout le réveil fatigué qui te fait dire « mon sommeil est trop léger », sépare les deux observations dans tes notes. Tu peux décrire quand et comment tu te réveilles sans essayer d’identifier toi-même tes phases. Pour préciser le symptôme du matin, lis [pourquoi on se réveille fatigué](/reveil-fatigue-le-matin/).
+Tu ouvres les yeux chaque fois qu’une porte claque à 6 h ? Regarde d’abord ce qui se passe autour de toi. Si tu ne repères rien et que c’est surtout le réveil fatigué qui te fait dire « mon sommeil est trop léger », sépare les deux observations dans tes notes. Tu peux décrire quand et comment tu te réveilles sans essayer d’identifier toi-même tes phases. Pour préciser le symptôme du matin, lis [pourquoi on se réveille fatigué](/reveil-fatigue-le-matin/).
 
 ## Questions fréquentes
 
@@ -122,13 +122,15 @@ Oui. Chez les adultes, la part de sommeil profond diminue avec l'âge, tandis qu
 Ils peuvent aider à se sentir mieux reposé, d'après plusieurs études surtout menées à l'hôpital [10]. Si tu les portes souvent et que tes oreilles te gênent ou te démangent, demande conseil à ton médecin ou à ton pharmacien.
 
 ### Le bruit blanc aide-t-il à dormir ?
-Les preuves sont très faibles pour l'instant, et certaines études trouvent même une gêne [11]. Si tu l'aimes, rien ne t'empêche de l'essayer, à faible volume.
+Les preuves sont très faibles pour l'instant, et certaines études trouvent même une gêne [11]. Tu l'aimes ? Essaie-le, à faible volume.
 
 ## Pour aller plus loin
 
 Si tu dors en journée après une garde, voici comment [protéger ton sommeil au retour du travail de nuit](/dormir-jour-travail-nuit-bruit/).
 
-Si ton sommeil devient léger parce que ta tête repart dès que tu ouvres un œil, le guide gratuit « Quand le cerveau refuse de dormir » propose une routine anti-rumination à faire au lit, des exercices pour calmer le mental le soir et un calendrier de 30 jours, sans matériel. Pour les réveils qui tombent toujours au petit matin, lis aussi l'article sur le [réveil à 4h du matin](/reveil-4h-du-matin/).
+Pour les réveils qui tombent toujours au petit matin, lis aussi l'article sur le [réveil à 4h du matin](/reveil-4h-du-matin/).
+
+C'est ton propre corps qui te réveille d'un coup, juste en t'endormant ? C'est sans doute un [sursaut à l'endormissement](/sursaut-endormissement/).
 
 ## Sources
 1. [Sommeil — Inserm, 2017 (mis à jour en 2024)](https://www.inserm.fr/dossier/sommeil/)

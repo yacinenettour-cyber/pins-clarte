@@ -1,12 +1,12 @@
 ---
-titre: Cortisol, hormone du stress : son rôle, son rythme et les idées reçues
+titre: À quoi sert le cortisol, l'hormone du stress ?
 titre_seo: Cortisol : définition, rôle et lien avec le stress
 description: Qu’est-ce que le cortisol, cette hormone du stress ? Découvre son rôle, pourquoi son taux change dans la journée et ce qu’un dosage ne permet pas de conclure.
 slug: cortisol-hormone-du-stress
 date: 2026-10-09
 mot_cle: cortisol hormone du stress
 guide: cortisol
-maj: 2026-12-18
+maj: 2027-01-01
 image: Personne assise au bord de son lit au petit matin, les pieds nus sur un parquet clair, qui s'étire face à une fenêtre où entre une lumière dorée de lever de soleil, ambiance calme et chaleureuse, sans texte
 ---
 ## L'essentiel
@@ -15,16 +15,16 @@ image: Personne assise au bord de son lit au petit matin, les pieds nus sur un p
 - Sur le moment, il te donne l'énergie pour faire face. Ce qui peut dérégler l'équilibre, c'est un stress intense et qui dure.
 - Le « visage cortisol » des réseaux ne se juge pas dans un miroir. Les vraies maladies du cortisol, c'est l'affaire du médecin.
 
-Le cortisol est une hormone de la famille des glucocorticoïdes. Les glandes surrénales le fabriquent quand le cerveau le leur demande [1]. Son taux est beaucoup plus élevé tôt le matin que plus tard dans la journée [1]. Sur le moment, il aide ton corps à mobiliser son énergie devant un défi, et c'est surtout un stress intense et durable qui peut dérégler cet équilibre [2].
+C'est une hormone de la famille des glucocorticoïdes, que les glandes surrénales fabriquent quand le cerveau le leur demande [1]. Son taux est beaucoup plus élevé tôt le matin que plus tard dans la journée [1]. Sur le moment, il aide ton corps à mobiliser son énergie devant un défi, et c'est surtout un stress intense et durable qui peut dérégler cet équilibre [2].
 
 ## Qu'est-ce que le cortisol ? Définition de l'hormone du stress
 
-**Le cortisol est une hormone fabriquée par les glandes surrénales, au-dessus des reins.** Il aide notamment le corps à mobiliser de l’énergie et participe à la réponse au stress. Il varie aussi naturellement au fil de la journée : un taux plus élevé le matin n’est pas à lui seul un signe de stress [1, 2].
+**Le cortisol est une hormone fabriquée par les glandes surrénales, au-dessus des reins.** Il aide notamment le corps à mobiliser de l’énergie et participe à la réponse au stress. Il varie aussi au fil de la journée. Un taux plus élevé le matin, c’est normal [1, 2].
 
 - **la partie interne (médullosurrénale)** libère l'adrénaline, qui agit sur la tension artérielle, la fréquence cardiaque et la transpiration ;
 - **la partie externe (le cortex)** fabrique notamment les glucocorticoïdes, dont le cortisol, et l'aldostérone, qui règle la tension et le sel dans le corps.
 
-Donc non, le cortisol n'est pas « de l'adrénaline en plus lent ». C'est une autre hormone, qui vient d'une autre zone et qui n'a pas le même tempo.
+Ce n'est donc pas « de l'adrénaline en plus lent ». C'est une autre hormone. Elle vient d'une autre zone et n'a pas le même tempo.
 
 | | Adrénaline | Cortisol |
 |---|---|---|
@@ -32,7 +32,7 @@ Donc non, le cortisol n'est pas « de l'adrénaline en plus lent ». C'est une a
 | Moment d'action face au stress | Tout de suite, en premier [2] | Peu après, si la situation persiste [2] |
 | Effet principal | Tension artérielle, cœur, transpiration [1] | Fait monter le sucre dans le sang pour fournir de l'énergie [2] |
 
-Son surnom d'« hormone du stress » est d'ailleurs un peu court. Le cortisol travaille tous les jours, même quand tout va bien. Le corps ajuste son taux selon ses besoins, et ce taux grimpe fortement lors d'un stress physique, une maladie par exemple [1].
+Son surnom d'« hormone du stress » est un peu court. Il travaille tous les jours, même quand tout va bien. Le corps ajuste son taux selon ses besoins, et ce taux grimpe fortement lors d'un stress physique, une maladie par exemple [1].
 
 ## Comment ton cerveau commande-t-il la production de cortisol ?
 
@@ -106,7 +106,7 @@ Le lien entre le cortisol et les nuits agitées a son propre article, [cortisol 
 
 ## « Visage cortisol », « cortisol élevé » : que penser de la mode des réseaux ?
 
-Derrière le « visage cortisol » des réseaux sociaux, il y a un vrai signe médical, le faciès lunaire. C'est un visage rond et bouffi, à cause de dépôts de graisse sur les côtés du visage [5]. Sur les réseaux, tout devient vite « cortisol ». Le visage gonflé au réveil, le ventre qui s'arrondit, le coup de fatigue de 16 h. Les sources médicales disent autre chose.
+Derrière le « visage cortisol » des réseaux sociaux, il y a un signe médical, le faciès lunaire. Un visage rond et bouffi, à cause de dépôts de graisse sur les côtés du visage [5]. Sur les réseaux, tout devient vite « cortisol ». Le visage gonflé au réveil, le ventre qui s'arrondit, le coup de fatigue de 16 h. Les sources médicales disent autre chose.
 
 | Ce qu'on lit sur les réseaux | Ce que disent les sources médicales |
 |---|---|
@@ -155,7 +155,7 @@ Aucun questionnaire ne mesure le cortisol. Le [test de stress et d'anxiété](/t
 
 ## Un graphique du cortisol ne mesure pas ton stress à ta place
 
-Un schéma où la courbe monte autour du réveil puis redescend décrit un rythme, pas le déroulé de ta journée. Il ne permet pas de lire ton taux à 8 h ni d'expliquer un réveil à 4 h. Si tu as rencontré le mot « cortisol » en cherchant pourquoi tu dors mal, le dossier [cortisol et sommeil](/cortisol-et-sommeil/) répond à cette question sans prétendre interpréter une analyse ou un symptôme.
+Un schéma où la courbe monte autour du réveil puis redescend décrit un rythme, pas le déroulé de ta journée. Tu n'y liras pas ton taux à 8 h. Si tu as rencontré le mot « cortisol » en cherchant pourquoi tu dors mal, le dossier [cortisol et sommeil](/cortisol-et-sommeil/) répond à cette question sans prétendre interpréter une analyse ou un symptôme.
 
 ## Questions fréquentes
 
@@ -185,7 +185,7 @@ Pas d'après les données actuelles. Une revue systématique de 58 études a con
 
 ## Pour aller plus loin
 
-Comprendre ton cortisol change déjà la façon de le regarder. Tu n'as pas à le faire disparaître. L'idée, c'est de retrouver une courbe nette, plus haute le matin, apaisée le soir. Pour passer à la pratique, les leviers étudiés sont détaillés dans [baisser son cortisol naturellement](/baisser-son-cortisol-naturellement/). Si ce stress te suit jusqu'au lit, le guide gratuit « Quand le cerveau refuse de dormir » a été pensé pour ces soirs-là. Il propose une routine anti-rumination à faire au lit, des exercices pour calmer le mental et un calendrier de 30 jours, sans matériel.
+Comprendre ton cortisol change déjà la façon de le regarder. Tu n'as pas à le faire disparaître. L'idée, c'est de retrouver une courbe nette, plus haute le matin, apaisée le soir. Pour passer à la pratique, les leviers étudiés sont détaillés dans [baisser son cortisol naturellement](/baisser-son-cortisol-naturellement/).
 
 ## Sources
 1. [Présentation des glandes surrénales — Manuels MSD pour le grand public](https://www.msdmanuals.com/fr/accueil/troubles-hormonaux-et-m%C3%A9taboliques/troubles-des-glandes-surr%C3%A9nales/pr%C3%A9sentation-des-glandes-surr%C3%A9nales)

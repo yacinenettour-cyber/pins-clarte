@@ -1,63 +1,55 @@
-/* Menu mobile commun à l'accueil et aux autres pages (ajouté à la construction : dans l'accueil et à la fin de style.css).
+/* Menu mobile commun à toutes les pages (ajouté à la fin de style.css à la construction).
    Sur mobile, l'en-tête est le même partout (logo + bouton menu, 73 px de haut) : rien ne bouge quand on change de page. */
-.burger { display: none; flex: none; width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--lisere-fort); background: var(--verre); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); color: var(--champagne); cursor: pointer; position: relative; transition: var(--transition); box-shadow: var(--ombre-2xl); }
-.burger span { position: absolute; left: 12px; right: 12px; height: 2px; background: currentColor; border-radius: 2px; transition: transform .35s cubic-bezier(.2,.8,.2,1), opacity .2s; }
-.burger span:nth-child(1) { top: 15px; } .burger span:nth-child(2) { top: 21px; } .burger span:nth-child(3) { top: 27px; }
+.burger { display: none; flex: none; width: 44px; height: 44px; border-radius: var(--rayon); border: 1px solid var(--lisere-fort); background: none; color: var(--champagne); cursor: pointer; position: relative; }
+.burger span { position: absolute; left: 11px; right: 11px; height: 2px; background: currentColor; transition: transform .2s, opacity .2s; }
+.burger span:nth-child(1) { top: 14px; } .burger span:nth-child(2) { top: 20px; } .burger span:nth-child(3) { top: 26px; }
 .burger[aria-expanded="true"] span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
 .burger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
 .burger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
 .menu-mobile { display: none; }
-@media (hover: hover) and (pointer: fine) {
-  .burger:hover { transform: scale(1.05); }
-}
 @media (max-width: 860px) {
   .burger { display: block; }
   /* Le menu défile lui-même s'il est plus haut que l'écran, sans jamais faire défiler la page du dessous
      (overscroll-behavior + 1 px de plus que sa hauteur pour qu'il soit toujours « défilable »). La page n'est pas
      bloquée par overflow: hidden : sur Android, ce blocage fait réapparaître la barre d'adresse et la page saute. */
-  .menu-mobile { display: grid; position: fixed; inset: 0; z-index: 19; overflow-y: auto; overscroll-behavior: contain; padding: calc(96px + env(safe-area-inset-top, 0px)) var(--gouttiere, max(16px, 4vw)) 40px; background: rgba(15, 23, 36, 0.94); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); align-content: start; gap: 8px; clip-path: circle(0% at calc(100% - 38px) 38px); visibility: hidden; transition: clip-path .6s cubic-bezier(.7,0,.2,1), visibility 0s .6s; }
+  .menu-mobile { display: block; position: fixed; inset: 0; z-index: 19; overflow-y: auto; overscroll-behavior: contain; padding: calc(92px + env(safe-area-inset-top, 0px)) max(18px, 4vw) 40px; background: var(--nuit); visibility: hidden; opacity: 0; transition: opacity .15s, visibility 0s .15s; }
   .menu-mobile::before { content: ""; position: absolute; top: 0; left: 0; width: 1px; height: calc(100% + 1px); pointer-events: none; }
-  .menu-mobile.ouvert { clip-path: circle(150% at calc(100% - 38px) 38px); visibility: visible; transition: clip-path .6s cubic-bezier(.7,0,.2,1), visibility 0s; }
-  .menu-mobile ul { display: grid; gap: 8px; align-content: start; list-style: none; margin: 0; padding: 0; }
-  .menu-mobile li > a:not(.btn):not(.bouton) { display: block; }
-  .menu-mobile a { font: 700 clamp(24px, 7.6vw, 30px)/1.2 var(--titre); color: var(--champagne); text-decoration: none; padding: 10px 0; border-bottom: 1px solid var(--lisere); opacity: 0; transform: translateY(16px); transition: opacity .4s, transform .4s; }
+  .menu-mobile.ouvert { visibility: visible; opacity: 1; transition: opacity .15s; }
+  .menu-mobile ul { list-style: none; margin: 0; padding: 0; }
+  .menu-mobile a:not(.bouton) { display: block; font: 700 25px/1.2 var(--titre); color: var(--champagne); text-decoration: none; padding: 13px 0; border-bottom: 1px solid var(--lisere); }
   .menu-mobile a[aria-current="page"] { color: var(--brume); }
-  .menu-mobile.ouvert a { opacity: 1; transform: none; }
-  .menu-mobile.ouvert li:nth-child(2) a { transition-delay: .06s; } .menu-mobile.ouvert li:nth-child(3) a { transition-delay: .12s; } .menu-mobile.ouvert li:nth-child(4) a { transition-delay: .18s; } .menu-mobile.ouvert li:nth-child(5) a { transition-delay: .24s; } .menu-mobile.ouvert li:nth-child(6) a { transition-delay: .30s; } .menu-mobile.ouvert li:nth-child(7) a { transition-delay: .36s; } .menu-mobile.ouvert li:nth-child(8) a { transition-delay: .42s; }
   /* Fermeture sans animation (lien vers une partie de la page, retour arrière) : la page apparaît tout de suite. */
-  .menu-mobile.instant, .menu-mobile.instant a { transition: none !important; }
-  /* Le bouton garde son propre style : la règle des liens du menu (texte champagne, sans marge intérieure) le rendait illisible. */
-  .menu-mobile .btn, .menu-mobile .bouton { margin-top: 18px; justify-self: start; max-width: 100%; padding: 16px 26px; border-bottom: 0; font: 600 17px/1.2 var(--texte); color: var(--nuit); }
+  .menu-mobile.instant { transition: none !important; }
+  .menu-mobile .bouton { margin-top: 22px; }
   /* Menu ouvert : un glissement commencé sur l'en-tête ne fait pas défiler la page du dessous. */
   .menu-ouvert header { touch-action: none; }
 }
 /* Bouton « retour en haut » (créé par menu.js), sous le menu mobile quand il est ouvert. */
-.haut-page { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 18; width: 48px; height: 48px; border-radius: 50%; border: 1px solid var(--lisere-fort); background: rgba(22, 32, 47, 0.88); color: var(--champagne); display: grid; place-items: center; cursor: pointer; padding: 0; backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); box-shadow: var(--ombre-2xl); transition: color .2s, border-color .2s; }
+.haut-page { position: fixed; right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 18; width: 46px; height: 46px; border-radius: var(--rayon); border: 1px solid var(--lisere-fort); background: var(--nuit); color: var(--champagne); display: grid; place-items: center; cursor: pointer; padding: 0; }
 .haut-page[hidden] { display: none; }
 .haut-page svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .haut-page:hover { color: var(--brume); border-color: var(--brume); }
 /* Logo sur une seule ligne, même sur les plus petits écrans (320 px) avec les deux boutons à côté. */
 .marque { white-space: nowrap; }
-@media (max-width: 359px) { .marque { font-size: 15px; gap: 8px; } .marque svg { width: 22px; height: 22px; } }
+@media (max-width: 359px) { .marque { font-size: 17px; gap: 7px; } .marque svg { width: 20px; height: 20px; } }
 /* Bouton mode clair / sombre (à côté du bouton menu) : affiché seulement si JavaScript fonctionne (classe « js »). */
 .actions-entete { display: flex; align-items: center; gap: 8px; flex: none; }
-.theme-bascule { display: none; flex: none; width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--lisere-fort); background: var(--verre); color: var(--champagne); cursor: pointer; place-items: center; padding: 0; backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); box-shadow: var(--ombre-2xl); transition: var(--transition); }
+.theme-bascule { display: none; flex: none; width: 44px; height: 44px; border-radius: var(--rayon); border: 1px solid var(--lisere-fort); background: none; color: var(--champagne); cursor: pointer; place-items: center; padding: 0; }
 .js .theme-bascule { display: grid; }
 .theme-bascule svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .theme-bascule .lune { display: none; }
 .theme-bascule:hover { color: var(--brume); border-color: var(--brume); }
 
-/* Pied de page commun : trois colonnes de liens (Lire, Outils gratuits, Le site), puis le rappel des numéros d'urgence. */
+/* Pied de page commun : trois colonnes de liens, puis le rappel des numéros d'urgence. */
 .pied-colonnes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 32px; }
-.pied-titre { margin: 0 0 6px; font: 700 12.5px/1.3 var(--texte); text-transform: uppercase; letter-spacing: .14em; color: var(--brume); }
+.pied-titre { margin: 0 0 6px; font: 700 19px/1.3 var(--titre); color: var(--champagne); }
 .pied-colonnes ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0 28px; }
 .pied-colonnes li { margin: 0; }
-.pied-colonnes a { display: inline-block; padding: 5px 0; font-size: 14.5px; line-height: 1.4; text-decoration: none; }
+.pied-colonnes a { display: inline-block; padding: 5px 0; line-height: 1.4; text-decoration: none; }
 .pied-colonnes a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .pied-colonnes .mot { white-space: nowrap; }
-.pied-urgence { margin: 0; padding: 12px 16px; border-radius: 14px; background: rgba(217, 162, 107, 0.08); border: 1px solid rgba(217, 162, 107, 0.32); color: var(--champagne); font-size: 14.5px; line-height: 1.6; }
+.pied .pied-urgence { padding: 2px 0 2px 16px; border-left: 3px solid var(--alerte); color: var(--champagne); max-width: 46em; }
 .pied .pied-urgence a { color: var(--champagne); font-weight: 700; }
-.pied-bas { margin: 0; }
 @media (max-width: 640px) {
   .pied-colonnes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 20px; }
   .pied-colonnes > div:last-child { grid-column: 1 / -1; }
@@ -68,14 +60,10 @@
 .menu-sans-js { display: none; }
 @media (max-width: 860px) {
   html:not(.js) .burger { display: none; }
-  html:not(.js) .menu-sans-js { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 12px; border: 1px solid var(--lisere-fort); color: var(--champagne); font: 600 15px/1 var(--texte); text-decoration: none; }
+  html:not(.js) .menu-sans-js { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--lisere-fort); color: var(--champagne); text-decoration: none; }
 }
 
-/* Texte lu par les lecteurs d'écran seulement (aussi sur l'accueil, qui n'a pas style.css). */
-.lecteur-ecran { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
-/* Barre de lecture des articles (menu.js) : sous l'en-tête collant, sans animation propre (suit le défilement). */
-.barre-lecture { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 21; transform-origin: 0 50%; transform: scaleX(0); background: linear-gradient(90deg, var(--emeraude), var(--brume)); pointer-events: none; }
+/* Barre de lecture des articles (menu.js) : suit le défilement, sans animation propre. */
+.barre-lecture { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 21; transform-origin: 0 50%; transform: scaleX(0); background: var(--lampe); pointer-events: none; }
 @media print { .barre-lecture { display: none; } }
 .insec { white-space: nowrap; }
-/* Audit du 13/10/2026 : le bouton « retour en haut » ne recouvre plus le bas de page. */
-.pied { padding-bottom: 88px; }

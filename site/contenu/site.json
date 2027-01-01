@@ -114,9 +114,9 @@
     },
     "alimentation-anti-stress": {
       "categorie": "stress",
-      "image": "alimentation-anti-stress.jpg",
-      "alt": "Bol de saumon grillé, quinoa, avocat, brocoli et salade verte sur une table en bois",
-      "credit": "Image d'illustration",
+      "image": "unsplash-JS3LaqGT_Xo.jpg",
+      "alt": "Bol en bois rempli de cerneaux de noix, coquilles ouvertes sur une table",
+      "credit": "Photo : Lukas Grimm / Unsplash",
       "formation": false
     },
     "nerf-vague": {
@@ -366,9 +366,9 @@
     },
     "insomnie-dimanche-soir": {
       "categorie": "sommeil",
-      "image": "insomnie-dimanche-soir.jpg",
-      "alt": "Chambre paisible au crépuscule, lit aux textiles vert sauge, lampe allumée et réveil retourné sur la table de chevet",
-      "credit": "Illustration générée pour Clarté Mentale (IA)"
+      "image": "pexels-6716219.jpg",
+      "alt": "Femme allongée sur son lit le soir, lampe allumée, le visage dans les mains devant son ordinateur portable",
+      "credit": "Photo : Pexels"
     },
     "sursaut-endormissement": {
       "categorie": "sommeil",
@@ -380,9 +380,10 @@
   "formation": {
     "titre": "Quand le cerveau refuse de dormir : le programme complet",
     "sous_titre": "Le programme pour t'aider à calmer ton mental le soir et à retrouver des nuits plus paisibles, même quand tu es épuisé(e) et très stressé(e).",
-    "prix_detail": "paiement unique, sans abonnement, accès immédiat et à vie",
+    "prix": "37 €",
+    "prix_detail": "Un seul paiement, pas d'abonnement. Tu gardes l'accès à vie.",
     "garantie": "Garantie satisfait ou remboursé de 7 jours : si tu ne ressens aucune amélioration, même légère, tu es remboursé(e) intégralement, sans justification. Un simple e-mail suffit.",
-    "bouton": "Voir le tarif et les modalités d’inscription",
+    "bouton": "Accéder au programme, 37 €",
     "url": "https://lp.contactapaisement-mental.fr/689e4290",
     "url_cgv": "https://lp.contactapaisement-mental.fr/0f1d6dac",
     "reconnais": [

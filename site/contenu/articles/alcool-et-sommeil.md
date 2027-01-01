@@ -1,12 +1,12 @@
 ---
-titre: Alcool et sommeil : pourquoi le verre du soir abîme la nuit
+titre: Pourquoi on dort mal après un verre d'alcool
 titre_seo: Alcool et sommeil : pourquoi on dort moins bien
 description: Alcool et sommeil : pourquoi le verre du soir aide à s'endormir puis réveille en fin de nuit, l'apnée, l'arrêt de l'alcool et quand consulter.
 slug: alcool-et-sommeil
 mot_cle: alcool et sommeil
 guide: sommeil
 date: 2026-12-06
-maj: 2026-12-18
+maj: 2027-01-01
 image: Bouteille de vin et verre de vin rouge posés sur une table basse, devant un canapé, en fin de journée
 ---
 ## L'essentiel
@@ -20,7 +20,7 @@ Vendredi soir, une semaine chargée derrière toi. Un verre de vin, puis un deux
 
 Ce scénario n'a rien d'un hasard. L'alcool et le sommeil ont une relation trompeuse, bien décrite par les études : il aide à partir, puis il abîme la fin de nuit. Voici ce qu'il change vraiment, pourquoi le « verre pour dormir » ne tient pas ses promesses, et comment se passe le sommeil quand on réduit ou qu'on arrête. Cet article ne juge personne. Il t'aide à comprendre ce qui se passe la nuit.
 
-## L'alcool aide-t-il vraiment à dormir ?
+## L'alcool aide-t-il à dormir ?
 
 Il aide à s'endormir, oui. À bien dormir, non. Une revue du London Sleep Centre, au Royaume-Uni, a repris en 2013 toutes les études connues menées en laboratoire sur des volontaires en bonne santé [1]. Sa conclusion tient en une phrase. À toutes les doses, l'alcool raccourcit le temps d'endormissement, rend la première moitié de la nuit plus compacte, puis augmente les perturbations dans la seconde moitié [1].
 
@@ -133,7 +133,7 @@ Pas forcément tout arrêter, sauf avis médical. Réduire la quantité, garder 
 
 ## Pour aller plus loin
 
-Si tu te réveilles épuisé même les soirs sans alcool, l'article sur le [réveil fatigué le matin](/reveil-fatigue-le-matin/) passe en revue les autres causes. Le verre du soir sert parfois surtout à faire taire une tête qui tourne. Le guide gratuit « Quand le cerveau refuse de dormir » ne parle pas d'alcool, mais il propose une routine anti-rumination à faire au lit, des exercices pour calmer le mental le soir et un calendrier de 30 jours, sans matériel.
+Si tu te réveilles épuisé même les soirs sans alcool, l'article sur le [réveil fatigué le matin](/reveil-fatigue-le-matin/) passe en revue les autres causes. Le verre du soir sert parfois surtout à faire taire une tête qui tourne. Il y a d'autres façons d'[arrêter de ruminer le soir](/ruminations-le-soir/).
 
 ## Sources
 1. [Alcohol and sleep I: effects on normal sleep — Alcoholism: Clinical and Experimental Research (Ebrahim et al., London Sleep Centre), 2013](https://pubmed.ncbi.nlm.nih.gov/23347102/)

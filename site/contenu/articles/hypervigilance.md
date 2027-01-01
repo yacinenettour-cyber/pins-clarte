@@ -1,7 +1,7 @@
 ---
-titre: Hypervigilance : définition, symptômes et effets sur le sommeil
+titre: Hypervigilance, quand le corps reste sur ses gardes
 titre_seo: Hypervigilance : définition, symptômes et sommeil
-description: Hypervigilance : définition, symptômes, lien avec le stress, l'anxiété et le trauma, effets sur le sommeil, ce qui aide vraiment et quand consulter.
+description: Hypervigilance : définition, symptômes, lien avec le stress, l'anxiété et le trauma, effets sur le sommeil, ce qui aide et quand consulter.
 slug: hypervigilance
 date: 2026-10-19
 mot_cle: hypervigilance
@@ -139,7 +139,7 @@ Tu te réveilles la nuit au moindre bruit ? L'article sur le [sommeil léger](/s
 
 Les sursauts décrits ici arrivent en pleine journée, au moindre bruit. Celui qui secoue ton corps au moment où tu t'endors a une autre explication, à lire dans l'article sur le [sursaut à l'endormissement](/sursaut-endormissement/).
 
-Si cette alerte te suit jusqu'au lit, avec des pensées qui tournent au moment d'éteindre la lumière, le guide gratuit « Quand le cerveau refuse de dormir » propose une routine anti-rumination à faire directement au lit, des exercices pour calmer le mental le soir et un calendrier de 30 jours, sans matériel. Il ne traite pas le traumatisme. Si ton hypervigilance a commencé après un événement traumatisant, c'est d'abord un professionnel qu'il faut voir.
+Si ton hypervigilance a commencé après un événement traumatisant, c'est d'abord un professionnel qu'il faut voir.
 
 ## Sources
 1. [Troubles du stress post-traumatique — Inserm, 2020](https://www.inserm.fr/dossier/troubles-stress-post-traumatique/)

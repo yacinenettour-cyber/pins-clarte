@@ -1,12 +1,12 @@
 ---
-titre: Routine du soir pour mieux dormir : le rituel anti-stress en 7 étapes
+titre: Une routine du soir en 7 étapes pour mieux dormir
 titre_seo: Routine du soir pour bien dormir : 7 étapes anti-stress
 description: Routine du soir pour mieux dormir : 7 gestes simples (lumière, écrans, douche, respiration, liste) et des versions de 3, 10 ou 20 minutes, sourcées.
 slug: routine-du-soir-anti-stress
 date: 2026-10-09
 mot_cle: routine du soir
 guide: sommeil
-maj: 2026-12-18
+maj: 2027-01-01
 image: Chambre le soir éclairée par une petite lampe de chevet à lumière chaude ; une personne assise au bord du lit écrit dans un carnet, le téléphone posé loin du lit, ambiance calme et tamisée
 ---
 ## L'essentiel
@@ -118,7 +118,7 @@ Ne reste pas à lutter au lit. Lève-toi, fais quelque chose de calme sous une l
 Si tes réveils ont glissé avec les vacances ou des soirées tardives, voici comment [retrouver ton rythme de sommeil après les fêtes](/retrouver-rythme-sommeil-apres-fetes/).
 Tu t'endors, mais le moindre bruit te réveille ensuite ? Lis l'article sur le [sommeil léger](/sommeil-leger/).
 
-Ta routine est en place, mais ton cerveau continue de tourner une fois la lumière éteinte ? Le guide gratuit « Quand le cerveau refuse de dormir » reprend là où cet article s'arrête. Il contient une routine anti-rumination à faire directement au lit, des exercices pour calmer le mental le soir et un calendrier de 30 jours pour installer l'habitude, sans aucun matériel.
+Ta routine est en place, mais ton cerveau continue de tourner une fois la lumière éteinte ? Va voir comment [arrêter de ruminer le soir](/ruminations-le-soir/). Ça coince surtout le dimanche ? Il y a un article sur l'[insomnie du dimanche soir](/insomnie-dimanche-soir/).
 
 ## Sources
 1. [Comment mieux dormir à l'âge adulte ? — Assurance maladie (ameli.fr), 2026](https://www.ameli.fr/assure/sante/themes/insomnie-adulte/vivre-insomnie)

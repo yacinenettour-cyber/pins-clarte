@@ -1,12 +1,12 @@
 ---
-titre: Angoisse le matin au réveil : pourquoi elle arrive et que faire
+titre: L'angoisse du matin, dès le réveil
 titre_seo: Angoisse le matin au réveil : causes et que faire
 description: Angoisse matinale, parfois sans raison, dès le réveil : ce que l'on sait du cortisol du matin, ce qui aide sur le moment et quand consulter. Sources citées.
 slug: angoisse-le-matin
 mot_cle: angoisse le matin
 guide: sommeil
 date: 2026-10-21
-maj: 2026-12-18
+maj: 2027-01-01
 image: Personne assise au bord de son lit le matin, le visage dans les mains, dans une chambre baignée de lumière douce
 ---
 ## L'essentiel
@@ -130,7 +130,7 @@ L'Assurance maladie conseille aux personnes anxieuses d'arrêter les excitants, 
 
 ## Pour aller plus loin
 
-Il arrive que cette angoisse du matin suive des soirées où le mental tourne en boucle. Dans ce cas, le guide gratuit « Quand le cerveau refuse de dormir » propose une routine anti-rumination à faire au lit, des exercices pour calmer le mental le soir et un calendrier de 30 jours, sans matériel. Il ne traite pas l'angoisse du réveil elle-même. Si elle s'installe, parles-en d'abord à ton médecin.
+Il arrive que cette angoisse du matin suive des soirées où le mental tourne en boucle. Si elle s'installe, parles-en d'abord à ton médecin.
 
 Si l'angoisse monte plutôt au coucher, lis l'article sur l'[angoisse le soir et la nuit](/angoisse-le-soir/). Si tu restes en alerte toute la journée, à sursauter au moindre bruit, jette un œil à notre article sur l'[hypervigilance](/hypervigilance/).
 

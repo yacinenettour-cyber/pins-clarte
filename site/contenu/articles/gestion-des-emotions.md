@@ -1,12 +1,12 @@
 ---
-titre: Gestion des émotions chez l'adulte : ce qui marche vraiment
-titre_seo: Gestion des émotions adulte : méthodes qui marchent
+titre: Mieux gérer ses émotions à l'âge adulte
+titre_seo: Gestion des émotions chez l'adulte : les méthodes étudiées
 description: Gestion des émotions chez l'adulte : ce que disent les études sur nommer, prendre du recul, se distraire ou retenir, et le piège de la rumination.
 slug: gestion-des-emotions
 mot_cle: gestion des émotions adulte
 guide: sommeil
 date: 2026-11-04
-maj: 2026-12-18
+maj: 2027-01-01
 image: Vue de dessus d'une femme en pull blanc qui écrit dans un petit carnet sur une table en marbre, à côté d'une tasse de café et de deux biscuits
 ---
 ## L'essentiel
@@ -16,7 +16,7 @@ image: Vue de dessus d'une femme en pull blanc qui écrit dans un petit carnet s
 - Ruminer est la stratégie la plus liée aux troubles psychiques, comme l'anxiété ou la dépression. Garder une émotion pour soi en permanence est lié à moins de bien-être.
 - Le manque de sommeil rend l'humeur nettement plus sombre : bien dormir fait partie de la gestion des émotions.
 
-Un message un peu sec d'un collègue, et la journée bascule. Tu le relis cinq fois, tu prépares une réponse dans ta tête, tu y penses encore le soir en faisant la vaisselle. Ou bien c'est l'inverse : tu encaisses tout, tu ne dis rien, et un jour une broutille te fait exploser. Personne ne nous apprend vraiment à gérer nos émotions. Les chercheurs, eux, savent maintenant assez bien ce qui aide et ce qui aggrave.
+Un message un peu sec d'un collègue, et la journée bascule. Tu le relis cinq fois, tu prépares une réponse dans ta tête, tu y penses encore le soir en faisant la vaisselle. Ou bien c'est l'inverse. Tu encaisses tout. Tu ne dis rien. Et un jour, une broutille te fait exploser. Personne ne nous apprend vraiment à gérer nos émotions. Les chercheurs, eux, savent maintenant assez bien ce qui aide et ce qui aggrave.
 
 ## Qu'est-ce que la gestion des émotions chez l'adulte ?
 
@@ -26,7 +26,7 @@ Les psychologues décrivent plusieurs moments où l'on peut agir. On peut dépla
 
 ## Quelles méthodes marchent le mieux, d'après les études ?
 
-En 2012, une équipe de l'Université de Sheffield, au Royaume-Uni, a regroupé 306 comparaisons issues d'expériences sur les émotions, dans une revue de psychologie [1]. Ses résultats, avec ceux de quelques autres études, sont résumés dans ce tableau.
+En 2012, une équipe de l'Université de Sheffield, au Royaume-Uni, a regroupé 306 comparaisons issues d'expériences sur les émotions, dans une revue de psychologie [1]. Le tableau résume ses résultats et ceux de quelques autres études.
 
 | Stratégie | Ce que c'est | Ce que montrent les études |
 |---|---|---|
@@ -57,7 +57,7 @@ Ne pas crier sur quelqu'un au milieu d'une réunion, c'est utile. Les expérienc
 Souvent, ce n'est pas un manque de volonté. Deux choses pèsent beaucoup.
 
 ### La rumination
-Repasser la scène en boucle donne l'impression de chercher une solution. En réalité, c'est la stratégie la plus liée aux troubles psychiques. Une méta-analyse de l'Université Yale, aux États-Unis, a regroupé 114 études sur l'anxiété, la dépression, les troubles alimentaires et les addictions : le lien avec la rumination y était le plus fort de toutes les stratégies examinées [4]. L'évitement et le fait de retenir ses émotions étaient eux aussi liés à plus de symptômes [4]. Si c'est surtout le soir que tout tourne, l'article sur les [ruminations le soir](/ruminations-le-soir/) propose des pistes concrètes.
+Repasser la scène en boucle donne l'impression de chercher une solution. En réalité, c'est la stratégie la plus liée aux troubles psychiques. Une méta-analyse de l'Université Yale, aux États-Unis, a regroupé 114 études sur l'anxiété, la dépression, les troubles alimentaires et les addictions. Le lien avec la rumination y était le plus fort de toutes les stratégies examinées [4]. L'évitement et le fait de retenir ses émotions étaient eux aussi liés à plus de symptômes [4]. Si c'est surtout le soir que tout tourne, l'article sur les [ruminations le soir](/ruminations-le-soir/) propose des pistes concrètes.
 
 ### La fatigue
 Une nuit trop courte, et tout paraît plus lourd. Une équipe de l'Université du Nebraska a regroupé 64 études sur le sujet en 2021 [5]. Le manque de sommeil augmentait l'humeur négative de façon modérée, et faisait nettement baisser l'humeur positive [5]. Avant de te reprocher d'avoir réagi trop fort, regarde aussi comment tu as dormi.

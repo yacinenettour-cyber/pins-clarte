@@ -1,6 +1,6 @@
 ---
-titre: Sursaut à l'endormissement : pourquoi ton corps sursaute
-titre_seo: Sursaut à l'endormissement : causes, stress et que faire
+titre: Pourquoi sursaute-t-on en s'endormant ?
+titre_seo: Secousse hypnique : pourquoi on sursaute en s'endormant
 description: Sursaut à l'endormissement chez l'adulte : ce qu'est une secousse hypnique, le rôle du stress, ce qui aide à se rendormir et quand consulter.
 slug: sursaut-endormissement
 mot_cle: sursaut endormissement
@@ -126,7 +126,7 @@ Le sursaut est une secousse unique au moment de t'endormir [2]. Les jambes sans 
 
 ## Pour aller plus loin
 
-Le guide gratuit « Quand le cerveau refuse de dormir » ne traite pas les secousses elles-mêmes. Il propose une routine anti-rumination à faire au lit, des exercices pour calmer le mental et un calendrier de 30 jours, sans matériel, utiles si la peur du prochain sursaut te garde éveillé.
+Ton cœur s'emballe aussi dans la journée ? L'article sur les [palpitations et le stress](/palpitations-stress/) aide à faire le tri. Si l'inquiétude monte dès que tu te couches, lis celui sur l'[angoisse le soir](/angoisse-le-soir/). Et si le moindre bruit te réveille ensuite, celui sur le [sommeil léger](/sommeil-leger/).
 
 ## Sources
 1. [Sleep starts: Phenomenology and associations with sleep, psychological, and demographic characteristics — PLOS Mental Health (Grünberger et al., Université de Salzbourg), 2026](https://pubmed.ncbi.nlm.nih.gov/43013522/)

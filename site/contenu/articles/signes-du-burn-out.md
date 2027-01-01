@@ -1,11 +1,11 @@
 ---
-titre: Signes du burn-out : les repérer tôt et savoir qui consulter
+titre: Les signes du burn-out à repérer tôt
 titre_seo: Signes du burn-out : symptômes, alertes et qui consulter
 description: Signes du burn-out : épuisement, cynisme, perte d'efficacité. Repère les premiers signaux, la différence avec la dépression et qui consulter.
 slug: signes-du-burn-out
 mot_cle: signes du burn-out
 guide: aucun
-maj: 2026-12-18
+maj: 2027-01-01
 image: Une personne assise à son bureau en fin de journée, la tête appuyée sur une main, le regard las tourné vers la fenêtre, lumière douce de fin d'après-midi, aucun écran lisible ni texte
 ---
 ## L'essentiel
@@ -134,6 +134,8 @@ Non. Les questionnaires connus, comme l'inventaire de burn-out de Maslach, n'ont
 
 ## Pour aller plus loin
 Si tu as pensé à toi en lisant cet article, la prochaine étape est simple : prendre rendez-vous. Sur une feuille, note les signes que tu remarques, depuis quand ils sont là et ce qui se passe au travail en ce moment. Apporte-la à ton médecin traitant ou au médecin du travail. Si ce premier pas te paraît difficile, commence par en parler à quelqu'un de confiance. Plus tu repères tôt les signes du burn-out, plus tu gardes de choix pour la suite. Tu n'arrives plus à couper le soir, même quand tout va à peu près bien ? Un autre article explique pourquoi c'est si difficile de [déconnecter du travail](/deconnecter-du-travail/) et ce qui aide.
+
+Pour alléger ce qu'on te demande, tu peux aussi apprendre à [dire non sans culpabiliser](/dire-non-sans-culpabiliser/).
 
 ## Sources
 1. [Burn-out an "occupational phenomenon": International Classification of Diseases — Organisation mondiale de la santé (OMS), 2019](https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases)

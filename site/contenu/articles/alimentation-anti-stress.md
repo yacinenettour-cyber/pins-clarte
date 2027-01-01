@@ -1,6 +1,6 @@
 ---
-titre: Alimentation anti-stress : ce que la science dit vraiment
-titre_seo: Alimentation anti-stress : ce que les études montrent
+titre: Que manger quand on est stressé ?
+titre_seo: Alimentation anti-stress : quels aliments choisir ?
 description: Alimentation anti-stress : que manger contre le stress, ce que valent oméga-3, magnésium et café, ce que montrent les études et l'assiette conseillée.
 slug: alimentation-anti-stress
 mot_cle: alimentation anti-stress

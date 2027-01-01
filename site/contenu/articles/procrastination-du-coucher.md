@@ -1,11 +1,11 @@
 ---
-titre: Procrastination du coucher : pourquoi on veille et comment arrêter
-titre_seo: Procrastination du coucher : causes et 6 solutions
+titre: Pourquoi tu repousses l'heure d'aller au lit
+titre_seo: Procrastination du sommeil : pourquoi on veille, 6 solutions
 description: Procrastination du coucher (ou du sommeil) : ses causes, le lien avec le stress et 6 solutions simples pour arrêter de repousser l'heure du lit.
 slug: procrastination-du-coucher
 mot_cle: procrastination du coucher
 guide: sommeil
-maj: 2026-12-18
+maj: 2027-01-01
 image: Une chambre le soir éclairée par une petite lampe à la lumière chaude, une main qui pose un téléphone écran retourné sur la table de nuit, à côté d'un livre papier
 ---
 ## L'essentiel
@@ -102,7 +102,7 @@ Si tu repousses le coucher parce que le lit rime avec inquiétudes, le [test de 
 
 ## Si te coucher signifie perdre le seul moment à toi
 
-Après le dîner, tu as enfin le choix de ce que tu fais. Un rappel « au lit ! » mal placé ressemble alors à une contrainte de plus. Essaie de réserver le temps libre un peu plus tôt et de lui donner une fin choisie : finir le chapitre, par exemple, plutôt que fermer l’application au hasard. Si tu te couches déjà à l’heure que tu veux, mais que tu passes ensuite un long moment éveillé, le problème n’est plus le report du coucher. Lis plutôt [que faire quand le cerveau rumine le soir](/ruminations-le-soir/).
+Après le dîner, tu as enfin le choix de ce que tu fais. Un rappel « au lit » mal placé ressemble alors à une contrainte de plus. Essaie de réserver le temps libre un peu plus tôt et de lui donner une fin choisie : finir le chapitre, par exemple, plutôt que fermer l’application au hasard. Si tu te couches déjà à l’heure que tu veux, mais que tu passes ensuite un long moment éveillé, le problème n’est plus le report du coucher. Lis plutôt [que faire quand le cerveau rumine le soir](/ruminations-le-soir/).
 
 ## Questions fréquentes
 ### Pourquoi parle-t-on de « revanche » du soir ?
@@ -120,8 +120,6 @@ L'Assurance Maladie déconseille les grasses matinées, qui décalent le rythme 
 
 ## Pour aller plus loin
 Si c'est surtout le téléphone qui te retient le soir, l'article sur l'[écran avant de dormir](/ecran-avant-de-dormir/) explique ce que la lumière et les messages changent à ton sommeil. Tu remets à plus tard bien d'autres choses que le coucher, surtout celles qui t'inquiètent ? L'article sur la [procrastination liée à l'anxiété](/procrastination-anxiete/) regarde ce report-là.
-
-Si, une fois au lit, ce sont tes pensées qui prennent le relais, le guide gratuit « Quand le cerveau refuse de dormir » peut t'aider à passer ce cap. Tu y trouveras une routine anti-rumination à faire directement au lit, des exercices simples pour calmer le mental le soir et un calendrier de 30 jours pour installer ces gestes pas à pas, sans aucun matériel. C'est un appui concret quand le coucher est devenu un moment que tu redoutes.
 
 ## Sources
 1. [Bedtime procrastination: introducing a new area of procrastination — Frontiers in Psychology (Kroese et al., Université d'Utrecht), 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC4062817/)

@@ -1,12 +1,12 @@
 ---
-titre: Cauchemars à répétition : pourquoi ils reviennent et que faire
+titre: Pourquoi fait-on des cauchemars à répétition ?
 titre_seo: Cauchemars à répétition chez l'adulte : causes, que faire
 description: Cauchemars à répétition chez l'adulte : ce qui les entretient (stress, fatigue, alcool, médicaments), la technique la mieux étudiée et quand consulter.
 slug: cauchemars-a-repetition
 mot_cle: cauchemars à répétition
 guide: sommeil
 date: 2026-12-14
-maj: 2026-12-18
+maj: 2027-01-01
 image: Une femme assise en tailleur sur son lit dans une chambre sombre, de profil, face à une fenêtre à la lumière bleutée
 ---
 ## L'essentiel
@@ -125,7 +125,7 @@ Oui s'ils sont réguliers et gênent ton sommeil ou tes journées, s'ils rejouen
 
 Le réveil en pleine nuit, avec la tête qui repart, est un sujet à part entière. L'article sur le [réveil à 4 h du matin](/reveil-4h-du-matin/) explique pourquoi il est si difficile de se rendormir, et celui sur les [ruminations le soir](/ruminations-le-soir/) aide à calmer le mental avant d'éteindre.
 
-Le guide gratuit « Quand le cerveau refuse de dormir » ne traite pas les cauchemars eux-mêmes. Il propose une routine anti-rumination à faire au lit, des exercices pour calmer le mental et un calendrier de 30 jours, sans matériel, utiles si le stress de la journée te suit jusqu'au lit.
+Un réveil brutal juste en t'endormant, c'est encore autre chose, le [sursaut à l'endormissement](/sursaut-endormissement/).
 
 ## Sources
 1. [Night terrors and nightmares — NHS, 24 novembre 2025](https://www.nhs.uk/conditions/night-terrors/)

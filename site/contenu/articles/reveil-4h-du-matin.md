@@ -1,11 +1,11 @@
 ---
-titre: Réveil à 4 h du matin : quoi faire cette nuit et si ça se répète
-titre_seo: Réveil à 4 h du matin : comment se rendormir ?
+titre: Réveillé à 4 h du matin et plus moyen de dormir
+titre_seo: Réveil à 4 h du matin : signification, comment se rendormir
 description: Tu ouvres les yeux à 4 h et le sommeil ne revient pas ? Que faire cette nuit, quoi noter si cela se répète, et quand en parler à ton médecin.
 slug: reveil-4h-du-matin
 mot_cle: réveil à 4 h du matin
 guide: sommeil
-maj: 2026-12-18
+maj: 2027-01-01
 image: Chambre plongée dans la pénombre bleutée de l'aube, une personne allongée sous la couette, le visage détendu, un réveil retourné face contre la table de nuit et des rideaux épais à peine entrouverts
 ---
 ## L'essentiel
@@ -125,10 +125,10 @@ Quand le réveil tombe toujours à la même heure, regarde d'abord à quelle heu
 Pour l'Inserm, les deux font partie des signes de l'insomnie, qui associe des difficultés d'endormissement, des éveils nocturnes et/ou un réveil trop précoce, avec la sensation de ne pas avoir récupéré [2]. Le réveil à 4h du matin tient souvent des deux. C'est un éveil en fin de nuit, trop tôt pour qu'on arrive à se rendormir. Ce qui compte, ce n'est pas l'heure, mais la fréquence et la fatigue du lendemain. Au-delà de trois fois par semaine depuis au moins trois mois, l'Inserm parle d'insomnie chronique [2].
 
 ### Le réveil à 4h du matin est-il lié au cortisol ?
-Peut-être en partie, sans qu'il faille dramatiser. Chez tout le monde, le cortisol remonte normalement pendant la seconde moitié de la nuit [4]. Le stress et l'hyper-éveil peuvent rendre cette période plus fragile [2], mais le cortisol reste un facteur parmi d'autres. Ce que les études disent d'un [cortisol élevé la nuit](/cortisol-et-sommeil/) est détaillé dans un article à part.
+Peut-être en partie. Chez tout le monde, le cortisol remonte normalement pendant la seconde moitié de la nuit [4]. Le stress et l'hyper-éveil peuvent rendre cette période plus fragile [2], mais le cortisol reste un facteur parmi d'autres. Ce que les études disent d'un [cortisol élevé la nuit](/cortisol-et-sommeil/) est détaillé dans un article à part.
 
 ### Que signifie se réveiller à 4h du matin ?
-Le plus souvent, rien de grave ni de mystérieux. La fin de nuit est une période de sommeil plus léger [1], et le cortisol y remonte naturellement [4]. Le stress, l'alcool du soir, la lumière ou un coucher trop précoce fragilisent encore ce moment [3][5]. Cet article s'en tient à ce que mesure la recherche sur le sommeil. Les lectures de la médecine chinoise (l'« horloge des organes ») ou les lectures spirituelles n'en font pas partie.
+Rien de grave, le plus souvent. La fin de nuit est une période de sommeil plus léger [1], et le cortisol y remonte naturellement [4]. Le stress, l'alcool du soir, la lumière ou un coucher trop précoce fragilisent encore ce moment [3][5]. Cet article s'en tient à ce que mesure la recherche sur le sommeil. Les lectures de la médecine chinoise (l'« horloge des organes ») ou les lectures spirituelles n'en font pas partie.
 
 ### Faut-il prendre un somnifère quand on se réveille la nuit ?
 Pas de ta propre initiative. L'INSV conseille de ne jamais en prendre seul et d'en parler à ton médecin [3]. Selon l'Inserm, ces médicaments peuvent rendre service ponctuellement, mais quand l'insomnie dure, l'approche comportementale est toujours à privilégier [2].
@@ -146,7 +146,7 @@ Les mêmes repères valent. Ce qui compte surtout, c'est de savoir si tu te rend
 
 Tu t’es réveillé à cause d’un bruit, puis tu as passé une demi-heure à repenser au travail ? Le bruit et ce qui t’a gardé éveillé ne sont pas forcément la même chose. Si ce sont les pensées qui prennent le relais, lis [quoi faire quand elles tournent en boucle](/ruminations-le-soir/).
 
-Tu préfères essayer quelque chose avant ton prochain coucher ? [Découvre le premier exercice du programme en vidéo](/la-formation/#soir-1) : il est gratuit et ne demande pas d’inscription.
+Tu préfères essayer quelque chose avant ton prochain coucher ? Le [premier exercice du programme](/la-formation/#soir-1) est en vidéo. Gratuit, sans inscription.
 
 Si tu dors jusqu'au matin mais que l'angoisse te serre dès le réveil, lis l'article sur l'[angoisse le matin au réveil](/angoisse-le-matin/).
 

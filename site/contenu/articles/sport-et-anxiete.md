@@ -1,5 +1,5 @@
 ---
-titre: Sport et anxiété : quel sport aide vraiment, et combien en faire
+titre: Quel sport pratiquer contre l'anxiété ?
 titre_seo: Sport et anxiété : quel sport contre l'anxiété ?
 description: Sport et anxiété : quel sport choisir, à quelle intensité, combien de minutes par semaine, ce que montrent les études, et quand consulter.
 slug: sport-et-anxiete
@@ -20,13 +20,13 @@ Il est 18 h 30. La journée t'a laissé une barre dans la poitrine, tes pensées
 
 La réponse des études est plutôt nette. Bouger aide. Mais elles disent aussi des choses moins connues sur le type d'effort, son intensité, la peur que peut faire naître un cœur qui accélère, et les limites de cette aide. C'est ce que cet article passe en revue.
 
-## Le sport fait-il vraiment baisser l'anxiété ?
+## Le sport fait-il baisser l'anxiété ?
 
 Oui, et l'effet est réel sans être spectaculaire. L'Organisation mondiale de la santé range la baisse des symptômes de dépression et d'anxiété parmi les bienfaits reconnus de l'activité physique chez l'adulte [10]. L'Assurance maladie écrit aussi qu'elle réduit les troubles anxieux et les insomnies [12].
 
 La synthèse la plus large sur le sujet, 97 revues et plus de 128 000 participants, est présentée dans l'article pour [calmer son système nerveux](/calmer-son-systeme-nerveux/) : l'activité physique y réduit l'anxiété avec un effet d'ampleur moyenne [1].
 
-Et chez les personnes vraiment anxieuses, pas seulement stressées ? Un médecin généraliste anglais et deux chercheurs de l'Université de Manchester ont posé cette question en 2018, dans une revue consacrée aux services de santé [3]. Ils ont réuni 15 essais et 675 patients, qui avaient soit un trouble anxieux diagnostiqué, soit une anxiété élevée mesurée par un questionnaire [3]. Les programmes d'exercice d'endurance faisaient baisser l'anxiété par rapport aux personnes laissées sur liste d'attente [3]. Le bénéfice ne différait pas nettement entre les deux groupes de patients [3]. Les auteurs reconnaissent une limite, le petit nombre d'essais et des programmes très différents d'un essai à l'autre [3].
+Et chez les personnes anxieuses, pas seulement stressées ? Un médecin généraliste anglais et deux chercheurs de l'Université de Manchester ont posé cette question en 2018, dans une revue consacrée aux services de santé [3]. Ils ont réuni 15 essais et 675 patients, qui avaient soit un trouble anxieux diagnostiqué, soit une anxiété élevée mesurée par un questionnaire [3]. Les programmes d'exercice d'endurance faisaient baisser l'anxiété par rapport aux personnes laissées sur liste d'attente [3]. Le bénéfice ne différait pas nettement entre les deux groupes de patients [3]. Les auteurs reconnaissent une limite, le petit nombre d'essais et des programmes très différents d'un essai à l'autre [3].
 
 Bouger semble aussi protéger. Une équipe internationale, menée par l'Université fédérale de Santa Maria, au Brésil, a regroupé en 2019 treize études qui avaient suivi 75 831 personnes pendant au moins un an [7]. Les personnes qui se disaient très actives développaient moins souvent de l'anxiété que les plus sédentaires, et l'écart tenait après la prise en compte d'autres facteurs [7]. Ce sont des études d'observation. Elles montrent un lien, pas une preuve que le sport en est la cause.
 
@@ -110,7 +110,7 @@ Tu hésites entre une marche et une séance en salle ? Après chacune, note ce q
 
 ## Questions fréquentes
 ### Quel est le meilleur sport contre l'anxiété ?
-Aucun ne se détache vraiment. Marche, course, vélo, renforcement et yoga ont tous donné des résultats dans les essais [3][4][6]. Les programmes un peu plus intenses semblent aider un peu plus [3][5], mais le plus important reste de pratiquer régulièrement.
+Aucun ne se détache. Marche, course, vélo, renforcement et yoga ont tous donné des résultats dans les essais [3][4][6]. Les programmes un peu plus intenses semblent aider un peu plus [3][5], mais le plus important reste de pratiquer régulièrement.
 ### Combien de sport par semaine contre l'anxiété ?
 L'OMS recommande au moins 150 minutes d'activité modérée par semaine, et rappelle que toute activité compte [10]. Les essais sur l'anxiété portent sur des programmes de 12 jours à 12 semaines [4][5].
 ### Le sport peut-il aggraver l'anxiété ?
@@ -122,7 +122,7 @@ En général, non [9]. Seul un effort intense terminé moins d'une heure avant l
 
 ## Pour aller plus loin
 
-Les jours où le sport n'est pas possible, l'article pour [calmer son système nerveux](/calmer-son-systeme-nerveux/) propose des exercices de quelques minutes, à faire assis. Et si l'anxiété de la journée te suit jusqu'au lit, le guide gratuit « Quand le cerveau refuse de dormir » peut t'aider sur ce versant-là. Il ne parle pas de sport, mais il propose une routine anti-rumination à faire au lit, des exercices pour calmer le mental le soir et un calendrier de 30 jours, sans matériel.
+Les jours où le sport n'est pas possible, l'article pour [calmer son système nerveux](/calmer-son-systeme-nerveux/) propose des exercices de quelques minutes, à faire assis.
 
 ## Sources
 1. [Effectiveness of physical activity interventions for improving depression, anxiety and distress: an overview of systematic reviews — British Journal of Sports Medicine (Singh et al., Université d'Australie-Méridionale), 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10579187/)

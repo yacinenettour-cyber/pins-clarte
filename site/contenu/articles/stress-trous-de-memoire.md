@@ -1,5 +1,5 @@
 ---
-titre: Stress et trous de mémoire : pourquoi la tête se vide quand ça presse
+titre: Pourquoi le stress donne des trous de mémoire
 titre_seo: Stress et trous de mémoire : pourquoi on oublie tout
 description: Stress et trous de mémoire : pourquoi l'anxiété et la fatigue font oublier, ce qui est rassurant, ce qui aide selon les études et quand consulter.
 slug: stress-trous-de-memoire

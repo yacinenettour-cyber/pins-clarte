@@ -1,12 +1,12 @@
 ---
-titre: Mâchoire serrée et stress : pourquoi elle se crispe, et comment la relâcher
+titre: Relâcher une mâchoire serrée par le stress
 titre_seo: Mâchoire serrée et stress : causes et gestes pour relâcher
 description: Mâchoire serrée, crispée ou douloureuse avec le stress ? Ce qu'est le bruxisme, de jour comme de nuit, les gestes qui soulagent et quand voir un dentiste.
 slug: machoire-serree-stress
 mot_cle: mâchoire serrée stress
 guide: sommeil
 date: 2026-10-27
-maj: 2026-12-18
+maj: 2027-01-01
 image: Femme aux cheveux châtains qui tient une compresse blanche contre sa joue et sa mâchoire, le regard fatigué, dans une lumière claire
 ---
 ## L'essentiel
@@ -147,7 +147,9 @@ Le plus simple : desserrer les dents, lèvres fermées, plusieurs fois par jour 
 
 ## Pour aller plus loin
 
-Si c'est surtout la nuit que ta mâchoire travaille et que tes soirées restent tendues, le guide gratuit « Quand le cerveau refuse de dormir » propose une routine anti-rumination à faire au lit, des exercices pour calmer le mental le soir et un calendrier de 30 jours, sans matériel. Il ne traite pas la mâchoire elle-même, mais un mental plus calme au coucher fait partie de ce qui l'aide. Pour les autres endroits où le stress se loge dans le corps, lis l'article sur les [symptômes physiques du stress](/symptomes-physiques-du-stress/).
+Pour les autres endroits où le stress se loge dans le corps, lis l'article sur les [symptômes physiques du stress](/symptomes-physiques-du-stress/).
+
+La gorge se serre aussi ? Lis l'article sur la [boule dans la gorge](/boule-dans-la-gorge-stress/).
 
 ## Sources
 1. [Teeth grinding (bruxism) — NHS (service de santé publique britannique), 2026](https://www.nhs.uk/conditions/teeth-grinding/)

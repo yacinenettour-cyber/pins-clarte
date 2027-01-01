@@ -1,12 +1,12 @@
 ---
-titre: Démangeaisons et stress : quand l'angoisse fait gratter
+titre: Quand le stress donne des démangeaisons
 titre_seo: Démangeaisons et stress : pourquoi ça gratte, que faire
 description: Démangeaisons liées au stress ou à l'angoisse : pourquoi la peau gratte, le cercle grattage-stress, ce qui calme et les signes qui doivent faire consulter.
 slug: demangeaisons-stress
 mot_cle: démangeaisons stress
 guide: sommeil
 date: 2026-12-14
-maj: 2026-12-18
+maj: 2027-01-01
 image: Un homme en chemise bleue se gratte le dos de la main gauche avec les doigts de la main droite
 ---
 ## L'essentiel
@@ -131,7 +131,7 @@ Quand elles durent plus de quelques semaines, touchent tout le corps sans cause 
 
 La peau n'est qu'une des façons dont le corps réagit à la tension. L'article sur les [symptômes physiques du stress](/symptomes-physiques-du-stress/) passe le reste en revue, et celui sur les [tremblements liés au stress](/tremblements-stress/) parle des mains qui ne tiennent plus en place.
 
-Si c'est surtout au lit que tu te grattes, avec la tête qui tourne en même temps, le guide gratuit « Quand le cerveau refuse de dormir » peut t'aider pour la nuit. Il ne parle pas de la peau, mais il propose une routine anti-rumination à faire au lit, des exercices pour calmer le mental et un calendrier de 30 jours, sans matériel.
+D'autres signes reviennent souvent ensemble, comme la [boule dans la gorge](/boule-dans-la-gorge-stress/) ou les [vertiges](/vertiges-stress/).
 
 ## Sources
 1. [Démangeaisons de la peau ou prurit cutané : définition et causes — Assurance maladie (ameli.fr), 16 avril 2026](https://www.ameli.fr/assure/sante/themes/demangeaisons-peau/definition-causes)

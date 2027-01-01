@@ -1,12 +1,12 @@
 ---
-titre: Déconnecter du travail le soir : pourquoi c'est si dur et ce qui aide
+titre: Décrocher du travail une fois rentré chez soi
 titre_seo: Comment déconnecter du travail le soir : 5 gestes étudiés
 description: Comment déconnecter du travail le soir : pourquoi la tête reste au bureau, ce que disent les études, gestes simples et droit à la déconnexion.
 slug: deconnecter-du-travail
 mot_cle: comment déconnecter du travail le soir
 guide: sommeil
 date: 2026-11-10
-maj: 2026-12-18
+maj: 2027-01-01
 image: Femme assise sur un canapé en fin de journée, un ordinateur portable sur les genoux, la tête appuyée sur la main, l'air las
 ---
 ## L'essentiel
@@ -96,8 +96,6 @@ C'est fréquent, et ça se comprend. Dans la méta-analyse de 2016, mieux décro
 
 La lumière éteinte, plus rien ne fait écran. La réunion du lendemain prend toute la place. Pour ce moment-là, l'article sur les [ruminations le soir](/ruminations-le-soir/) propose des techniques étudiées, comme la liste de tâches écrite juste avant de dormir. Et si c'est le téléphone qui te ramène au travail jusque sous la couette, lis celui sur les [écrans avant de dormir](/ecran-avant-de-dormir/).
 
-Si ce stress de la journée t'empêche de trouver le sommeil, le guide gratuit « Quand le cerveau refuse de dormir » propose une routine anti-rumination à faire au lit, des exercices pour calmer le mental et un calendrier de 30 jours. Il ne traite pas l'organisation du travail.
-
 ## Quand consulter ?
 
 Quand l'impossibilité de décrocher s'accompagne d'autres signes qui durent. L'INRS décrit ceux de l'épuisement professionnel [11] :
@@ -143,6 +141,8 @@ Elle peut aider à moins ruminer sur le travail et à mieux dormir [7]. Elle ne 
 ## Pour aller plus loin
 
 Quand c'est la liste de tout ce qu'il faut gérer, au travail et à la maison, qui pèse, l'article sur la [charge mentale](/charge-mentale/) propose des façons de l'alléger. Pour la soirée elle-même, la [routine du soir](/routine-du-soir-anti-stress/) donne un enchaînement de gestes simples. Les autres articles sur l'épuisement sont rassemblés sur la page [Charge mentale et burn-out](/charge-mentale-et-burn-out/).
+
+Si on t'en demande toujours plus, commence par [dire non sans culpabiliser](/dire-non-sans-culpabiliser/). Et si la reprise te gâche la fin du week-end, lis l'article sur l'[insomnie du dimanche soir](/insomnie-dimanche-soir/).
 
 ## Sources
 1. [Switching off mentally: predictors and consequences of psychological detachment from work during off-job time — Journal of Occupational Health Psychology (Sonnentag & Bayer, Université de Constance), 2005](https://pubmed.ncbi.nlm.nih.gov/16248688/)

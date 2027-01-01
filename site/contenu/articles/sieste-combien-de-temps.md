@@ -1,12 +1,12 @@
 ---
-titre: Sieste : combien de temps pour vraiment récupérer ?
+titre: Combien de temps doit durer une sieste ?
 titre_seo: Sieste : combien de temps pour récupérer ?
 description: Sieste : combien de temps pour récupérer ? 10, 20 ou 90 minutes, à quelle heure, après le repas, et quand elle gêne la nuit. Ce que disent les études.
 slug: sieste-combien-de-temps
 mot_cle: sieste combien de temps
 guide: sommeil
 date: 2026-12-01
-maj: 2026-12-18
+maj: 2027-01-01
 image: Femme allongée sur un canapé sous une couette, les yeux fermés, une tasse de thé posée à côté d'elle
 ---
 ## L'essentiel
@@ -123,7 +123,7 @@ Pour la vigilance, 20 minutes environ, au-delà le réveil devient plus difficil
 ### Pourquoi je me réveille fatigué après une sieste ?
 Souvent parce qu'elle a été trop longue : une sieste qui atteint le sommeil profond donne un réveil plus lent [9]. Dans l'étude australienne, la sieste de 30 minutes donnait un passage à vide au réveil, absent avec 10 minutes [1]. Raccourcis-la, et au réveil va chercher la lumière et bouge un peu [8].
 ### Est-ce que la sieste empêche de dormir le soir ?
-Courte et en début d'après-midi, rarement [5]. Faite en fin d'après-midi, elle peut retarder ou raccourcir la nuit [5][8]. Si tu as des difficultés à dormir la nuit, mieux vaut t'en passer [10].
+Courte et en début d'après-midi, rarement [5]. Faite en fin d'après-midi, elle peut retarder ou raccourcir la nuit [5][8]. Mieux vaut t'en passer quand tu dors mal la nuit [10].
 ### Et si je n'arrive pas à m'endormir pendant la sieste ?
 Ce n'est pas un problème. Rester quelques minutes les yeux fermés, au calme, est déjà une sieste flash qui aide la vigilance [8][9]. Si tu mets plus de 20 minutes à t'endormir, c'est peut-être que ce n'est pas le bon moment ou que tu n'en as pas besoin [8].
 
@@ -131,7 +131,7 @@ Ce n'est pas un problème. Rester quelques minutes les yeux fermés, au calme, e
 
 Après le travail de nuit, ne confonds pas sieste et sommeil principal : notre guide explique comment [dormir en rentrant d’un poste de nuit](/dormir-jour-travail-nuit-bruit/).
 
-Si le coup de barre de l'après-midi s'ajoute à une fatigue qui ne te quitte pas, l'article sur la [fatigue nerveuse](/fatigue-nerveuse/) en explique les causes. Si tu te réveilles déjà épuisé le matin, lis celui sur le [réveil fatigué](/reveil-fatigue-le-matin/). Et si ce sont tes pensées du soir qui raccourcissent tes nuits, le guide gratuit « Quand le cerveau refuse de dormir » propose une routine anti-rumination à faire au lit, des exercices pour calmer le mental le soir et un calendrier de 30 jours, sans matériel.
+Si le coup de barre de l'après-midi s'ajoute à une fatigue qui ne te quitte pas, l'article sur la [fatigue nerveuse](/fatigue-nerveuse/) en explique les causes. Tu te réveilles déjà épuisé le matin ? Lis celui sur le [réveil fatigué](/reveil-fatigue-le-matin/).
 
 ## Sources
 1. [A brief afternoon nap following nocturnal sleep restriction: which nap duration is most recuperative? — Sleep (Brooks et Lack, Université Flinders, Adélaïde), 2006](https://pubmed.ncbi.nlm.nih.gov/16796222/)

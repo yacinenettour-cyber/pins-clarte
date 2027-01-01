@@ -1,5 +1,5 @@
 ---
-titre: Respiration carrée : bienfaits, durée et précautions
+titre: La respiration carrée, mode d'emploi et précautions
 titre_seo: Respiration carrée : bienfaits, danger, combien de temps
 description: Respiration carrée (4-4-4-4) : comment la faire, ce que disent les études sur ses bienfaits, combien de temps la pratiquer et les précautions.
 slug: respiration-carree
@@ -16,7 +16,7 @@ image: Jeune femme en tee-shirt blanc, les yeux fermés, qui inspire calmement d
 - Pour faire monter la variabilité cardiaque, une respiration lente à 6 respirations par minute a fait mieux qu'elle dans une étude de l'Université Brigham Young.
 - Aucun danger sérieux n'a été signalé dans les essais cités ici. Si tu dois forcer pour tenir les pauses, raccourcis les temps.
 
-Tu sors d'une réunion tendue, tu as un appel difficile dans dix minutes, ou ton cœur s'emballe dans une file d'attente. La respiration carrée sert à ces moments-là. On la trouve partout, dans les applis, chez les sophrologues, sur les vidéos de relaxation. Les études, elles, sont moins nombreuses qu'on pourrait le croire, et un peu plus nuancées. Voici comment la faire, et ce qu'on sait vraiment.
+Tu sors d'une réunion tendue, tu as un appel difficile dans dix minutes, ou ton cœur s'emballe dans une file d'attente. La respiration carrée sert à ces moments-là. On la trouve partout, dans les applis, chez les sophrologues, sur les vidéos de relaxation. Les études, elles, sont moins nombreuses qu'on pourrait le croire, et un peu plus nuancées. Voici comment la faire, et ce qu'on sait.
 
 ## Qu'est-ce que la respiration carrée ?
 
@@ -45,7 +45,7 @@ Tu n'as pas envie de compter ? Le [minuteur de respiration](/exercices-respirati
 
 Elle aide surtout à faire baisser le stress et l'anxiété sur le moment. Pour les effets à long terme, les preuves manquent encore [1].
 
-Les essais qui la testent vraiment sont rares. Dujawara, Ali et Kumari, de l'Université Galgotias, en Inde, en ont cherché dans quatre grandes bases de données jusqu'en 2025, et n'en ont trouvé que 8 (revue publiée en 2026 dans une revue de psychophysiologie appliquée). Ces essais montrent des bénéfices à court terme sur le stress ressenti, l'anxiété et l'humeur, mais pas dans toutes les études. Côté corps, les résultats partent dans plusieurs directions : la respiration ralentit dans certains essais, le cœur ou sa variabilité changent dans d'autres. Les auteurs concluent qu'il faudra des essais plus rigoureux et plus longs [1].
+Les essais qui la testent sont rares. Dujawara, Ali et Kumari, de l'Université Galgotias, en Inde, en ont cherché dans quatre grandes bases de données jusqu'en 2025, et n'en ont trouvé que 8 (revue publiée en 2026 dans une revue de psychophysiologie appliquée). Ces essais montrent des bénéfices à court terme sur le stress ressenti, l'anxiété et l'humeur, mais pas dans toutes les études. Côté corps, les résultats partent dans plusieurs directions : la respiration ralentit dans certains essais, le cœur ou sa variabilité changent dans d'autres. Les auteurs concluent qu'il faudra des essais plus rigoureux et plus longs [1].
 
 Trois études récentes donnent une idée plus précise de ce qu'on peut en attendre.
 
@@ -68,7 +68,7 @@ Plus largement, les exercices de respiration en général font un peu baisser le
 
 Pour calmer une montée de stress, les deux ont donné des résultats comparables. Pour faire monter la variabilité cardiaque, la respiration lente à 6 respirations par minute, celle qu'on appelle souvent cohérence cardiaque, a fait mieux [2][5].
 
-En 2025, Marchant et ses collègues, de l'Université Brigham Young, aux États-Unis, ont fait tester à 84 étudiants quatre façons de respirer : la respiration carrée, la 4-7-8, et deux respirations à 6 par minute (4 secondes d'inspiration pour 6 d'expiration, ou 5 et 5). La variabilité cardiaque montait davantage à 6 respirations par minute, avec un effet petit à moyen. Aucune des quatre n'a vraiment changé la tension ni l'humeur en une séance. Et la respiration à 6 par minute a entraîné une légère tendance à trop respirer, ce qu'on appelle une hyperventilation (étude parue dans une revue de psychophysiologie appliquée) [5].
+En 2025, Marchant et ses collègues, de l'Université Brigham Young, aux États-Unis, ont fait tester à 84 étudiants quatre façons de respirer : la respiration carrée, la 4-7-8, et deux respirations à 6 par minute (4 secondes d'inspiration pour 6 d'expiration, ou 5 et 5). La variabilité cardiaque montait davantage à 6 respirations par minute, avec un effet petit à moyen. Aucune des quatre n'a changé la tension ni l'humeur en une séance. Et la respiration à 6 par minute a entraîné une légère tendance à trop respirer, ce qu'on appelle une hyperventilation (étude parue dans une revue de psychophysiologie appliquée) [5].
 
 Respirer lentement fait monter les indicateurs de l'activité du [nerf vague](/nerf-vague/), selon une synthèse de 223 études menée à l'Université allemande du sport de Cologne [7]. La respiration carrée ralentit le souffle, elle aussi, mais avec deux pauses en plus.
 

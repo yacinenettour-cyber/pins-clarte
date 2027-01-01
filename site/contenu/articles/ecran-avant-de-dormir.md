@@ -1,12 +1,12 @@
 ---
-titre: Écran avant de dormir : ce qu'il change vraiment sur ton sommeil
+titre: Les écrans avant de dormir gênent-ils le sommeil ?
 titre_seo: Écran avant de dormir (adulte) : quel effet ?
 description: Écran avant de dormir chez l'adulte : ce que font la lumière, le téléphone au lit et le mode nuit selon les études, et ce qui aide à mieux dormir.
 slug: ecran-avant-de-dormir
 mot_cle: écran avant de dormir adulte
 guide: sommeil
 date: 2026-11-04
-maj: 2026-12-18
+maj: 2027-01-01
 image: Main qui tient un smartphone allumé dans une chambre plongée dans le noir, l'écran éclairant les draps d'une lumière bleutée
 ---
 ## L'essentiel
@@ -18,7 +18,7 @@ image: Main qui tient un smartphone allumé dans une chambre plongée dans le no
 
 Il est 23 h 30. Tu es au lit, la lumière est éteinte, et le téléphone est encore dans ta main. Encore une vidéo, une réponse à un message, un dernier coup d'œil aux nouvelles. Tout le monde a entendu que « les écrans empêchent de dormir ». La réalité est un peu plus nuancée, et c'est justement ce qui aide à savoir quoi changer.
 
-## Est-ce que les écrans empêchent vraiment de dormir ?
+## Est-ce que les écrans empêchent de dormir ?
 
 Oui, ils peuvent retarder le sommeil, mais pas tous de la même façon, et pas autant qu'on le dit parfois. L'Anses, l'agence française de sécurité sanitaire, a confirmé en 2019 que la lumière riche en bleu reçue le soir ou la nuit, notamment par les écrans, perturbe les rythmes biologiques et le sommeil, en particulier chez les enfants [1].
 
@@ -44,7 +44,7 @@ En 2023, une équipe du Centre de chronobiologie de l'Université de Bâle, en S
 ### Le contenu : ce qu'on fait compte autant que l'écran
 En Belgique, des chercheurs de la KU Leuven, l'université flamande de Louvain, ont interrogé 844 adultes flamands de 18 à 94 ans [4]. Six sur dix emportaient leur téléphone dans la chambre. Envoyer ou recevoir des messages et des appels une fois la lumière éteinte était lié à un endormissement plus long, à un sommeil plus agité, à plus d'insomnie et à plus de fatigue dans la journée [4]. Chez les moins de 41 ans environ, l'usage du téléphone au lit allait avec plus de fatigue et des levers plus tardifs [4].
 
-Une revue de l'Université du Danemark du Sud, parue en 2023, a regroupé 42 études sur les 16-25 ans [5]. L'usage des écrans y est lié à des nuits plus courtes et de moins bonne qualité. Le lien apparaît pour le téléphone, l'ordinateur, internet et les réseaux sociaux, mais pas pour la télévision, les consoles de jeu ni les tablettes [5]. Les auteurs restent prudents : ces études ne permettent pas de dire si l'écran abîme le sommeil, ou si l'on prend son téléphone parce qu'on dort mal [5].
+Une revue de l'Université du Danemark du Sud, parue en 2023, a regroupé 42 études sur les 16-25 ans [5]. L'usage des écrans y est lié à des nuits plus courtes et de moins bonne qualité. Le lien apparaît pour le téléphone, l'ordinateur, internet et les réseaux sociaux, mais pas pour la télévision, les consoles de jeu ni les tablettes [5]. Les auteurs restent prudents. L'écran abîme-t-il le sommeil, ou prend-on son téléphone parce qu'on dort mal ? Ces études ne permettent pas de le dire [5].
 
 ## Le mode nuit du téléphone suffit-il ?
 
@@ -67,7 +67,7 @@ Pour savoir combien de temps avant le coucher couper les écrans, l'article sur 
 
 ## Quand consulter ?
 
-Si le sommeil reste difficile même quand tu poses ton téléphone tôt, la cause est peut-être ailleurs. Parles-en à ton médecin si tu as du mal à t'endormir ou à rester endormi plusieurs nuits par semaine depuis des semaines, même quand tu poses ton téléphone tôt, ou si la fatigue de la journée te gêne au travail ou au volant.
+Si le sommeil reste difficile même quand tu poses ton téléphone tôt, la cause est peut-être ailleurs. Tu as du mal à t'endormir ou à rester endormi plusieurs nuits par semaine, depuis des semaines, même quand tu poses ton téléphone tôt ? Parles-en à ton médecin. Fais-le aussi si la fatigue de la journée te gêne au travail ou au volant.
 
 Si c'est l'inquiétude qui te garde éveillé et que tu prends ton téléphone pour ne pas penser, un psychologue peut t'aider à travailler sur ce qui tourne la nuit. Tu peux le consulter directement, et certaines séances sont remboursées avec Mon soutien psy : la liste des psychologues partenaires est sur [monsoutienpsy.ameli.fr](https://monsoutienpsy.ameli.fr/).
 
@@ -81,7 +81,7 @@ Tu arrives à éteindre après vingt minutes de lecture, mais quand tu attends u
 
 ## Questions fréquentes
 
-### Regarder son téléphone avant de dormir, est-ce vraiment mauvais ?
+### Regarder son téléphone avant de dormir, est-ce mauvais ?
 Pas forcément pour quelques minutes. Les effets les plus nets viennent de longues durées avec une lumière forte [2][3], et des échanges de messages une fois la lumière éteinte [4].
 
 ### Le mode nuit ou le filtre de lumière bleue suffit-il ?

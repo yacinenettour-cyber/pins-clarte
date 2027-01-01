@@ -1,12 +1,12 @@
 ---
-titre: Vertiges et stress : quand l'anxiété fait tourner la tête
+titre: Le stress peut-il donner des vertiges ?
 titre_seo: Vertiges et stress : symptômes, angoisse, que faire
 description: Vertiges et stress : pourquoi l'anxiété fait tourner la tête, comment la distinguer d'un vrai vertige, ce qui aide et quand appeler le 15.
 slug: vertiges-stress
 mot_cle: vertiges stress
 guide: sommeil
 date: 2026-12-08
-maj: 2026-12-18
+maj: 2027-01-01
 image: Jeune homme aux yeux fermés, la main plaquée sur le visage, appuyé contre un mur blanc dans une pièce sombre
 ---
 ## L'essentiel
@@ -82,7 +82,7 @@ Pour la suite de la journée, quelques gestes simples sont recommandés [2][4] :
 
 Pour ce dernier point, une respiration lente et régulière est un départ simple. L'article sur la [respiration carrée](/respiration-carree/) explique comment faire, en quatre temps égaux.
 
-## Ce qui aide vraiment sur la durée
+## Ce qui aide sur la durée
 
 Trouver la cause, puis rééduquer l'équilibre et apprivoiser la peur. Le médecin traitant, l'ORL ou le neurologue examine tes yeux, ton équilibre et tes oreilles, et demande parfois une mesure de l'audition [3]. Même un vertige bénin mérite d'être traité, pour éviter qu'il revienne [2].
 
@@ -134,7 +134,7 @@ Commence par ton médecin traitant. Il peut t'orienter vers un ORL ou un neurolo
 
 Les autres manifestations du stress dans le corps, du mal de tête de tension au cœur qui s'emballe, sont décrites dans l'article sur les [symptômes physiques du stress](/symptomes-physiques-du-stress/). Quand c'est surtout le cœur qui cogne, l'article sur les [palpitations et le stress](/palpitations-stress/) aide à faire la différence avec un trouble du rythme.
 
-Si l'inquiétude autour de ces vertiges te suit jusqu'au lit, le guide gratuit « Quand le cerveau refuse de dormir » peut t'aider sur le versant du mental. Il ne traite pas les vertiges, mais il propose une routine anti-rumination à faire au lit, des exercices pour calmer le mental le soir et un calendrier de 30 jours, sans matériel.
+Et si tes mains se mettent à trembler en même temps, lis celui sur les [tremblements](/tremblements-stress/).
 
 ## Sources
 1. [Définition, mécanisme et causes des vertiges — Assurance maladie, 29 septembre 2025](https://www.ameli.fr/assure/sante/themes/vertiges/definition-mecanisme-causes)

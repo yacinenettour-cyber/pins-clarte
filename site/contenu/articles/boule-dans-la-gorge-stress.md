@@ -1,12 +1,12 @@
 ---
-titre: Boule dans la gorge et stress : d'où vient cette gorge serrée
+titre: Boule dans la gorge, et si c'était le stress ?
 titre_seo: Boule dans la gorge et stress : causes, durée, que faire
 description: Boule dans la gorge et stress : pourquoi l'anxiété serre la gorge, combien de temps ça dure, ce qui soulage, et les signes qui doivent faire consulter.
 slug: boule-dans-la-gorge-stress
 mot_cle: boule dans la gorge stress
 guide: sommeil
 date: 2026-12-08
-maj: 2026-12-18
+maj: 2027-01-01
 image: Bas du visage d'une femme dans la pénombre, la main posée sur le cou, en débardeur noir
 ---
 ## L'essentiel
@@ -126,7 +126,7 @@ Aucun n'a fait ses preuves de façon solide [5]. En cas de reflux, un traitement
 
 Le ventre réagit souvent en même temps que la gorge. L'article sur la [boule au ventre](/boule-au-ventre/) explique ce lien avec le système nerveux, et celui sur les [symptômes physiques du stress](/symptomes-physiques-du-stress/) fait le tour du reste du corps.
 
-Si cette gorge serrée t'accompagne jusqu'au lit, avec des pensées qui tournent, le guide gratuit « Quand le cerveau refuse de dormir » peut t'aider pour le soir. Il ne parle pas de la gorge, mais il propose une routine anti-rumination à faire au lit, des exercices pour calmer le mental et un calendrier de 30 jours, sans matériel.
+Si c'est plutôt la tête qui tourne ou le cœur qui cogne, va voir les [vertiges](/vertiges-stress/) et les [palpitations](/palpitations-stress/).
 
 ## Sources
 1. [Feeling of something in your throat (Globus) — NHS inform, service d'information santé de l'Écosse, 24 juin 2026](https://www.nhsinform.scot/illnesses-and-conditions/ears-nose-and-throat/feeling-of-something-in-your-throat-globus/)

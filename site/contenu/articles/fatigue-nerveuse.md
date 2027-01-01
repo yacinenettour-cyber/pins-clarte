@@ -1,12 +1,12 @@
 ---
-titre: Fatigue nerveuse : symptômes, causes et ce qui aide vraiment
-titre_seo: Fatigue nerveuse : symptômes, causes et que faire ?
+titre: Fatigue nerveuse, la reconnaître et récupérer
+titre_seo: Fatigue et tension nerveuse : symptômes, causes, que faire
 description: Fatigue nerveuse : les symptômes, ce qui l'entretient (stress, sommeil, longues tâches), ce qui aide selon les études et quand consulter un médecin.
 slug: fatigue-nerveuse
 mot_cle: fatigue nerveuse symptômes
 guide: aucun
 date: 2026-10-30
-maj: 2026-12-18
+maj: 2027-01-01
 image: Femme allongée dans un lit aux draps blancs, les yeux fermés, un bras étendu, dans la lumière du matin qui entre par la fenêtre
 ---
 ## L'essentiel
@@ -16,13 +16,13 @@ image: Femme allongée dans un lit aux draps blancs, les yeux fermés, un bras �
 - Ce qui aide le mieux d'après les études : des pauses courtes et régulières, des nuits suffisantes et une activité physique régulière.
 - Une fatigue qui dure plusieurs semaines sans raison claire doit être montrée à un médecin : une anémie, un problème de thyroïde, un diabète ou une apnée du sommeil peuvent donner la même impression.
 
-Tu as passé la journée assis, tu n'as porté aucun carton, et pourtant le soir tu n'as plus la force de répondre à un message. C'est ce que beaucoup de gens appellent la fatigue nerveuse. Cette fatigue est réelle, mais le mot « nerveuse » ne dit pas ce qui la cause.
+Tu as passé la journée assis, tu n'as porté aucun carton, et pourtant le soir tu n'as plus la force de répondre à un message. C'est ce que beaucoup de gens appellent la fatigue nerveuse. On parle aussi de tension nerveuse. Cette fatigue est réelle. Le mot « nerveuse », lui, ne dit pas ce qui la cause.
 
 ## Qu'est-ce que la fatigue nerveuse ?
 
 La fatigue nerveuse est une fatigue ressentie surtout dans la tête : difficulté à se concentrer, envie de rien, impression que chaque tâche coûte deux fois plus. Le terme n'existe pas dans les classifications médicales. Les chercheurs parlent plutôt de fatigue mentale.
 
-Une équipe de l'université de Tilburg la décrit comme un signal qui apparaît quand le cerveau estime que l'effort coûte plus qu'il ne rapporte [1]. Autrement dit, la fatigue mentale pousse à lever le pied, surtout quand la tâche paraît sans intérêt ou sans fin.
+Une équipe de l'université de Tilburg la décrit comme un signal qui apparaît quand le cerveau estime que l'effort coûte plus qu'il ne rapporte [1]. On lève le pied, surtout quand la tâche paraît sans intérêt ou sans fin.
 
 ## Quels sont les symptômes de la fatigue nerveuse ?
 
@@ -60,32 +60,32 @@ En France, les adultes dormaient en moyenne 6 h 42 par nuit en semaine en 2017, 
 Une étude danoise publiée dans PNAS, menée sur les tests nationaux passés par les élèves, a montré que les résultats baissaient un peu à chaque heure de la journée qui passait. Une pause de 20 à 30 minutes faisait plus que compenser cette baisse [7].
 
 ### Le stress qui dure
-Le stress garde le corps en alerte. Quand il se prolonge, il pèse sur le sommeil et sur l'énergie de la journée. Si tu reconnais d'autres signes dans ton corps, l'article sur les [symptômes physiques du stress](/symptomes-physiques-du-stress/) peut t'aider à faire le lien.
+Le stress garde le corps en alerte. Quand il se prolonge, il pèse sur le sommeil et sur l'énergie de la journée. Pour les autres signes dans ton corps, l'article sur les [symptômes physiques du stress](/symptomes-physiques-du-stress/) peut t'aider à faire le lien.
 
 ### Une cause médicale
 L'anémie par manque de fer, une thyroïde trop active, le diabète, l'apnée du sommeil et certains médicaments font partie des causes à vérifier quand la fatigue s'installe [4].
 
 ## Comment récupérer d'une fatigue nerveuse ?
 
-Il n'existe pas de remède miracle, mais trois gestes ont des preuves en leur faveur.
+Il n'existe pas de remède miracle. Trois gestes ont des preuves en leur faveur.
 
 ### Faire des pauses courtes et régulières
-Une méta-analyse de l'université de l'Ouest de Timișoara a regroupé les études sur les micro-pauses, des pauses de 10 minutes au plus. Elles réduisent la fatigue et redonnent un peu d'énergie, avec un effet modeste. Les pauses un peu plus longues donnaient de meilleurs résultats [8]. Concrètement : lever les yeux de l'écran, marcher jusqu'à la fenêtre, boire un verre d'eau, toutes les heures environ.
+Une méta-analyse de l'université de l'Ouest de Timișoara a regroupé les études sur les micro-pauses, des pauses de 10 minutes au plus. Elles réduisent la fatigue et redonnent un peu d'énergie, avec un effet modeste. Les pauses un peu plus longues donnaient de meilleurs résultats [8]. Lève les yeux de l'écran, marche jusqu'à la fenêtre, bois un verre d'eau. Toutes les heures environ.
 
 ### Protéger ses nuits
 Viser au moins 7 heures de sommeil et des horaires réguliers reste la base [6]. Si ta tête repart dès que tu te couches, l'article sur les [ruminations le soir](/ruminations-le-soir/) propose des pistes concrètes.
 
 ### Bouger régulièrement
-Une méta-analyse de l'université de Géorgie a regroupé les essais sur le sujet. L'activité physique régulière augmente le sentiment d'énergie et réduit la fatigue, avec un effet modéré [9]. Il ne s'agit pas de faire du sport intense quand on est déjà épuisé : la marche compte aussi.
+Une méta-analyse de l'université de Géorgie a regroupé les essais sur le sujet. L'activité physique régulière augmente le sentiment d'énergie et réduit la fatigue, avec un effet modéré [9]. La marche compte aussi. Inutile de te lancer dans un sport intense si tu es déjà épuisé.
 
 ### Alléger ce qui tourne en arrière-plan
 Penser à tout, tout le temps, fatigue autant qu'une longue tâche. Si c'est ton cas, l'article sur la [charge mentale](/charge-mentale/) donne des méthodes simples pour vider un peu la tête.
 
 ## Fatigue ou somnolence : mettre des mots sur ce que tu ressens
 
-« Je me sens vidé après une heure de travail » et « je m’assoupis en lisant alors que je voulais rester éveillé » ne décrivent pas la même chose. Le second exemple évoque plutôt de la somnolence. Tu peux aussi éprouver les deux. Si tu as tendance à t’endormir involontairement en journée et que cela se répète, parle-en à ton médecin ; ne conduis pas si tu te sens somnolent [12].
+« Je me sens vidé après une heure de travail » et « je m’assoupis en lisant alors que je voulais rester éveillé » ne décrivent pas la même chose. Le second exemple évoque plutôt de la somnolence. Tu peux aussi éprouver les deux. T’endormir sans le vouloir en journée, plusieurs fois, c’est à signaler à ton médecin. Et ne conduis pas si tu te sens somnolent [12].
 
-**Exemple fictif de note :** « Cette semaine, j’ai dormi environ sept heures par nuit. Je traîne dès le réveil, j’ai du mal à me concentrer après le repas et j’ai dû laisser plusieurs tâches de côté. » Pour préparer un rendez-vous, quelques notes sur ton sommeil, tes activités et ce que tu n’arrives plus à faire sont plus parlantes que le seul mot « fatigue ». Ne retarde pas une consultation pour terminer ton relevé si la fatigue persiste ou s’accompagne d’autres symptômes [11].
+Avant un rendez-vous, tu peux écrire quelque chose comme « Cette semaine, j’ai dormi environ sept heures par nuit. Je traîne dès le réveil, j’ai du mal à me concentrer après le repas et j’ai dû laisser plusieurs tâches de côté ». C’est plus parlant que le seul mot « fatigue ». Ne retarde pas une consultation pour terminer ton relevé si la fatigue persiste ou s’accompagne d’autres symptômes [11].
 
 ## Quand consulter ?
 
@@ -99,7 +99,7 @@ Si des idées noires accompagnent cette fatigue, appelle le 3114, le numéro nat
 
 Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psychologue.
 
-Si tu te demandes si cette fatigue signifie que ton cortisol est trop haut ou trop bas, commence par [comprendre le rôle du cortisol et les limites d’un dosage isolé](/cortisol-hormone-du-stress/). La fatigue seule ne permet pas de déduire ton taux de cortisol.
+Tu te demandes si ton cortisol est trop haut ou trop bas ? Commence par [comprendre le rôle du cortisol et les limites d’un dosage isolé](/cortisol-hormone-du-stress/). La fatigue seule ne permet pas de déduire ton taux de cortisol.
 
 ## Un week-end de repos ne donne pas toujours une réponse
 

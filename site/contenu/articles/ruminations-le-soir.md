@@ -1,11 +1,11 @@
 ---
-titre: Ruminations le soir : que faire quand ton cerveau s’emballe ?
-titre_seo: Ruminations le soir : que faire quand le cerveau tourne ?
+titre: Comment arrêter de ruminer le soir ?
+titre_seo: Comment arrêter de ruminer le soir et la nuit ?
 description: Tu rejoues ta journée au moment de dormir ? Essaie deux lignes dans un carnet et choisis quoi laisser à demain, sans lutter pour vider ta tête.
 slug: ruminations-le-soir
 mot_cle: ruminations le soir
 guide: sommeil
-maj: 2026-12-18
+maj: 2027-01-01
 image: Jeune femme allongée dans son lit à la lumière tamisée d'une lampe de chevet, les yeux ouverts et le regard pensif, un carnet et un stylo posés sur la table de nuit, ambiance calme aux tons chauds
 ---
 ## L'essentiel
@@ -103,7 +103,7 @@ La défocalisation cognitive, qu'on appelle parfois le « mélange cognitif », 
 
 Précision honnête : l'étude portait sur une scène choisie à l'avance. La version « mélange » en est une variante pratique. Garde celle qui te va.
 
-Si tu préfères te laisser guider, la [méditation pour les ruminations du soir en vidéo](https://youtu.be/SCUS59y5kNs) enchaîne une respiration lente, la détente du corps et une scène calme à imaginer, avec une voix douce (voix de synthèse), puis 20 minutes de musique. Elle dure 30 minutes et se trouve sur notre chaîne YouTube : écoute-la allongé, jamais en conduisant.
+Tu préfères te laisser guider ? La [méditation pour les ruminations du soir en vidéo](https://youtu.be/SCUS59y5kNs) enchaîne une respiration lente, la détente du corps et une scène calme à imaginer, avec une voix de synthèse, puis 20 minutes de musique. Elle dure 30 minutes. Écoute-la allongé, jamais en conduisant.
 
 ### 4. Ralentir ta respiration
 
@@ -123,7 +123,7 @@ Il s'agit de réapprendre à ton corps que le lit sert à dormir [7]. Quand une 
 
 ### 6. Créer un sas entre la journée et la nuit
 
-C'est un rituel, toujours le même, qui annonce le coucher. L'Inserm recommande un « couvre-feu digital » le soir et un rituel constant et régulier autour du coucher [1], un peu comme la [routine du soir en 7 étapes](/routine-du-soir-anti-stress/). Ça peut donner, par exemple, écrans coupés, lumière tamisée, douche tiède, quelques pages d'un livre, et ta liste de tâches pour finir. Dans le même ordre chaque soir, pour que ça devienne un repère. Et si ton problème est plutôt de repousser ce moment parce que la soirée est le seul temps calme pour toi, lis notre article sur la [procrastination du sommeil et ses causes](/procrastination-du-coucher/).
+C'est un rituel, toujours le même, qui annonce le coucher. L'Inserm recommande un « couvre-feu digital » le soir et un rituel constant et régulier autour du coucher [1], un peu comme la [routine du soir en 7 étapes](/routine-du-soir-anti-stress/). Ça peut donner, par exemple, écrans coupés, lumière tamisée, douche tiède, quelques pages d'un livre, et ta liste de tâches pour finir. Dans le même ordre chaque soir, pour que ça devienne un repère. Tu repousses ce moment parce que la soirée est ton seul temps calme ? C'est le sujet de l'article sur la [procrastination du sommeil et ses causes](/procrastination-du-coucher/).
 
 Si tu préfères une routine toute prête, le guide gratuit présenté en fin d'article propose une routine anti-rumination à faire au lit.
 
@@ -157,7 +157,7 @@ Si tes pensées tournent aussi dans la journée, le [test d'anxiété gratuit (G
 
 ## Quelle phrase noter quand tu t’en veux pour une conversation ?
 
-Dans le carnet, « j’ai été nul » est trop vague pour choisir quoi faire. Essaie plutôt « je regrette d’avoir coupé la parole à Léa ». Si tu veux réparer quelque chose, note un geste précis pour demain. Si rien ne demande de réponse ce soir, laisse la deuxième ligne vide. Ça t’évite de transformer l’exercice en relecture complète de ta journée.
+Dans le carnet, « j’ai été nul » est trop vague pour choisir quoi faire. Essaie plutôt « je regrette d’avoir coupé la parole à Léa ». Il y a quelque chose à réparer ? Note un geste précis pour demain. Si rien ne demande de réponse ce soir, laisse la deuxième ligne vide. Ça t’évite de transformer l’exercice en relecture complète de ta journée.
 
 ## Questions fréquentes
 
@@ -167,7 +167,7 @@ Parce que le soir, rien ne vient plus occuper ton attention. Au lit, l'esprit va
 ### Est-ce normal de ruminer certains soirs ?
 Oui. Une nuit agitée après une journée difficile, ça arrive à beaucoup de monde. L'Inserm précise que ces insomnies passagères durent une ou quelques nuits et s'en vont avec leur cause [1]. Si ça devient régulier, parles-en à ton médecin.
 
-### Écrire avant de dormir, ça aide vraiment ?
+### Écrire avant de dormir, ça aide ?
 Les études vont plutôt dans ce sens. Chez de jeunes adultes, cinq minutes passées à écrire une liste de tâches précise avant de se coucher sont allées de pair avec un endormissement plus rapide [4]. Et chez des étudiants insomniaques, noter ses soucis avec des pistes de solution, plus tôt dans la soirée, a réduit l'agitation mentale [5].
 
 ### Que faire si je ne dors toujours pas après 20 minutes ?
@@ -186,9 +186,7 @@ Oui. Ce sont deux noms pour les mêmes pensées qui tournent en boucle sans jama
 
 Si c’est l’alarme du lendemain qui fait tourner les pensées, lis plutôt quoi faire quand il est [impossible de dormir avant un réveil tôt](/impossible-dormir-lever-tot/).
 
-Si tes soirées ressemblent souvent à ce manège, le guide gratuit « Quand le cerveau refuse de dormir » peut t'accompagner pas à pas. Tu y trouveras une routine anti-rumination à faire directement au lit, des exercices pour calmer ton mental le soir et un calendrier de 30 jours pour installer ces gestes en douceur. Aucun matériel n'est nécessaire, ton lit et quelques minutes suffisent.
-
-Au lit, quand les pensées tournent, l'[audio de respiration guidée de 10 minutes](/respiration-guidee/) peut t'aider à ralentir, les yeux fermés. Et si ce sont tes muscles qui restent tendus, la [relaxation Jacobson](/relaxation-jacobson/) se fait elle aussi au lit, zone par zone. Quand tout commence bien avant le coucher, dès la sortie du bureau, l'article pour [déconnecter du travail le soir](/deconnecter-du-travail/) prend le problème plus tôt dans la soirée.
+Au lit, quand les pensées tournent, l'[audio de respiration guidée de 10 minutes](/respiration-guidee/) peut t'aider à ralentir, les yeux fermés. Tes muscles restent tendus ? La [relaxation Jacobson](/relaxation-jacobson/) se fait elle aussi au lit, zone par zone. Quand tout commence bien avant le coucher, dès la sortie du bureau, l'article pour [déconnecter du travail le soir](/deconnecter-du-travail/) prend le problème plus tôt dans la soirée.
 
 Une image choquante qui surgit d'un coup, ce n'est pas tout à fait une rumination : l'article sur les [pensées intrusives](/pensees-intrusives/) explique pourquoi elles s'accrochent quand on essaie de les chasser.
 

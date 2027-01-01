@@ -1,7 +1,7 @@
 ---
-titre: Acouphènes et stress : pourquoi le sifflement s'aggrave et ce qui aide
+titre: Le stress aggrave-t-il les acouphènes ?
 titre_seo: Acouphènes et stress : symptômes, fatigue, ce qui aide
-description: Acouphènes et stress : pourquoi le sifflement augmente avec la fatigue et l'anxiété, ce qui aide vraiment, et les signes qui imposent de consulter vite.
+description: Acouphènes et stress : pourquoi le sifflement augmente avec la fatigue et l'anxiété, ce qui aide, et les signes qui imposent de consulter vite.
 slug: acouphenes-stress
 mot_cle: acouphènes stress
 guide: sommeil
@@ -54,7 +54,7 @@ Le sommeil est souvent le premier touché. L'Assurance maladie cite, quand les a
 
 Ce dernier point compte. Ce n'est pas seulement le son qui pèse sur les nuits, c'est aussi la détresse qu'il provoque [7]. Et sur ce terrain-là, on a des leviers.
 
-## Ce qui aide vraiment
+## Ce qui aide
 
 Commencer par un bilan, puis agir sur l'attention, le silence et le stress. Le médecin traitant adresse en général à un ORL, qui fait toujours mesurer l'audition [2]. Si une cause est trouvée (bouchon de cérumen, otite, problème de vaisseau), la traiter peut faire disparaître ou diminuer les acouphènes [2]. Quand aucune maladie n'est en cause, ce qui est le cas le plus fréquent, il n'existe pas de traitement spécifique, mais plusieurs approches soulagent [2].
 
@@ -128,7 +128,7 @@ Pas forcément, mais il doit être vérifié par un médecin, qui pourra t'orien
 
 ## Pour aller plus loin
 
-Si le stress te tient surtout le soir, l'article sur comment [calmer son système nerveux](/calmer-son-systeme-nerveux/) propose des gestes simples. Et quand le sifflement s'ajoute à une tête qui tourne au moment de dormir, le guide gratuit « Quand le cerveau refuse de dormir » peut t'aider sur le versant du mental. Il ne traite pas les acouphènes, mais il propose une routine anti-rumination à faire au lit, des exercices pour calmer le mental le soir et un calendrier de 30 jours, sans matériel.
+Si le stress te tient surtout le soir, l'article sur comment [calmer son système nerveux](/calmer-son-systeme-nerveux/) propose des gestes simples.
 
 ## Sources
 1. [Les acouphènes : définition, causes, conséquences — Assurance maladie, 29 juillet 2026](https://www.ameli.fr/assure/sante/themes/acouphenes/definition-causes-consequences-acouphenes)

@@ -112,8 +112,6 @@ C'est fréquent. Le café de l'après-midi est une pièce du puzzle, rarement la
 
 Tu as arrêté le café à midi et tu tournes encore dans ton lit à minuit ? Alors le problème est peut-être ailleurs, du côté du bruit ou de l'alcool du soir, par exemple. L'article sur le [sommeil léger](/sommeil-leger/) passe ces pistes en revue. Celui sur les [ruminations le soir](/ruminations-le-soir/) s'occupe des pensées qui tournent.
 
-Si ce sont ces pensées-là qui t'empêchent de dormir, le guide gratuit « Quand le cerveau refuse de dormir » propose une routine anti-rumination à faire au lit, des exercices pour calmer le mental et un calendrier de 30 jours. Il ne parle pas de café.
-
 ## Quand consulter ?
 
 Quand le sommeil reste difficile malgré un café pris plus tôt. L'INSV parle d'insomnie quand les difficultés reviennent au moins trois fois par semaine depuis au moins un mois, avec des conséquences dans la journée comme la fatigue, le manque de concentration ou l'irritabilité [12]. Dans ce cas, parles-en à ton médecin [12].

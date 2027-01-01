@@ -1,12 +1,12 @@
 ---
-titre: Palpitations et stress : pourquoi le cœur s'emballe et que faire
+titre: Palpitations et stress, d'où ça vient et quoi faire
 titre_seo: Palpitations cardiaques et stress : que faire, quand consulter ?
 description: Palpitations au repos, après un stress ou la nuit : quels signes noter, quand consulter ou appeler le 15 ? Des repères sourcés et une fiche à recopier.
 slug: palpitations-stress
 mot_cle: palpitations stress
 guide: sommeil
 date: 2026-11-08
-maj: 2026-12-23
+maj: 2027-01-01
 image: Femme assise sur un canapé gris, les mains jointes posées sur le genou
 ---
 ## L'essentiel
@@ -69,7 +69,7 @@ Parce que certains troubles du rythme ressemblent beaucoup à une crise d'angois
 3. Parmi ces 59 personnes, plus d'une sur deux (54 %) s'étaient entendu dire que leurs symptômes venaient de la panique, de l'anxiété ou du stress. C'était le cas de 65 % des femmes contre 32 % des hommes [7].
 4. Une fois le bon traitement fait, le plus souvent une ablation, les symptômes ont disparu chez 86 % des participants [7].
 
-L'Assurance maladie décrit une de ces tachycardies, la maladie de Bouveret : des crises qui commencent et finissent brusquement, durent plusieurs minutes, s'accompagnent d'une envie d'uriner, et surviennent souvent chez des personnes jeunes, après une émotion [1]. Une émotion peut donc déclencher un vrai trouble du rythme. Imagine un cœur qui part d'un coup à toute vitesse pendant une réunion, puis s'arrête net un quart d'heure plus tard. Ce détail compte. C'est pour ça que l'Assurance maladie conseille de noter si tes palpitations commencent et s'arrêtent brutalement ou progressivement [2].
+Parmi ces tachycardies, l'Assurance maladie décrit la maladie de Bouveret. Ce sont des crises qui commencent et finissent brusquement, durent plusieurs minutes, s'accompagnent d'une envie d'uriner, et surviennent souvent chez des personnes jeunes, après une émotion [1]. Une émotion peut donc déclencher un vrai trouble du rythme. Imagine un cœur qui part d'un coup à toute vitesse pendant une réunion, puis s'arrête net un quart d'heure plus tard. Ce détail compte. C'est pour ça que l'Assurance maladie conseille de noter si tes palpitations commencent et s'arrêtent brutalement ou progressivement [2].
 
 Si c'est ton cas, ce n'est pas de l'hypocondrie de demander qu'on vérifie. C'est une information utile pour ton médecin.
 
@@ -187,7 +187,7 @@ Souvent quelques secondes ou quelques minutes [1]. Si elles durent plus de quelq
 Les palpitations liées à l'anxiété peuvent réveiller la nuit [6]. Le manque de sommeil peut aussi en donner [1][4]. Si elles s'accompagnent d'autres signes ou se répètent, parles-en à ton médecin [2].
 
 ### Faut-il arrêter le café quand on a des palpitations ?
-L'Assurance maladie conseille de diminuer la caféine [2]. Dans un essai de 2023, le café augmentait les extrasystoles ventriculaires, sans hausse nette de celles des oreillettes [9].
+Diminuer la caféine fait partie des conseils de l'Assurance maladie [2]. Dans un essai de 2023, le café augmentait les extrasystoles ventriculaires, sans hausse nette de celles des oreillettes [9].
 
 ### Quand s'inquiéter pour des palpitations ?
 Tout de suite si elles s'accompagnent d'une douleur dans la poitrine, d'un essoufflement, d'un malaise ou de vertiges : c'est le 15 ou le 112 [2]. Si elles reviennent, durent ou changent, sans ces signes, prends rendez-vous chez ton médecin [2][4].
@@ -195,6 +195,8 @@ Tout de suite si elles s'accompagnent d'une douleur dans la poitrine, d'un essou
 ## Pour aller plus loin
 
 Le cœur n'est qu'une partie du tableau : l'article sur les [symptômes physiques du stress](/symptomes-physiques-du-stress/) passe le corps en revue, zone par zone. Quand ce sont plutôt les mains qui se mettent à trembler, celui sur les [tremblements liés au stress](/tremblements-stress/) prend le relais. Et la page [Stress et système nerveux](/stress-et-systeme-nerveux/) rassemble les articles du site sur le stress, le cortisol et le nerf vague.
+
+Le stress donne aussi des [vertiges](/vertiges-stress/) ou une [boule dans la gorge](/boule-dans-la-gorge-stress/). Chacun a son article.
 
 ## Sources
 1. [Palpitations cardiaques : définition et causes — Assurance maladie (ameli.fr), 2026](https://www.ameli.fr/assure/sante/themes/palpitations-cardiaques/definition)

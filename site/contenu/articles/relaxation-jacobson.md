@@ -1,12 +1,12 @@
 ---
-titre: Relaxation Jacobson pour dormir : la méthode pas à pas et ce que disent les études
+titre: La relaxation de Jacobson, pas à pas, pour dormir
 titre_seo: Relaxation Jacobson pour dormir : la méthode pas à pas
-description: Relaxation musculaire progressive de Jacobson pour s'endormir : la méthode zone par zone, combien de temps, et ce que montrent vraiment les études.
+description: Relaxation musculaire progressive de Jacobson pour s'endormir : la méthode zone par zone, combien de temps, et ce que montrent les études.
 slug: relaxation-jacobson
 mot_cle: relaxation Jacobson
 guide: sommeil
 date: 2026-10-25
-maj: 2026-12-18
+maj: 2027-01-01
 image: Jeune femme allongée sur le dos dans un lit blanc, les yeux fermés, le corps détendu sous la couette
 ---
 ## L'essentiel
@@ -135,7 +135,7 @@ Les deux ont des études derrière elles. Si ton corps est crispé, commence par
 
 ## Pour aller plus loin
 
-Si, même le corps détendu, ton mental continue de tourner une fois au lit, le guide gratuit « Quand le cerveau refuse de dormir » prend le relais. Il propose une routine anti-rumination à faire directement au lit, des exercices pour calmer le mental le soir et un calendrier de 30 jours, sans matériel.
+Le corps est détendu et la tête continue ? L'article pour [arrêter de ruminer le soir](/ruminations-le-soir/) s'occupe de la suite. Si c'est ta [mâchoire qui reste serrée](/machoire-serree-stress/), elle a aussi le sien.
 
 ## Sources
 1. [The effects of progressive muscle relaxation on sleep quality in adults: a systematic review and meta-analysis of randomized controlled trials — Frontiers in Public Health (Li et al., Université Putra Malaysia), 2026](https://pubmed.ncbi.nlm.nih.gov/42625730/)

@@ -1,12 +1,12 @@
 ---
-titre: Symptômes physiques du stress : les signes, de la tête au ventre
-titre_seo: Symptômes du stress : signes physiques et quand consulter
+titre: Ce que le stress fait au corps, de la tête au ventre
+titre_seo: Symptômes physiques du stress : signes et quand consulter
 description: Mal de tête, tensions, palpitations, ventre noué, fatigue : tableau des symptômes physiques du stress, repères pour les décrire et signes d'alerte.
 slug: symptomes-physiques-du-stress
 date: 2026-10-15
 mot_cle: symptômes physiques du stress
 guide: sommeil
-maj: 2026-12-23
+maj: 2027-01-01
 image: Personne de dos dans un champ au coucher du soleil, une main posée sur la nuque tendue
 ---
 ## L'essentiel
@@ -21,7 +21,7 @@ Les symptômes physiques du stress, ce sont les signaux que ton corps envoie qua
 
 Parce que le stress est d'abord une réaction du corps. Devant une situation qu'il juge menaçante, l'organisme libère de l'adrénaline. Le cœur accélère, la tension artérielle monte, la vigilance aussi, et la température du corps grimpe [1].
 
-Cette réaction sert à se préparer à agir, par exemple en envoyant plus d'oxygène aux organes qui vont travailler [1]. Sur quelques minutes, elle rend service. Quand la situation se prolonge, d'autres hormones prennent le relais, dont le cortisol. Et c'est lorsque le stress s'installe que les symptômes physiques arrivent, en quelques semaines d'après l'INRS [1]. Si tu veux savoir ce que fait chaque hormone, notre article sur le [cortisol, l'hormone du stress](/cortisol-hormone-du-stress/) l'explique.
+Cette réaction sert à se préparer à agir, par exemple en envoyant plus d'oxygène aux organes qui vont travailler [1]. Sur quelques minutes, elle rend service. Quand la situation se prolonge, d'autres hormones prennent le relais, dont le cortisol. Et c'est lorsque le stress s'installe que les symptômes physiques arrivent, en quelques semaines d'après l'INRS [1]. Pour savoir ce que fait chaque hormone, notre article sur le [cortisol, l'hormone du stress](/cortisol-hormone-du-stress/) l'explique.
 
 Les troubles anxieux ne sont pas la même chose qu'un stress passager. Ils donnent pourtant eux aussi des signes physiques très variés, qui changent d'une personne à l'autre, comme des douleurs et tensions musculaires, des fourmillements, des palpitations, des douleurs dans la poitrine, des troubles digestifs, une envie fréquente d'uriner, de la fatigue, des maux de tête ou des vertiges [2].
 
@@ -118,11 +118,11 @@ Ces études ne disent pas que le stress « fait tomber malade » à coup sûr. E
 
 Le sommeil et l'énergie en pâtissent aussi. L'INRS cite les troubles du sommeil, et l'Assurance maladie range les insomnies, la somnolence en journée et la fatigue parmi les signes physiques des troubles anxieux [1][2].
 
-D'autres signes, moins connus, sont décrits, comme des sueurs inhabituelles [1], des fourmillements ou une envie fréquente d'uriner [2]. Les mains qui tremblent ont leur propre article. Celui sur les [tremblements et le stress](/tremblements-stress/) aide à repérer ceux qui doivent faire consulter. Une peau qui se met à gratter dès que la tension monte est traitée à part, dans l'article sur les [démangeaisons et le stress](/demangeaisons-stress/). Un sifflement ou un bourdonnement d'oreille peut aussi se faire plus présent dans les périodes de tension : l'article sur les [acouphènes et le stress](/acouphenes-stress/) explique pourquoi, et quels signes doivent faire consulter. Notre article sur le [cortisol et le sommeil](/cortisol-et-sommeil/) explique le lien entre stress et nuits agitées. Si tu te sens en alerte permanente, à sursauter pour un rien, jette aussi un œil aux [symptômes de l'hypervigilance](/hypervigilance/). Et si c'est surtout ta tête qui ne débranche jamais, avec une liste de choses à penser qui tourne en continu, lis notre article sur les [symptômes de la charge mentale](/charge-mentale/).
+D'autres signes, moins connus, sont décrits, comme des sueurs inhabituelles [1], des fourmillements ou une envie fréquente d'uriner [2]. Les mains qui tremblent ont leur propre article. Celui sur les [tremblements et le stress](/tremblements-stress/) aide à repérer ceux qui doivent faire consulter. Une peau qui se met à gratter dès que la tension monte est traitée à part, dans l'article sur les [démangeaisons et le stress](/demangeaisons-stress/). Un sifflement ou un bourdonnement d'oreille peut aussi se faire plus présent dans les périodes de tension : l'article sur les [acouphènes et le stress](/acouphenes-stress/) explique pourquoi, et quels signes doivent faire consulter. Notre article sur le [cortisol et le sommeil](/cortisol-et-sommeil/) explique le lien entre stress et nuits agitées. Si tu te sens en alerte permanente, à sursauter pour un rien, jette aussi un œil aux [symptômes de l'hypervigilance](/hypervigilance/). Ta tête ne débranche jamais, avec une liste de choses à penser qui tourne en continu ? Lis notre article sur les [symptômes de la charge mentale](/charge-mentale/).
 
 ## Stress ou autre chose : comment faire la différence ?
 
-Seul, tu ne peux pas vraiment trancher. Aucun de ces symptômes n'appartient au stress seul, et l'Assurance maladie souligne qu'il est difficile de juger soi-même de son état psychologique [2][3].
+Seul, tu ne peux pas trancher. Aucun de ces symptômes n'appartient au stress seul, et l'Assurance maladie souligne qu'il est difficile de juger soi-même de son état psychologique [2][3].
 
 Pour savoir d'où viennent tes symptômes, ton médecin te demandera depuis quand ils sont là, à quelle fréquence, avec quelle intensité, et comment ils pèsent sur ta vie de tous les jours. Il cherchera aussi ce qui a pu les déclencher, les médicaments que tu prends, ta consommation d'alcool et d'autres problèmes de santé possibles [2]. Note tout ça avant le rendez-vous, c'est ce qui l'aidera le plus.
 
@@ -132,7 +132,7 @@ Pour faire le point sur ton anxiété, le [test de stress et d'anxiété](/test-
 
 Le plus utile est de décrire un **changement par rapport à ton état habituel**. Par exemple : « Depuis trois semaines, j’ai la nuque tendue en fin de journée et je dors moins bien. La tension diminue certains jours de repos, mais pas tous. » Ce genre de détail est plus utile qu’une liste de symptômes cochés. L’INRS décrit notamment des douleurs, des troubles digestifs et des difficultés de sommeil quand les situations stressantes persistent [1].
 
-Si tu veux prendre une note, garde trois repères : **où** tu le ressens, **quand** ça apparaît et **ce que ça t’empêche de faire**. Tu peux reprendre ce format lors d’un rendez-vous :
+Prends une note courte. Où tu le ressens, quand ça apparaît, ce que ça t’empêche de faire. Tu peux reprendre ce format lors d’un rendez-vous :
 
 | Repère | Exemple fictif |
 |---|---|
@@ -190,9 +190,9 @@ Seul un médecin peut le dire, puisque aucun de ces signes n'appartient au stres
 
 ## Pour aller plus loin
 
-Une fois qu'un médecin a écarté une autre cause, notre article pour [calmer son système nerveux](/calmer-son-systeme-nerveux/) détaille des gestes étudiés, dont la marche et la relaxation musculaire. Si tu veux faire une pause, le [minuteur de cohérence cardiaque gratuit](/exercices-respiration/) propose une respiration lente de cinq minutes, sans inscription. Il s’agit d’un outil de bien-être, pas d’un traitement. Et pour comprendre pourquoi un stress qui dure finit par peser sur le corps, il y a notre article sur le [cortisol, l'hormone du stress](/cortisol-hormone-du-stress/).
+Une fois qu'un médecin a écarté une autre cause, notre article pour [calmer son système nerveux](/calmer-son-systeme-nerveux/) détaille des gestes étudiés, dont la marche et la relaxation musculaire. Pour une pause, le [minuteur de cohérence cardiaque gratuit](/exercices-respiration/) propose cinq minutes de respiration lente, sans inscription. Ce n’est pas un traitement. Et pour comprendre pourquoi un stress qui dure finit par peser sur le corps, il y a notre article sur le [cortisol, l'hormone du stress](/cortisol-hormone-du-stress/).
 
-Si ce stress te suit jusqu'au lit, avec des pensées qui tournent au moment d'éteindre la lumière, le guide gratuit « Quand le cerveau refuse de dormir » propose une routine anti-rumination à faire directement au lit, des exercices pour calmer le mental le soir et un calendrier de 30 jours, sans matériel.
+Quand c'est la gorge qui se serre, il y a un article sur la [boule dans la gorge](/boule-dans-la-gorge-stress/).
 
 ## Sources
 1. [Stress au travail : effets sur la santé — Institut national de recherche et de sécurité (INRS), 2023](https://www.inrs.fr/risques/stress/effets-sante.html)

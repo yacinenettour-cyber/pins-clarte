@@ -81,7 +81,7 @@
     }
     var grille = [1, 2, 3, 4, 5].map(function (v) { return '<line x1="8" x2="' + (L - 8) + '" y1="' + y(v) + '" y2="' + y(v) + '"/>'; }).join("");
     courbe.innerHTML = '<svg viewBox="0 0 ' + L + " " + H + '" aria-hidden="true"><g class="jr-grille">' + grille + "</g>" + trace("t") + trace("h") + "</svg>" +
-      '<p class="jr-legende"><span class="jr-puce-h"></span>Humeur <span class="jr-puce-t"></span>Stress · 14 derniers jours, du plus ancien au plus récent</p>';
+      '<p class="jr-legende"><span class="jr-puce-h"></span>Humeur <span class="jr-puce-t"></span>Stress, 14 derniers jours, du plus ancien au plus récent</p>';
   }
 
   /* Repère : humeur basse presque tous les jours sur 14 jours (au moins 7 notes, 80 % à « difficile » ou moins). */
@@ -98,8 +98,8 @@
     dessinerCourbe(notes);
     repere(notes);
     var lignes = notes.slice().reverse().slice(0, 60).map(function (n) {
-      return '<tr><th scope="row" data-label="Date">' + dateFr(n.d) + '</th><td data-label="Humeur">' + n.h + " · " + ECHELLES.h[n.h - 1] +
-        '</td><td data-label="Stress">' + n.t + " · " + ECHELLES.t[n.t - 1] + '</td><td data-label="Nuit">' + n.s + " · " + ECHELLES.s[n.s - 1] +
+      return '<tr><th scope="row" data-label="Date">' + dateFr(n.d) + '</th><td data-label="Humeur">' + n.h + ", " + ECHELLES.h[n.h - 1] +
+        '</td><td data-label="Stress">' + n.t + ", " + ECHELLES.t[n.t - 1] + '</td><td data-label="Nuit">' + n.s + ", " + ECHELLES.s[n.s - 1] +
         '</td><td data-label="' + (n.n ? "Note" : "") + '">' + echapper(n.n || "") + "</td></tr>";
     }).join("");
     liste.innerHTML = notes.length

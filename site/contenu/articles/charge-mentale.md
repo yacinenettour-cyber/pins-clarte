@@ -1,5 +1,5 @@
 ---
-titre: Charge mentale : définition, signes et 6 façons de l'alléger
+titre: Reconnaître la charge mentale et l'alléger
 titre_seo: Charge mentale : définition, symptômes et solutions
 description: Charge mentale : définition, origine du terme, symptômes physiques quand elle déborde et 6 méthodes pour l'alléger, à la maison comme au travail.
 slug: charge-mentale
@@ -145,7 +145,7 @@ Non. Tout le monde peut la porter, à la maison comme au travail. Mais dans les 
 ### Quelle est la différence entre charge mentale et burn-out ?
 La charge mentale, c'est le travail d'organisation et d'anticipation qui occupe l'esprit. Le burn-out, c'est un épuisement physique, émotionnel et mental lié à un investissement prolongé dans un travail exigeant, et c'est à un médecin de le repérer [6]. Quand la charge mentale est trop lourde depuis trop longtemps, c'est le moment de guetter les signes d'épuisement.
 
-### Faire une liste avant de dormir aide-t-il vraiment ?
+### Faire une liste avant de dormir aide-t-il ?
 Une étude en laboratoire du sommeil va dans ce sens. De jeunes adultes qui écrivaient pendant 5 minutes leur liste de choses à faire avant d'éteindre se sont endormis environ 9 minutes plus vite que ceux qui notaient ce qu'ils avaient déjà fait [5]. Plus la liste était précise, plus l'effet était net [5]. À essayer chez toi, donc, sans en attendre une solution à l'insomnie.
 
 ### Comment parler de charge mentale à son ou sa partenaire ?
@@ -155,8 +155,6 @@ Proposez de lister ensemble tout ce qui fait tourner le foyer, sans oublier les 
 Quand la charge mentale fait déborder les émotions, l'article sur la [gestion des émotions](/gestion-des-emotions/) donne des repères simples pour reprendre la main. Si c'est plutôt le travail qui continue de tourner dans ta tête une fois rentré(e), lis ce que disent les études pour [déconnecter du travail le soir](/deconnecter-du-travail/).
 
 Tu n'as pas à tout changer d'un coup. Ce soir, prends 5 minutes pour vider ta tête sur papier. Puis transforme les trois tâches les plus pressantes en mini-plans, avec quoi, quand, où. Cette semaine, choisis un seul domaine à confier entièrement, avec ses quatre étapes. Et surveille ta fatigue. Si elle s'installe malgré tout ça, il est temps d'en parler à ton médecin.
-
-Si c'est surtout au moment de te coucher que la liste tourne en boucle, le guide gratuit « Quand le cerveau refuse de dormir » peut t'aider. Il contient une routine anti-rumination à faire au lit, des exercices pour calmer le mental le soir et un calendrier de 30 jours, sans matériel.
 
 ## Sources
 1. [La gestion ordinaire de la vie en deux — Monique Haicault (LEST, CNRS), Sociologie du travail, 1984](https://shs.hal.science/halshs-01503920v1/file/LaGestionOrdinairedelaVieenDeux.pdf)

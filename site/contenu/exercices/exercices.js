@@ -4,9 +4,9 @@
   var zone = document.getElementById("exercice");
   if (!zone) return;
   var MOTIFS = {
-    coherence: { rythme: "Inspire 5 s · expire 5 s", phases: [["Inspire", 5, "in"], ["Expire", 5, "out"]] },
-    carree: { rythme: "Inspire 4 s · retiens 4 s · expire 4 s · retiens 4 s", phases: [["Inspire", 4, "in"], ["Retiens", 4, "haut"], ["Expire", 4, "out"], ["Retiens", 4, "bas"]] },
-    "478": { rythme: "Inspire 4 s · retiens 7 s · expire 8 s", phases: [["Inspire", 4, "in"], ["Retiens", 7, "haut"], ["Expire", 8, "out"]] }
+    coherence: { rythme: "Inspire 5 s, expire 5 s", phases: [["Inspire", 5, "in"], ["Expire", 5, "out"]] },
+    carree: { rythme: "Inspire 4 s, retiens 4 s, expire 4 s, retiens 4 s", phases: [["Inspire", 4, "in"], ["Retiens", 4, "haut"], ["Expire", 4, "out"], ["Retiens", 4, "bas"]] },
+    "478": { rythme: "Inspire 4 s, retiens 7 s, expire 8 s", phases: [["Inspire", 4, "in"], ["Retiens", 7, "haut"], ["Expire", 8, "out"]] }
   };
   /* Vrais bols chantants (enregistrements CC0, site/sources-audio/bols/) réunis dans un seul fichier par
      site/outils/audios_respiration.py ; position et durée de chacun injectées à la construction (bols-minuteur.json). */

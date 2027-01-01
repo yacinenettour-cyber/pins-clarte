@@ -1,12 +1,12 @@
 ---
-titre: Respiration pour dormir : 4-7-8, carrée ou lente, ce qui marche vraiment
+titre: Quelle respiration choisir pour s'endormir ?
 titre_seo: Respiration pour dormir : 4-7-8, carrée ou lente ?
 description: Respiration pour dormir : la technique 4-7-8 pas à pas, la respiration carrée, la méthode militaire ou la respiration lente ? Ce que disent les études.
 slug: respiration-pour-dormir
 date: 2026-10-12
 mot_cle: respiration pour dormir
 guide: sommeil
-maj: 2026-12-18
+maj: 2027-01-01
 image: Personne allongée dans son lit, les yeux fermés, dans une chambre à la lumière douce
 ---
 ## L'essentiel
@@ -58,7 +58,7 @@ Au lit, ça donne ceci :
 
 Dans l'étude, les participants respiraient comme ça pendant 20 minutes avant d'aller dormir [1]. Peut-être que compter t'agace plus qu'il ne te détend. Dans ce cas, laisse-toi guider par nos [audios de respiration guidée 4-6](/respiration-guidee/), sans voix, ou par le [minuteur de respiration](/exercices-respiration/).
 
-## La respiration 4-7-8 : ce que disent vraiment les études
+## La respiration 4-7-8 : ce que disent les études
 
 Tu inspires par le nez sur 4 temps, tu retiens ton souffle sur 7 temps, puis tu expires par la bouche sur 8 temps. Elle apaise sur le moment, mais aucune étude n'a mesuré qu'elle fait s'endormir en une minute [4][5].
 
@@ -85,7 +85,7 @@ Ces résultats sont encourageants, mais ils restent limités. Les groupes sont p
 
 La respiration carrée, ce sont quatre temps égaux (inspirer, bloquer, expirer, bloquer). Le soupir cyclique, ce sont deux inspirations suivies d'une longue expiration. Les deux calment le stress, mais leur effet sur le sommeil n'a pas été démontré [3][6].
 
-Sur la respiration carrée, les essais sont rares. Dujawara, Ali et Kumari, de l'Université Galgotias, en Inde, n'en ont trouvé que 8 qui l'évaluaient vraiment, dans un travail de synthèse publié en 2026 dans une revue de psychophysiologie appliquée. On y voit des bénéfices à court terme sur le stress ressenti, l'anxiété et l'humeur, mais avec des résultats inégaux d'une étude à l'autre [6]. Comment la faire, combien de temps et avec quelles précautions : tout est dans l'article sur la [respiration carrée](/respiration-carree/), qui la teste plutôt pour les moments de stress de la journée.
+Sur la respiration carrée, les essais sont rares. Dujawara, Ali et Kumari, de l'Université Galgotias, en Inde, n'en ont trouvé que 8 qui l'évaluaient vraiment, dans un travail de synthèse publié en 2026 dans une revue de psychophysiologie appliquée. On y voit des bénéfices à court terme sur le stress ressenti, l'anxiété et l'humeur, mais avec des résultats inégaux d'une étude à l'autre [6]. Pour la faire, sa durée et les précautions, va voir l'article sur la [respiration carrée](/respiration-carree/), qui la teste plutôt pour les moments de stress de la journée.
 
 Le soupir cyclique, lui, a été testé à l'Université Stanford, face à la respiration carrée et à la méditation de pleine conscience (Balban et ses collègues, 2023, dans une revue de recherche médicale). Les 108 participants pratiquaient 5 minutes par jour pendant un mois [3].
 
@@ -116,9 +116,9 @@ Commence par respirer lentement, relâche ensuite tes muscles, puis laisse ton e
 3. **2 à 3 minutes de relâchement.** Détends ton front, ta mâchoire, tes épaules, tes bras, puis tes jambes, une zone après l'autre [7].
 4. **Une scène calme.** Imagine un lieu précis, avec ses détails, ses couleurs et ses sons, au lieu d'essayer de « ne plus penser » [8]. Une crique que tu connais, par exemple, ou le jardin d'une maison de vacances.
 
-Cette routine existe aussi en [méditation guidée de 10 minutes en vidéo](https://youtu.be/q0ucVBKNMjM) : la voix (voix de synthèse) te fait passer par la respiration 4-6, le relâchement et une scène calme au bord d'un lac, puis une musique douce prend le relais. Elle est sur notre chaîne YouTube ; écoute-la allongé, jamais en conduisant.
+Cette routine existe aussi en [méditation guidée de 10 minutes en vidéo](https://youtu.be/q0ucVBKNMjM). Une voix de synthèse te fait passer par la respiration 4-6, le relâchement et une scène calme au bord d'un lac, puis une musique douce prend le relais. Écoute-la allongé, jamais en conduisant.
 
-Tu es encore éveillé au bout d'une vingtaine de minutes ? L'Institut national du sommeil et de la vigilance (INSV) conseille alors de te lever et de faire autre chose, puis de ne revenir au lit que lorsque les signes du sommeil apparaissent, comme les bâillements, la nuque lourde ou les yeux qui piquent [10]. Cette respiration trouve aussi très bien sa place dans une [routine du soir anti-stress](/routine-du-soir-anti-stress/). Et si tu préfères avoir les consignes sur papier, à côté du lit, la respiration 4-6, la 4-7-8, la respiration carrée et deux autres exercices tiennent sur une [fiche gratuite à imprimer](/fiche-respiration/).
+Tu es encore éveillé au bout d'une vingtaine de minutes ? L'Institut national du sommeil et de la vigilance (INSV) conseille alors de te lever et de faire autre chose, puis de ne revenir au lit que lorsque les signes du sommeil apparaissent, comme les bâillements, la nuque lourde ou les yeux qui piquent [10]. Cette respiration trouve aussi très bien sa place dans une [routine du soir anti-stress](/routine-du-soir-anti-stress/). Tu préfères le papier ? La respiration 4-6, la 4-7-8, la respiration carrée et deux autres exercices tiennent sur une [fiche gratuite à imprimer](/fiche-respiration/).
 
 ## Quand consulter ?
 
@@ -138,7 +138,7 @@ Cet article t'informe, il ne remplace pas l'avis d'un médecin ou d'un psycholog
 
 ## Quand compter te tient plus en éveil que ça ne t’apaise
 
-Si tu recommences à chaque erreur ou que tu surveilles constamment le compte, enlève le chiffre du premier essai. Tu peux écouter une [respiration guidée](/respiration-guidee/) pour ne plus avoir à garder le rythme, ou passer à un retour au calme qui ne demande pas de régler ton souffle. Ne force pas pour suivre l’audio : l’objectif n’est pas de réussir un exercice avant d’avoir le droit de dormir.
+Si tu recommences à chaque erreur ou que tu surveilles constamment le compte, enlève le chiffre du premier essai. Tu peux écouter une [respiration guidée](/respiration-guidee/) pour ne plus avoir à garder le rythme, ou passer à un retour au calme qui ne demande pas de régler ton souffle. Ne force pas pour suivre l’audio. Tu as le droit de dormir avant la fin.
 
 ## Questions fréquentes
 
@@ -148,7 +148,7 @@ La mieux étudiée, c'est la respiration lente, autour de 6 respirations par min
 ### Comment faire la respiration 4-7-8, et combien de temps ?
 Inspire par le nez en comptant jusqu'à 4, retiens ton souffle jusqu'à 7, puis expire par la bouche jusqu'à 8. Dans l'étude de l'Université Burapha, les participants étaient allongés et enchaînaient 6 cycles, 3 fois, avec 1 minute de respiration normale entre chaque série [4].
 
-### La respiration 4-7-8 fait-elle vraiment dormir en une minute ?
+### La respiration 4-7-8 fait-elle dormir en une minute ?
 Aucune étude ne l'a montré. Elle fait baisser le rythme du cœur et la tension juste après l'exercice [4], et chez des patients atteints d'acouphènes, une étude a vu le sommeil s'améliorer après 6 semaines de pratique [5]. Le lien entre ces sifflements et le stress est détaillé dans l'article [acouphènes et stress](/acouphenes-stress/).
 
 ### Combien de temps faut-il respirer lentement pour s'endormir ?

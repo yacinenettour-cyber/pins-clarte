@@ -1,12 +1,12 @@
 ---
-titre: Cortisol et sommeil : comment le stress dérègle tes nuits, et comment les apaiser
+titre: Comment le cortisol perturbe les nuits
 titre_seo: Cortisol et sommeil : le lien, et comment mieux dormir
 description: Cortisol et sommeil : quand un cortisol élevé la nuit est normal, pourquoi une nuit courte le fait monter le soir, et les gestes qui apaisent tes nuits.
 slug: cortisol-et-sommeil
 mot_cle: cortisol et sommeil
 guide: cortisol
 date: 2026-10-09
-maj: 2026-12-18
+maj: 2027-01-01
 image: Femme qui dort paisiblement dans un lit aux draps blancs, les yeux fermés, un léger sourire, lumière douce du matin
 ---
 ## L'essentiel
@@ -141,7 +141,7 @@ Oui, elle se prend en charge. On parle d'insomnie chronique quand les difficult�
 
 ## Pour aller plus loin
 
-Des nuits plus calmes, ça commence souvent par des journées mieux rythmées. Peut-être que, une fois au lit, ce sont tes pensées qui t'empêchent de décrocher. Les techniques pour [arrêter de ruminer la nuit](/ruminations-le-soir/) sont détaillées dans un autre article. Pour ces soirs-là, il existe le guide gratuit « Quand le cerveau refuse de dormir », avec une routine anti-rumination à faire au lit, des exercices pour calmer le mental et un calendrier de 30 jours, sans matériel.
+Des nuits plus calmes, ça commence souvent par des journées mieux rythmées. Tes pensées t'empêchent de décrocher ? Les techniques pour [arrêter de ruminer la nuit](/ruminations-le-soir/) sont détaillées dans un autre article.
 
 ## Sources
 1. [Sommeil — Inserm, 2017 (mis à jour en 2024)](https://www.inserm.fr/dossier/sommeil/)

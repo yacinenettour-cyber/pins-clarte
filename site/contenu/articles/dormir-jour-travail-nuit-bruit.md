@@ -1,28 +1,28 @@
 ---
-titre: Dormir le jour après le travail de nuit : que faire quand il y a du bruit ?
+titre: Dormir le jour après une nuit de travail, malgré le bruit
 titre_seo: Dormir le jour après le travail de nuit malgré le bruit
 description: Le jour se lève et ton immeuble s’anime au moment où tu veux dormir ? Prépare une chambre sombre, un créneau au calme et un retour sûr après ton poste.
 slug: dormir-jour-travail-nuit-bruit
 date: 2026-12-17
 mot_cle: dormir le jour après le travail de nuit malgré le bruit
 guide: sommeil
-maj: 2026-12-18
+maj: 2027-01-01
 ---
 ## L'essentiel
-- Prépare ta chambre avant de partir : coupe la lumière, choisis si possible la pièce la moins exposée au bruit, mets le téléphone en mode silencieux.
+- Prépare ta chambre avant de partir. Coupe la lumière, prends si possible la pièce la moins bruyante, mets le téléphone en silencieux.
 - Annonce une plage de sommeil précise aux personnes avec qui tu vis. Si tu somnoles au retour, ne prends pas le volant.
 
-Tu rentres à 7 h 30. Le soleil entre dans la chambre, la cage d’escalier s’anime et quelqu’un lance l’aspirateur. Tu as fini ta nuit de travail, mais tout le monde commence sa journée. La lumière et les bruits de la journée peuvent écourter ou interrompre ton sommeil [1]. Le plus utile est de préparer le terrain **avant** de partir travailler, pas d’essayer de tout régler en rentrant.
+Tu rentres à 7 h 30. Le soleil entre dans la chambre, la cage d’escalier s’anime et quelqu’un lance l’aspirateur. Tu as fini ta nuit de travail, mais tout le monde commence sa journée. La lumière et les bruits de la journée peuvent écourter ou interrompre ton sommeil [1]. Prépare donc ta chambre avant de partir travailler. En rentrant, il sera trop tard.
 
 Ce guide parle de dormir en journée après avoir travaillé toute la nuit. Si tu as seulement fini plus tard que d’habitude et que tu comptes dormir cette nuit, prends plutôt le guide sur [comment décrocher en rentrant tard du travail](/rentrer-tard-travail-dormir/).
 
 ## Prépare ta chambre avant le poste
 Commence par le bruit que tu peux réellement enlever. Le téléphone ? Coupe les notifications, en gardant joignables les personnes qui peuvent avoir besoin de toi en urgence. Les portes qui claquent du côté du palier ? Si tu as le choix, dors dans la pièce qui donne sur la cour. Et pour la lumière, ferme volets et rideaux avant de t’allonger. Si le jour entre par le haut des rideaux, un masque de sommeil peut te dépanner [1][2].
 
-Tu peux tester les bouchons si tu les supportes et si tu n’as pas besoin d’entendre une alarme indispensable ou une personne dont tu as la charge. L’idée n’est pas de couvrir chaque son à tout prix. Repère d’abord ce qui te réveille le plus : le passage à l’étage, la rue ou les notifications. Notre article sur le [sommeil léger et les réveils au moindre bruit](/sommeil-leger/) t’aide à faire le tri.
+Tu peux tester les bouchons si tu les supportes et si tu n’as pas besoin d’entendre une alarme indispensable ou une personne dont tu as la charge. Tu ne couvriras pas chaque son. Repère d’abord ce qui te réveille le plus, le passage à l’étage, la rue ou les notifications. Notre article sur le [sommeil léger et les réveils au moindre bruit](/sommeil-leger/) t’aide à faire le tri.
 
 ## Protège une plage de sommeil avec les gens qui vivent avec toi
-« Je dors après mon poste » laisse de la place aux malentendus. Essaie plutôt : « Demain, je dors de 8 h à 16 h. On peut lancer l’aspirateur après ? » Ces heures ne sont qu’un exemple : choisis ta plage en laissant assez de temps pour dormir. Si tu vis avec des enfants, vois ce qui peut être décalé ou pris en charge par quelqu’un d’autre. Demande une chose précise, pas le silence absolu [3].
+« Je dors après mon poste » laisse de la place aux malentendus. Essaie plutôt : « Demain, je dors de 8 h à 16 h. On peut lancer l’aspirateur après ? » Ces heures ne sont qu’un exemple. Choisis ta plage en laissant assez de temps pour dormir. Si tu vis avec des enfants, vois ce qui peut être décalé ou pris en charge par quelqu’un d’autre. Demande une chose précise, pas le silence absolu [3].
 
 Si ton sommeil reste haché, note sur quelques jours tes heures de poste, l’heure à laquelle tu t’es couché et ce qui t’a réveillé. Le [journal d’humeur](/journal-humeur/) peut servir de repère pour les nuits et la fatigue ressentie. Et si un café en fin de poste fait partie de ta routine, regarde [quand arrêter le café avant de dormir](/a-quelle-heure-arreter-le-cafe/) : dans ton cas, le repère est l’heure du coucher, pas l’heure sur l’horloge [1].
 

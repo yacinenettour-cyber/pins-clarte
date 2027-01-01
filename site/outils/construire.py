@@ -28,7 +28,7 @@ from xml.sax.saxutils import escape as xml_escape
 
 import markdown
 from markdown.extensions.toc import slugify_unicode
-from PIL import Image, ImageOps, ImageStat
+from PIL import Image, ImageOps
 
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SORTIE = os.path.join(RACINE, "_build")
@@ -39,9 +39,9 @@ MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août
         "octobre", "novembre", "décembre"]
 SECTIONS_SPECIALES = {"l'essentiel", "questions fréquentes", "pour aller plus loin", "sources"}
 
-ALT_OG_DEFAUT = "Clarté Mentale : un croissant de lune sur fond de nuit et la phrase « Ton système nerveux mérite une trêve. »"
-LOGO = ('<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#0F1724" stroke="#8FBF9A" stroke-width="1.5"/>'
-        '<path d="M20.5 8.5a8.5 8.5 0 1 0 3 12.6 7 7 0 1 1-3-12.6z" fill="#DFD5C6"/></svg>')
+ALT_OG_DEFAUT = "Clarté Mentale : une chambre la nuit, lampe allumée, et la phrase « Quand le cerveau refuse de s'arrêter le soir »"
+LOGO = ('<svg viewBox="4 5 22 22" aria-hidden="true">'
+        '<path d="M20.5 8.5a8.5 8.5 0 1 0 3 12.6 7 7 0 1 1-3-12.6z" fill="currentColor"/></svg>')
 
 
 def date_fr(iso):
@@ -276,8 +276,6 @@ def preparer_image(nom, base=None):
         chemin = os.path.join(dossier, f"{base}-{largeur}.webp")
         red.save(chemin, "WEBP", quality=78, method=6)
         sorties[largeur] = (f"/img/{base}-{largeur}.webp", red.width, red.height)
-    # Photo déjà très sombre (luminosité moyenne < 50/255) : pas de teinte commune, elle la noircirait.
-    sorties["sombre"] = ImageStat.Stat(img.convert("L")).mean[0] < 50
     og = ImageOps.fit(img, (1200, 630), Image.LANCZOS, centering=(0.5, 0.3))
     og.save(os.path.join(dossier, f"og-{base}.jpg"), "JPEG", quality=82, optimize=True)
     sorties["og"] = f"/img/og-{base}.jpg"
@@ -300,14 +298,11 @@ def image_epingle(a):
     if not os.path.exists(source):
         source = os.path.join(DEPOT, "fonds", a["image"])
     W, H, H_PHOTO = 1000, 1500, 860
-    toile = Image.new("RGB", (W, H), "#0F1724")
+    toile = Image.new("RGB", (W, H), "#16213D")
     photo = ImageOps.fit(ImageOps.exif_transpose(Image.open(source)).convert("RGB"), (W, H_PHOTO), Image.LANCZOS, centering=(0.5, 0.35))
-    if not a["images"].get("sombre"):
-        # Même teinte douce que sur le site.
-        photo = Image.blend(photo, Image.new("RGB", photo.size, "#3A5F43"), 0.10)
     toile.paste(photo, (0, 0))
     d = ImageDraw.Draw(toile)
-    d.rectangle((0, H_PHOTO, W, H_PHOTO + 8), fill="#8FBF9A")
+    d.rectangle((0, H_PHOTO, W, H_PHOTO + 8), fill="#FFD166")
     marge, haut, bas = 70, H_PHOTO + 70, H - 150
     def couper(texte, police, largeur):
         lignes, ligne = [], ""
@@ -327,9 +322,9 @@ def image_epingle(a):
             break
     y = haut
     for ligne in lignes:
-        d.text((marge, y), ligne, font=police, fill="#DFD5C6"); y += hauteur_ligne
+        d.text((marge, y), ligne, font=police, fill="#FFFFFF"); y += hauteur_ligne
     petite = ImageFont.truetype(os.path.join(DEPOT, "Poppins-Regular.ttf"), 30)
-    d.text((marge, H - 100), "Clarté Mentale · contactapaisement-mental.fr", font=petite, fill="#8FBF9A")
+    d.text((marge, H - 100), "contactapaisement-mental.fr", font=petite, fill="#FFD166")
     chemin = os.path.join(SORTIE, "img", f"epingle-{a['slug']}.jpg")
     toile.save(chemin, "JPEG", quality=86, optimize=True)
     return f"/img/epingle-{a['slug']}.jpg"
@@ -353,13 +348,12 @@ def bloc_epingle(a):
     if not a.get("epingle"):
         return ""
     lien = ("https://www.pinterest.com/pin/create/button/?url=" + quote(f"{URL}/{a['slug']}/", safe="")
-            + "&media=" + quote(URL + a["epingle"], safe="") + "&description=" + quote(f"{a['titre']} — {a['description']}"[:480], safe=""))
+            + "&media=" + quote(URL + a["epingle"], safe="") + "&description=" + quote(f"{a['titre']}. {a['description']}".replace("?.", "?")[:480], safe=""))
     return f"""<aside class="epingle" id="enregistrer" aria-label="Enregistrer sur Pinterest">
 <img src="{miniature_epingle(a['epingle'])}" width="1000" height="1500" alt="{e(a['titre_seo'])} : fiche à enregistrer sur Pinterest" loading="lazy" decoding="async">
 <div>
-<p class="type">À garder pour plus tard</p>
-<p>Enregistre cet article sur Pinterest pour le retrouver le soir où tu en auras besoin.</p>
-<a class="bouton-pinterest" href="{lien}" target="_blank" rel="noopener">Enregistrer sur Pinterest<span class="lecteur-ecran"> (nouvelle fenêtre)</span></a>
+<p>Tu lis ça en journée ? Mets l'article de côté pour ce soir.</p>
+<a class="bouton-second" href="{lien}" target="_blank" rel="noopener">Enregistrer sur Pinterest<span class="lecteur-ecran"> (nouvelle fenêtre)</span></a>
 </div>
 </aside>"""
 
@@ -435,7 +429,7 @@ def balise_mesure():
     script = """(function(){var cle="cm-ne-pas-compter",m=/[?&]compter=(oui|non)\\b/.exec(location.search),moi=false;
 try{if(m){if(m[1]==="non")localStorage.setItem(cle,"1");else localStorage.removeItem(cle);}moi=localStorage.getItem(cle)==="1";}catch(e){}
 if(m){var d=document.createElement("div");d.setAttribute("role","status");d.textContent=moi?"Tes visites ne sont plus comptées sur cet appareil.":"Tes visites sont de nouveau comptées sur cet appareil.";
-d.style.cssText="position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:99;max-width:90vw;padding:12px 18px;border-radius:12px;background:#DFD5C6;color:#0F1724;font:600 15px/1.4 system-ui,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.4)";
+d.style.cssText="position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:99;max-width:90vw;padding:12px 18px;background:#FFD166;color:#16213D;font:600 16px/1.4 system-ui,sans-serif";
 document.body.appendChild(d);setTimeout(function(){d.remove();},6000);}
 if(moi)return;var s=document.createElement("script");s.type="module";s.src="https://static.cloudflareinsights.com/beacon.min.js";
 s.setAttribute("data-cf-beacon",@CONFIG@);document.body.appendChild(s);})();"""
@@ -499,21 +493,35 @@ def pied(base="", conteneur="large"):
 </div></footer>""")
 
 
+def entete_html(nav="", chemin="", sans_guide=False):
+    """En-tête et menu mobile communs à toutes les pages, accueil compris. Sur l'accueil, « Le test » mène au test de la page."""
+    guide_entete = "" if sans_guide else f'<li><a class="bouton bouton-entete" href="{e(lien_guide_menu("entete"))}">Guide gratuit</a></li>'
+    guide_menu = "" if sans_guide else f'\n<li><a class="bouton" href="{e(lien_guide_menu("menu-mobile"))}" tabindex="-1">Recevoir le guide gratuit</a></li>' 
+    def lien_nav(href, texte):
+        courant = ' aria-current="page"' if href in (nav, chemin) else ""
+        return f'<a href="{href}"{courant}>{texte}</a>'
+    def adresse(h):
+        return "#test" if chemin == "/" and h == "/test-stress-anxiete/" else h
+    return f"""<header class="entete"><div class="large">
+<a class="marque" href="/">{LOGO}{e(SITE['nom'])}</a>
+<nav class="nav" aria-label="Menu principal"><ul>{"".join(f"<li>{lien_nav(adresse(h), t)}</li>" for h, t in NAV_PRINCIPALE)}{guide_entete}</ul></nav>
+<div class="actions-entete">{THEME_BOUTON}{MENU_SANS_JS}<button class="burger" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-mobile"><span></span><span></span><span></span></button></div>
+</div></header>
+<nav class="menu-mobile" id="menu-mobile" aria-label="Menu mobile" aria-hidden="true">
+<ul>{"".join(f'<li><a href="{adresse(h)}" tabindex="-1"' + (' aria-current="page"' if h == chemin else "") + f'>{t}</a></li>' for h, t in MENU_MOBILE)}{guide_menu}</ul>
+</nav>"""
+
+
 def page(titre, description, chemin, contenu, schemas=(), image_og=None, type_og="website", nav="", meta_article=None, tete="",
          image_alt=None, sans_guide=False):
     """sans_guide : pas de bouton du guide dans l'en-tête ni le menu (page formation, articles « guide: aucun »)."""
     contenu = insecables(contenu)
-    guide_entete = "" if sans_guide else f'<li><a class="bouton bouton-entete" href="{e(lien_guide_menu("entete"))}">Guide gratuit</a></li>'
-    guide_menu = "" if sans_guide else f'\n<li><a class="bouton" href="{e(lien_guide_menu("menu-mobile"))}" tabindex="-1">Recevoir le guide gratuit</a></li>' 
     canon = URL + chemin
     image_og = URL + (image_og or "/img/og-defaut.jpg")
     verif = SITE.get("pinterest_verification")
     blocs_ld = "\n".join(
         f'<script type="application/ld+json">{json.dumps(s, ensure_ascii=False, separators=(",", ":"))}</script>'
         for s in schemas)
-    def lien_nav(href, texte):
-        courant = ' aria-current="page"' if href in (nav, chemin) else ""
-        return f'<a href="{href}"{courant}>{texte}</a>'
     return f"""<!doctype html>
 <html lang="fr">
 <head>
@@ -540,23 +548,16 @@ def page(titre, description, chemin, contenu, schemas=(), image_og=None, type_og
 {balise_google(chemin)}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="{e(SITE['nom'])}" href="/feed.xml">
-<meta name="theme-color" content="#0F1724">
-<link rel="preload" href="/polices/syne.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/polices/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#16213D">
+<link rel="preload" href="/polices/vollkorn.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/polices/atkinson-hyperlegible-next.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css?v={VERSION_CSS}">
 {tete}
 {blocs_ld}
 </head>
 <body>
 <a class="saut" href="#contenu">Aller au contenu</a>
-<header class="entete"><div class="large">
-<a class="marque" href="/">{LOGO}{e(SITE['nom'])}</a>
-<nav class="nav" aria-label="Menu principal"><ul>{"".join(f"<li>{lien_nav(h, t)}</li>" for h, t in NAV_PRINCIPALE)}{guide_entete}</ul></nav>
-<div class="actions-entete">{THEME_BOUTON}{MENU_SANS_JS}<button class="burger" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-mobile"><span></span><span></span><span></span></button></div>
-</div></header>
-<nav class="menu-mobile" id="menu-mobile" aria-label="Menu mobile" aria-hidden="true">
-<ul>{"".join(f'<li><a href="{h}" tabindex="-1"' + (' aria-current="page"' if h == chemin else "") + f'>{t}</a></li>' for h, t in MENU_MOBILE)}{guide_menu}</ul>
-</nav>
+{entete_html(nav, chemin, sans_guide)}
 <main id="contenu">
 {contenu}
 </main>
@@ -580,15 +581,11 @@ def carte_guide(cle, article=None, titre_niveau="h2", pont=""):
         utm += "&utm_content=fin"
     points = "".join(f"<li>{e(p)}</li>" for p in g["points"])
     return f"""<aside class="guide" aria-label="{e(g['type'])}">
-<div class="livret" aria-hidden="true">{e(g['titre'])}<span>{e(SITE['nom'])}</span></div>
-<div>
-<p class="type">{e(g['type'])}</p>
 <{titre_niveau}>{e(g['titre'])}</{titre_niveau}>
 <p>{e(accroche)}</p>
 <ul>{points}</ul>
 <a class="bouton" href="{g['url']}?{utm}">{e(g['bouton'])}</a>
 <small>Gratuit. {e(SUITE_EMAIL)} Repères de bien-être, pas un avis médical.</small>
-</div>
 </aside>"""
 
 
@@ -598,24 +595,17 @@ def rappel_guide(cle, slug, pont=""):
     texte = f"{pont} : {g['rappel'].split(' : ', 1)[1]}" if pont and " : " in g["rappel"] else g["rappel"]
     lien = f"{g['url']}?utm_source=site&utm_medium=article&utm_campaign={slug}&utm_content=milieu"
     return f"""<aside class="rappel-guide" aria-label="Rappel : {e(g['type'].lower())}">
-<p><span class="type">{e(g['type'])}</span><strong>{e(g['titre'])}</strong> · {e(texte)}</p>
-<a href="{lien}">{e(g['bouton'])} <span aria-hidden="true">→</span></a>
+<p>{e(texte)}</p>
+<a href="{lien}">{e(g['bouton'])}</a>
 </aside>"""
-
-
-def teinte(img, a):
-    """Enveloppe une photo d'article : teinte commune (verte et sourde) pour l'accorder aux couleurs du site."""
-    sombre = " sombre" if a.get("images", {}).get("sombre") else ""
-    return f'<span class="teinte{sombre}">{img}</span>'
 
 
 def carte_article(a, niveau="h3"):
     img = ""
     if a.get("images"):
         src, l, h = a["images"][640]
-        img = teinte(f'<img src="{src}" width="{l}" height="{h}" alt="" loading="lazy" decoding="async">', a)
+        img = f'<img src="{src}" width="{l}" height="{h}" alt="" loading="lazy" decoding="async">'
     return f"""<article class="carte">{img}<div class="corps">
-<p class="cat">{e(SITE["categories"][a["categorie"]])}</p>
 <{niveau}><a href="/{a['slug']}/">{e(a['titre'])}</a></{niveau}>
 <p class="resume">{e(a['description'])}</p>
 <p class="carte-meta">{a['lecture']} min de lecture</p>
@@ -691,6 +681,8 @@ TITRES_ANGLAIS = {"Scales", "Moon Face: Causes & Treatment", "Magnesium", "Reven
 def titre_source_html(texte):
     """Titre d'une source (avant « — »), balisé lang="en" s'il est en anglais ; la suite (éditeur, auteurs, année) reste telle quelle."""
     titre, sep, reste = texte.partition(" — ")
+    sep = (" " if titre.rstrip().endswith(("?", ".", "!", "…")) else ". ") if sep else ""
+    reste = reste.replace(" — ", ", ")
     mots = re.findall(r"[a-zàâçéèêëîïôûùüÿœ']+", titre.lower())
     anglais = titre in TITRES_ANGLAIS or (sum(m in MOTS_ANGLAIS for m in mots) > sum(m in MOTS_FRANCAIS for m in mots)
                                            and not re.search(r"[àâçéèêëîïôûùüœ]", titre.lower()))
@@ -711,8 +703,14 @@ def liste_sources(sources, objet="l'article"):
 
 # ---------------------------------------------------------------- pages
 
+def mot_yacine(html_txt):
+    """Paragraphe entièrement en italique = vécu de l'auteur : mis en valeur avec sa photo (un par article au plus)."""
+    return re.sub(r"<p><em>((?:(?!</em>|</p>).)*)</em></p>", lambda m: f'<div class="mot-yacine">{avatar(56, "photo-yacine")}'
+                  f"<p>{m.group(1)}</p></div>", html_txt, count=1, flags=re.S)
+
+
 def construire_article(a, tous):
-    corps_html = md(a["corps_md"])
+    corps_html = mot_yacine(md(a["corps_md"]))
     # Ancres sur les H2 + sommaire.
     titres = []
     def ancre(m):
@@ -732,14 +730,14 @@ def construire_article(a, tous):
         # Après la 2e partie, avant le 3e intertitre.
         repere = f'<h2 id="{titres[2][0]}">'
         corps_html = corps_html.replace(repere, rappel_guide(offre, a["slug"], pont) + "\n" + repere, 1)
-    intro_html = appels_de_source(md(a["intro"]), len(a["sources"])).replace("<p>", '<p class="chapo">', 1)
+    intro_html = mot_yacine(appels_de_source(md(a["intro"]), len(a["sources"]))).replace("<p>", '<p class="chapo">', 1)
     sommaire = ""
     if len(titres) >= 3:
         sommaire = ('<nav class="sommaire" aria-label="Sommaire"><h2>Sommaire</h2><ol>'
                     + "".join(f'<li><a href="#{i}">{e(t)}</a></li>' for i, t in titres) + "</ol></nav>")
     resume = ""
     if a["resume"]:
-        resume = ('<section class="essentiel" aria-label="L\'essentiel"><h2>L\'essentiel en 30 secondes</h2><ul>'
+        resume = ('<section class="essentiel" aria-label="L\'essentiel"><h2>L\'essentiel</h2><ul>'
                   + "".join(f"<li>{appels_de_source(md(p)[3:-4], len(a['sources']))}</li>" for p in a["resume"])
                   + "</ul></section>")
     faq_html = ""
@@ -758,9 +756,9 @@ def construire_article(a, tous):
         src, l, h = a["images"][1200]
         src_p = a["images"][640][0]
         # Le crédit n'est pas une légende de l'image : il va en bas de l'article (image simple, RGAA 1.9 sans objet).
-        photo = (f'<figure class="photo photo-tete">' + teinte(f'<img src="{src}" srcset="{src_p} 640w, {src} 1200w" '
+        photo = (f'<figure class="photo photo-tete">' + f'<img src="{src}" srcset="{src_p} 640w, {src} 1200w" '
                  f'sizes="(max-width: 760px) 100vw, 740px" width="{l}" height="{h}" alt="{e(a["alt"])}" '
-                 f'fetchpriority="high">', a) + '</figure>')
+                 f'fetchpriority="high">' + '</figure>')
     # Préférer les renvois éditoriaux du texte à l'ordre alphabétique du catalogue.
     par_slug = {b["slug"]: b for b in tous}
     renvois = list(dict.fromkeys(re.findall(r"\]\(/([a-z0-9-]+)/", a["corps_md"] + "\n" + a["suite"])))
@@ -779,7 +777,7 @@ def construire_article(a, tous):
 {nav_html}
 <article>
 <h1>{e(a['titre'])}</h1>
-<p class="meta">{avatar(28, "avatar")}Par <a href="/a-propos/" rel="author">{e(SITE['auteur']['nom'])}</a>, {e(SITE['auteur']['metier'])} · Mis à jour le <time datetime="{a["maj"]}">{date_fr(a['maj'])}</time> · {a['lecture']} min de lecture</p>
+<p class="meta">{avatar(28, "avatar")}Par <a href="/a-propos/" rel="author">{e(SITE['auteur']['nom'])}</a>, {e(SITE['auteur']['metier'])}. Mis à jour le <time datetime="{a["maj"]}">{date_fr(a['maj'])}</time>, {a['lecture']} min de lecture.</p>
 {photo}
 <p class="bilan-sources"><a href="#sources">{e(bilan_sources(a['sources']))}</a></p>
 {intro_html}
@@ -824,39 +822,15 @@ def construire_article(a, tous):
                                            sans_guide=a["guide"] == "aucun", tete=tete_article))
 
 
-# Polices de l'accueil : les mêmes @font-face que style.css (polices du site et polices de secours mises à l'échelle).
-POLICES_CSS = "\n".join(l.rstrip() for l in open(os.path.join(RACINE, "contenu", "style.css"), encoding="utf-8")
-                        if l.startswith("@font-face"))
 # L'accueil ne vise pas « baisser le cortisol » : c'est le mot-clé de l'article dédié (pas deux pages sur la même recherche).
 TITRE_ACCUEIL = "Stress et sommeil : gestes anti-stress naturels étudiés"
 DESCRIPTION_ACCUEIL = ("Test stress et anxiété en 2 minutes (questionnaire validé GAD-7) et ton profil, puis les gestes "
                        "anti-stress naturels étudiés par la science pour mieux dormir.")
 
 
-def cartes_lecture(articles, image_en_ligne=False):
-    """Cartes d'articles de l'accueil (verre sombre). image_en_ligne : image intégrée (artefact)."""
-    cartes = []
-    for a in articles[:6]:
-        img = ""
-        if a.get("images"):
-            src, l, h = a["images"][640]
-            if image_en_ligne:
-                import base64
-                donnees = base64.b64encode(open(os.path.join(SORTIE, src.lstrip("/")), "rb").read()).decode()
-                src = "data:image/webp;base64," + donnees
-            img = teinte(f'<img src="{src}" width="{l}" height="{h}" alt="" loading="lazy" decoding="async">', a)
-        lien = (URL if image_en_ligne else "") + f"/{a['slug']}/"
-        cartes.append(f'<li><a class="carte-lecture" href="{lien}">{img}<div class="corps">'
-                      f'<p class="etiquette">{e(SITE["categories"][a["categorie"]])}</p>'
-                      f'<h3>{e(a["titre"])}</h3><p class="resume">{e(a["description"])}</p>'
-                      f'<p class="carte-meta">{a["lecture"]} min de lecture</p></div></a></li>')
-    return "".join(cartes)
-
-
-def autres_sujets(articles, image_en_ligne=False):
-    """Liens vers les articles qui n'ont pas de carte sur l'accueil (audit du 13/10/2026 : les 14 reliés depuis l'accueil)."""
-    base = URL if image_en_ligne else ""
-    return "".join(f'<li><a href="{base}/{a["slug"]}/">{e(a["titre"])}</a></li>' for a in articles[6:])
+def autres_sujets(articles):
+    """Liens vers les articles qui ne sont pas dans la liste illustrée de l'accueil."""
+    return "".join(f'<li><a href="/{a["slug"]}/">{e(a["titre"])}</a></li>' for a in articles[4:])
 
 
 def faq_accueil(source):
@@ -865,21 +839,14 @@ def faq_accueil(source):
 
 
 def construire_accueil(articles):
-    """Accueil : page unique « biophilic dark » (contenu/accueil.html), reliée aux articles et à la formation."""
+    """Accueil (contenu/accueil.html) : mêmes styles, même en-tête et même pied que les autres pages."""
     source = open(os.path.join(RACINE, "contenu", "accueil.html"), encoding="utf-8").read()
-    source = source.replace("<!--@PIED-->", pied("{{B}}", "wrap"))
     source = source.replace('<div id="test-ecran"><noscript><p>Ce test a besoin de JavaScript pour calculer ton score dans ton navigateur.</p></noscript></div>',
-                            f'<div id="test-ecran">{test_sans_js("{{B}}")}</div>')
-    # Menus de l'accueil = menus communs ; « Le test » mène au test intégré à la page.
-    accueil = lambda h: "#test" if h == "/test-stress-anxiete/" else "{{B}}" + h
-    source = (source.replace("<!--@NAV_LIENS-->", "\n      ".join(f'<li><a href="{accueil(h)}">{t}</a></li>' for h, t in NAV_PRINCIPALE))
-              .replace("<!--@MENU_LIENS-->", "\n  ".join(f'<li><a href="{accueil(h)}" tabindex="-1"' + (' aria-current="page"' if h == "/" else "")
-                                                         + f'>{t}</a></li>' for h, t in MENU_MOBILE))
-              .replace("<!--@MENU_SANS_JS-->", MENU_SANS_JS))
-    corps = (source.replace("/*@POLICES*/", POLICES_CSS).replace("/*@TEST_CSS*/", css_test()).replace("{{B}}", "")
-             .replace("{{ARTICLES}}", cartes_lecture(articles)).replace("{{AUTRES_SUJETS}}", autres_sujets(articles)).replace("/*@TEST_JS*/", script_test(articles))
-             .replace("/*@MENU_CSS*/", MENU_CSS).replace("/*@MENU_JS*/", MENU_JS)
-             .replace("/*@THEME_CSS*/", THEME_CSS).replace("<!--@THEME_BOUTON-->", THEME_BOUTON))
+                            f'<div id="test-ecran">{test_sans_js()}</div>')
+    corps = (source.replace("/*@CSS_SITE*/", CSS_SITE).replace("/*@TEST_CSS*/", css_test()).replace("{{B}}", "")
+             .replace("<!--@ENTETE-->", entete_html(chemin="/")).replace("<!--@PIED-->", pied())
+             .replace("{{ARTICLES}}", grille(articles[:4])).replace("{{AUTRES_SUJETS}}", autres_sujets(articles))
+             .replace("{{GUIDE}}", carte_guide(OFFRE)).replace("/*@TEST_JS*/", script_test(articles)).replace("/*@MENU_JS*/", MENU_JS))
     corps = insecables(corps)
     # La feuille de style de l'accueil va dans <head> (HTML valide : pas de <style> dans <body>).
     m_style = re.match(r"\s*(<style>.*?</style>)", corps, flags=re.S)
@@ -908,11 +875,11 @@ def construire_accueil(articles):
 <meta name="description" content="{e(DESCRIPTION_ACCUEIL)}">
 <link rel="canonical" href="{URL}/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<meta name="theme-color" content="#0F1724">
+<meta name="theme-color" content="#16213D">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="{e(SITE['nom'])}">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Ton système nerveux mérite une trêve | {e(SITE['nom'])}">
+<meta property="og:title" content="Quand le cerveau refuse de s'arrêter le soir">
 <meta property="og:description" content="{e(DESCRIPTION_ACCUEIL)}">
 <meta property="og:url" content="{URL}/">
 <meta property="og:image" content="{URL}/img/og-defaut.jpg">
@@ -924,8 +891,8 @@ def construire_accueil(articles):
 {balise_google("/")}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="{e(SITE['nom'])}" href="/feed.xml">
-<link rel="preload" href="/polices/syne.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/polices/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/polices/vollkorn.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/polices/atkinson-hyperlegible-next.woff2" as="font" type="font/woff2" crossorigin>
 {blocs_ld}
 {style_accueil}
 </head>
@@ -938,18 +905,6 @@ def construire_accueil(articles):
 </html>
 """
     ecrire("index.html", html_page)
-    if os.environ.get("ARTEFACT"):
-        # Version artefact (aperçu claude.ai) : liens absolus, images intégrées, polices Google (seul hôte admis).
-        polices = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700'
-                   '&family=Syne:wght@500;600;700;800&display=swap">')
-        artefact = (f"<title>{e(TITRE_ACCUEIL)}</title>\n"
-                    f'<meta name="description" content="{e(DESCRIPTION_ACCUEIL)}">\n{polices}\n'
-                    + source.replace("/*@POLICES*/", "").replace("/*@TEST_CSS*/", css_test()).replace("{{B}}", URL)
-                    .replace("{{ARTICLES}}", cartes_lecture(articles, image_en_ligne=True)).replace("{{AUTRES_SUJETS}}", autres_sujets(articles, image_en_ligne=True))
-                    .replace("/*@TEST_JS*/", script_test(articles, URL))
-                    .replace("/*@MENU_CSS*/", MENU_CSS).replace("/*@MENU_JS*/", MENU_JS)
-             .replace("/*@THEME_CSS*/", THEME_CSS).replace("<!--@THEME_BOUTON-->", THEME_BOUTON))
-        open(os.environ["ARTEFACT"], "w", encoding="utf-8").write(artefact)
 
 
 def construire_liste(articles):
@@ -1012,7 +967,7 @@ def construire_theme(cle, articles):
 <h2 id="articles">Les articles du thème</h2>
 {grille(lot)}
 {carte_guide(OFFRE, None, "h2", PONTS.get(cle, "")) if th.get('guide') in SITE['guides'] else ''}
-<p class="autres-themes">Autres thèmes : {' · '.join(f'<a href="/{t["slug"]}/">{e(t["nom"])}</a>' for t in autres)} · <a href="/articles/">tous les articles</a></p>
+<p class="autres-themes">Autres thèmes : {', '.join(f'<a href="/{t["slug"]}/">{e(t["nom"])}</a>' for t in autres)}, <a href="/articles/">tous les articles</a>.</p>
 </div>"""
     schema = {"@context": "https://schema.org", "@type": "CollectionPage", "name": th["titre"],
               "description": th["description"], "url": f"{URL}/{th['slug']}/", "inLanguage": SITE["langue"],
@@ -1082,30 +1037,30 @@ def construire_formation():
         return f'<ul class="{classe}">' + "".join(f"<li>{e(p)}</li>" for p in points) + "</ul>"
     modules = "".join(f'<div class="module"><h3>{e(t)}</h3><p>{e(d)}</p></div>' for t, d in f["modules"])
     faq = "".join(f"<h3>{e(q)}</h3><p>{e(r)}</p>" for q, r in f["faq"])
-    prix = f"""<div class="prix"><p><strong>Programme payant</strong> · {e(f['prix_detail'])}</p>
+    prix = f"""<div class="prix"><p class="montant">{e(f['prix'])}</p>
+<p>{e(f['prix_detail'])}</p>
 <a class="bouton" href="{achat}">{e(f['bouton'])}</a>
 <p class="petit">{e(f['garantie'])}</p>
 <p class="petit">Paiement sécurisé sur systeme.io (carte bancaire ou Apple Pay). <a href="{f['url_cgv']}">Conditions générales de vente</a>.</p></div>"""
     nav_html, schema_ariane = ariane([("Accueil", "/"), ("La formation", None)])
     contenu = f"""<div class="etroit">{nav_html}
-<p class="surtitre">La formation Clarté Mentale</p>
 <h1>{e(f['titre'])}</h1>
 <p class="chapo">{e(f['sous_titre'])}</p>
-<p><a href="#soir-1">Essayer le premier exercice, sans inscription ↓</a></p>
+<p><a href="#soir-1">Essayer le premier exercice, sans inscription</a></p>
+<picture class="photo-tete"><source media="(max-width: 700px)" srcset="/img/accueil/chevet-m.webp" width="780" height="560"><img src="/img/accueil/chevet.webp" width="1400" height="720" alt="Table de chevet le soir : une lampe allumée, un réveil posé sur des livres, un bouquet" fetchpriority="high"></picture>
 {prix}
 <h2>Quand la journée continue au lit</h2>
 {liste(f['reconnais'])}
 <p>Tu éteins la lumière et tu repenses à un message du travail, puis à ce que tu dois faire demain. Le programme propose de commencer par une seule chose à essayer ce soir. Si tu veux d’abord comprendre ce qui se passe, lis <a href="/ruminations-le-soir/">l’article sur les pensées qui reviennent au coucher</a> ou <a href="/calmer-son-systeme-nerveux/">les repères sur le stress et le système nerveux</a>.</p>
-<section id="soir-1" aria-labelledby="titre-soir-1" style="margin:30px 0;padding:clamp(12px,3vw,26px);border:1px solid var(--lisere-fort);border-radius:var(--rayon);background:var(--verre)">
-<p class="surtitre">Aperçu gratuit · Soir 1 sur 28</p>
+<section id="soir-1" aria-labelledby="titre-soir-1" style="margin:30px 0;padding:clamp(12px,3vw,26px);border:0;padding-left:0;padding-right:0">
 <h2 id="titre-soir-1" style="margin:10px 0 8px">Deux soupirs guidés avant d’éteindre</h2>
 <p>Quand tu es au lit mais que ta journée tourne encore dans ta tête, essaie ces deux soupirs. Prends une minute pour t’installer, laisser résonner le bol chantant et suivre deux soupirs à ton rythme. La vidéo est sous-titrée.</p>
-<video controls playsinline preload="none" width="864" height="648" poster="/videos/soir-1-relaxation.jpg" aria-label="Deux soupirs guidés avant d’éteindre, vidéo sous-titrée en français" style="display:block;width:100%;height:auto;border-radius:12px;background:#0f1724">
+<video controls playsinline preload="none" width="864" height="648" poster="/videos/soir-1-relaxation.jpg" aria-label="Deux soupirs guidés avant d’éteindre, vidéo sous-titrée en français" style="display:block;width:100%;height:auto;background:#16213D">
 <source src="/videos/soir-1-relaxation.mp4" type="video/mp4">
 <a href="/videos/soir-1-relaxation.mp4">Ouvrir la vidéo de l’exercice</a>
 </video>
 <p class="petit">Images : <a href="https://www.pexels.com/video/woman-meditating-on-her-bedroom-6892462/">Mikhail Nilov, Pexels</a>. Bol chantant : <a href="https://freesound.org/people/steffcaffrey/sounds/449951/">steffcaffrey, Freesound (CC0)</a>.</p>
-<details style="margin:16px 0;padding:10px 12px;border:1px solid var(--lisere);border-radius:12px">
+<details style="margin:16px 0;padding:10px 12px;">
 <summary style="cursor:pointer;font-weight:700">Faire l’exercice sans vidéo</summary>
 <ol style="padding-left:22px">
 <li>Assieds-toi ou allonge-toi comme tu es bien. Inspire doucement par le nez.</li>
@@ -1145,6 +1100,7 @@ def construire_formation():
         "provider": {"@id": URL + "/#organisation", "@type": "Organization", "name": SITE["nom"], "url": URL + "/"},
         "url": URL + "/la-formation/",
         "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Online"},
+        "offers": {"@type": "Offer", "price": f["prix"].split()[0], "priceCurrency": "EUR", "category": "Paid", "url": f["url"]},
         # Ce que le programme apprend (audit du 13/10/2026 : des compétences, pas des titres de modules ni une durée fausse).
         "teaches": ["Calmer son système nerveux le soir", "Sortir des ruminations au coucher",
                     "Construire un rituel du soir", "Réagir aux réveils nocturnes"],
@@ -1238,7 +1194,7 @@ def construire_page_outil(fichier, chemin, nom_court, marqueurs, duree, tete="",
     nav_html, schema_ariane = ariane([("Accueil", "/"), (nom_court, None)])
     contenu = f"""<div class="etroit">{nav_html}
 <h1>{e(entete['titre'])}</h1>
-<p class="meta">{avatar(28, "avatar")}Par <a href="/a-propos/" rel="author">{e(SITE['auteur']['nom'])}</a>, {e(SITE['auteur']['metier'])} · Mis à jour le <time datetime="{entete['maj']}">{date_fr(entete['maj'])}</time> · {duree}</p>
+<p class="meta">{avatar(28, "avatar")}Par <a href="/a-propos/" rel="author">{e(SITE['auteur']['nom'])}</a>, {e(SITE['auteur']['metier'])}. Mis à jour le <time datetime="{entete['maj']}">{date_fr(entete['maj'])}</time>, {duree}.</p>
 <p class="bilan-sources"><a href="#sources">{e(bilan_sources(sources))}</a></p>
 {intro_html}
 {corps_html}
@@ -1509,13 +1465,13 @@ EXERCICES_HTML = """<div class="exercice" id="exercice">
 <div class="ex-texte"><p class="ex-etape" role="status">Prêt</p><p class="ex-compte" aria-hidden="true"></p></div></div>
 <div class="ex-barre" aria-hidden="true"><span></span></div>
 <p class="ex-statut" role="status" hidden></p>
-<p class="ex-infos"><span class="ex-rythme">Inspire 5 s · expire 5 s</span> · reste <span class="ex-reste">5:00</span></p>
+<p class="ex-infos"><span class="ex-rythme">Inspire 5 s, expire 5 s</span>. Reste <span class="ex-reste">5:00</span></p>
 <button type="button" class="ex-lancer bouton">Commencer</button>
 <p class="ex-reglages">Réglages</p>
 <div class="ex-choix" role="group" aria-label="Choisis ton exercice">
-<button type="button" data-motif="coherence" aria-pressed="true">Cohérence cardiaque<small>5 s · 5 s</small></button>
-<button type="button" data-motif="carree" aria-pressed="false">Respiration carrée<small>4 · 4 · 4 · 4</small></button>
-<button type="button" data-motif="478" aria-pressed="false">Respiration 4-7-8<small>4 · 7 · 8</small></button>
+<button type="button" data-motif="coherence" aria-pressed="true">Cohérence cardiaque<small>5 s et 5 s</small></button>
+<button type="button" data-motif="carree" aria-pressed="false">Respiration carrée<small>quatre temps de 4 s</small></button>
+<button type="button" data-motif="478" aria-pressed="false">Respiration 4-7-8<small>4, 7 puis 8 s</small></button>
 </div>
 <div class="ex-choix ex-duree" role="group" aria-label="Durée de l'exercice">
 <button type="button" data-minutes="1" aria-pressed="false">1 min</button>
@@ -1725,7 +1681,7 @@ def lecteurs_audio():
                          f"(piano, harpe et synthétiseur doux) joue seule. Viennent ensuite {cycles} respirations de 10 secondes : "
                          f"un bol chantant clair marque le début de l'inspiration (4 secondes), puis un bol plus grave le début "
                          f"de l'expiration (6 secondes).{adoucis} À la fin, la musique s'éteint en fondu et un dernier bol résonne longuement.")
-        blocs.append(f'<figure class="audio" data-cycles="{cycles}"><figcaption><span><strong>{minutes} minutes</strong> · {e(moment)}</span>'
+        blocs.append(f'<figure class="audio" data-cycles="{cycles}"><figcaption><span><strong>{minutes} minutes</strong>, {e(moment)}</span>'
                      f'<span class="nb">{cycles} respirations</span></figcaption>'
                      f'<audio controls preload="none" src="/audio/{nom}" aria-label="Respiration guidée 4-6, {minutes} minutes"></audio>'
                      f'<p class="phase">Appuie sur lecture, puis ferme les yeux si tu veux.</p>'
@@ -1739,7 +1695,7 @@ def lecteurs_audio():
 
 
 def construire_respiration():
-    objets = [{"@context": "https://schema.org", "@type": "AudioObject", "name": f"Respiration guidée 4-6 — {m} minutes",
+    objets = [{"@context": "https://schema.org", "@type": "AudioObject", "name": f"Respiration guidée 4-6, {m} minutes",
                "description": f"Respiration lente guidée sur une musique de détente, sans voix : inspirer 4 secondes, expirer 6 secondes, {m * 6} respirations.",
                "contentUrl": f"{URL}/audio/respiration-4-6-{m}-min.mp3", "encodingFormat": "audio/mpeg",
                "duration": f"PT{m}M22S", "inLanguage": SITE["langue"], "isAccessibleForFree": True,
@@ -1834,6 +1790,11 @@ def maj_pdf_fiche():
         shutil.copy(FICHE_PDF, os.path.join(SORTIE, "fiche-respiration", "fiche-respiration.pdf"))
 
 
+def copier_agenda():
+    """Agenda du sommeil à imprimer (01/01/2027) : PDF fait avec Chromium depuis contenu/agenda/agenda.html."""
+    shutil.copy(os.path.join(RACINE, "contenu", "agenda", "agenda-du-sommeil.pdf"), os.path.join(SORTIE, "agenda-du-sommeil"))
+
+
 def construire_page_fixe(nom_fichier, chemin, nav=""):
     entete, corps = lire_entete(os.path.join(RACINE, "contenu", "pages", nom_fichier))
     nav_html, schema_ariane = ariane([("Accueil", "/"), (entete["titre"], None)])
@@ -1885,14 +1846,14 @@ def construire_videos():
             im.save(os.path.join(SORTIE, "img", "videos", v["slug"] + ".webp"), quality=82)
             img = f'<img src="/img/videos/{v["slug"]}.webp" width="640" height="360" alt="" loading="lazy" decoding="async">'
         meta = f'{v["duree"]} min' if v["duree"] and v["duree"] < 60 else "1 h"
-        meta += " · voix douce, puis musique calme"
+        meta += ", voix douce puis musique calme"
         try:
             quand = datetime.datetime.fromisoformat(v["publication"].replace("Z", "+00:00"))
         except ValueError:
             quand = None
         if quand and quand > maintenant:
             q = quand.astimezone(ZoneInfo("Europe/Paris"))
-            meta += f" · en ligne le {q.day} {MOIS[q.month - 1]} à {q.hour} h"
+            meta += f", en ligne le {q.day} {MOIS[q.month - 1]} à {q.hour} h"
         article = (f'<p><a href="{e(v["article"])}">Lire l\'article sourcé</a></p>' if v["article"] else "")
         cartes.append(f"""<li><article class="carte video">{img}<div class="corps">
 <h2>{e(v["titre"])}</h2>
@@ -2081,30 +2042,31 @@ def construire_fichiers_techniques(articles):
     copier_illustrations()
     ecrire("favicon.svg", LOGO.replace('aria-hidden="true"', 'xmlns="http://www.w3.org/2000/svg"'))
     # Logo PNG (données structurées) et image de partage par défaut.
-    logo = Image.new("RGB", (512, 512), "#0F1724")
+    logo = Image.new("RGB", (512, 512), "#16213D")
     from PIL import ImageDraw
     d = ImageDraw.Draw(logo)
-    d.ellipse((56, 56, 456, 456), fill="#DFD5C6")
-    d.ellipse((150, 96, 470, 416), fill="#0F1724")
-    d.ellipse((40, 40, 472, 472), outline="#8FBF9A", width=10)
+    d.ellipse((56, 56, 456, 456), fill="#FFD166")
+    d.ellipse((150, 96, 470, 416), fill="#16213D")
     logo.save(os.path.join(SORTIE, "logo.png"), optimize=True)
-    defaut = Image.new("RGB", (1200, 630), "#0F1724")
+    defaut = Image.new("RGB", (1200, 630), "#16213D")
     d = ImageDraw.Draw(defaut)
-    d.ellipse((80, 165, 380, 465), fill="#DFD5C6")
-    d.ellipse((150, 140, 420, 410), fill="#0F1724")
-    d.ellipse((68, 153, 392, 477), outline="#3A5F43", width=8)
+    photo = Image.open(os.path.join(RACINE, "contenu", "img", "accueil", "chambre.webp")).convert("RGB")
+    defaut.paste(ImageOps.fit(photo, (470, 630), Image.LANCZOS, centering=(0.62, 0.35)), (730, 0))
     try:
         from PIL import ImageFont
-        police = ImageFont.truetype(os.path.join(DEPOT, "Poppins-Bold.ttf"), 72)
-        police2 = ImageFont.truetype(os.path.join(DEPOT, "Poppins-Regular.ttf"), 34)
-        d.text((470, 200), SITE["nom"], font=police, fill="#DFD5C6")
-        d.text((472, 310), "Ton système nerveux mérite une trêve.", font=police2, fill="#8FBF9A")
+        police = ImageFont.truetype(os.path.join(DEPOT, "Poppins-Bold.ttf"), 58)
+        police2 = ImageFont.truetype(os.path.join(DEPOT, "Poppins-Regular.ttf"), 32)
+        for n, ligne in enumerate(("Quand le cerveau", "refuse de s'arrêter", "le soir")):
+            d.text((64, 170 + n * 72), ligne, font=police, fill="#F2F4FA")
+        d.text((66, 440), SITE["nom"], font=police2, fill="#FFD166")
     except OSError:
         pass
     os.makedirs(os.path.join(SORTIE, "img"), exist_ok=True)
     for nom in os.listdir(os.path.join(RACINE, "contenu", "img")):
         if os.path.isdir(os.path.join(RACINE, "contenu", "img", nom)):
-            continue  # img/exercices/ : copié par copier_illustrations()
+            if nom != "exercices":  # img/exercices/ : copié par copier_illustrations()
+                shutil.copytree(os.path.join(RACINE, "contenu", "img", nom), os.path.join(SORTIE, "img", nom), dirs_exist_ok=True)
+            continue
         shutil.copy(os.path.join(RACINE, "contenu", "img", nom), os.path.join(SORTIE, "img", nom))
     defaut.save(os.path.join(SORTIE, "img", "og-defaut.jpg"), quality=85)
 
@@ -2152,6 +2114,7 @@ def main():
     construire_index_recherche(articles)
     construire_fichiers_techniques(articles)
     maj_pdf_fiche()
+    copier_agenda()
     print(f"{len(articles)} articles construits dans site/_build/ :",
           ", ".join(f"{a['slug']} ({a['mots']} mots, {len(a['sources'])} sources)" for a in articles))
 

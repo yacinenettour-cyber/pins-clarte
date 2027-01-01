@@ -1,5 +1,5 @@
 ---
-titre: Procrastination et anxiété : pourquoi on repousse ce qui inquiète
+titre: Pourquoi l'anxiété pousse à remettre à plus tard
 titre_seo: Procrastination et anxiété : causes et ce qui aide
 description: Procrastination et anxiété : pourquoi on repousse ce qui inquiète, le rôle du perfectionnisme, le cercle du stress et ce qui aide selon les études.
 slug: procrastination-anxiete

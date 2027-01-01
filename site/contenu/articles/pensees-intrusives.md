@@ -1,5 +1,5 @@
 ---
-titre: Pensées intrusives : pourquoi elles s'accrochent et comment les laisser passer
+titre: Laisser passer les pensées intrusives
 titre_seo: Pensées intrusives et anxiété : exemples, causes, que faire
 description: Pensées intrusives et anxiété : exemples, pourquoi presque tout le monde en a, pourquoi les chasser les fait revenir, et quand penser à un TOC.
 slug: pensees-intrusives

@@ -1,5 +1,5 @@
 ---
-titre: Dire non sans culpabiliser : pourquoi c'est si dur et comment s'y prendre
+titre: Dire non sans culpabiliser, avec des phrases prêtes
 titre_seo: Dire non sans culpabiliser : méthode et phrases prêtes
 description: Dire non sans culpabiliser : pourquoi on dit oui par réflexe, ce que disent les études sur la culpabilité et l'affirmation de soi, et des phrases concrètes pour refuser.
 slug: dire-non-sans-culpabiliser
@@ -121,7 +121,7 @@ Parce que refuser met mal à l'aise, et que ce malaise pèse souvent plus lourd 
 Non. Être affirmé, c'est respecter les besoins des autres tout en attendant le même respect pour les siens [4]. L'inverse, accepter trop de choses pour faire plaisir, finit par épuiser [6].
 ### Comment refuser à quelqu'un de proche sans le blesser ?
 Dis d'abord que tu tiens à la relation, puis refuse la demande précise : « Je ne peux pas, mais ça me fait plaisir que tu aies pensé à moi. » La culpabilité est justement plus forte quand on est proche [3], donc un mot chaleureux aide, sans ajouter de justification en cascade.
-### Est-ce qu'on peut vraiment apprendre à s'affirmer ?
+### Est-ce qu'on peut apprendre à s'affirmer ?
 Oui, d'après la littérature disponible. Des essais ont montré un gain d'affirmation de soi après un entraînement par jeux de rôle et travail sur les pensées [1]. Les auteurs de la revue précisent que beaucoup de ces études sont anciennes et que de nouvelles manquent [1].
 ### Et au travail, quand c'est mon supérieur qui demande ?
 Plutôt que refuser net, tu peux demander de prioriser : « Je peux faire ça si on décale X. Qu'est-ce qui passe en premier ? » Tu poses une limite sans fermer la porte. Si la charge devient ingérable, l'article sur le fait de [déconnecter du travail le soir](/deconnecter-du-travail/) peut compléter.

@@ -1,12 +1,12 @@
 ---
-titre: Tremblements et stress : pourquoi le corps tremble quand ça monte
+titre: Trembler de stress ou d'angoisse
 titre_seo: Tremblements et stress : causes, angoisse, que faire
 description: Tremblements dus au stress ou à l'angoisse : pourquoi les mains tremblent, ce qui les amplifie, ce qui aide et les signes qui doivent faire consulter.
 slug: tremblements-stress
 mot_cle: tremblements stress
 guide: sommeil
 date: 2026-12-09
-maj: 2026-12-18
+maj: 2027-01-01
 image: Deux mains qui entourent une tasse blanche posée sur une table brillante, sur fond noir, en noir et blanc
 ---
 ## L'essentiel
@@ -138,7 +138,7 @@ Le tremblement de Parkinson apparaît au repos, souvent d'un seul côté, et s'a
 
 Le cœur s'emballe souvent en même temps que les mains. L'article sur les [palpitations et le stress](/palpitations-stress/) explique ce qui se passe dans la poitrine, et celui sur les [symptômes physiques du stress](/symptomes-physiques-du-stress/) fait le tour du reste du corps. Quand c'est la peau qui réagit, avec une envie de se gratter qui monte en même temps que la pression, lis plutôt l'article sur les [démangeaisons liées au stress](/demangeaisons-stress/).
 
-Si ces tremblements reviennent le soir, au moment de te coucher avec la tête pleine, le guide gratuit « Quand le cerveau refuse de dormir » peut t'aider pour la nuit. Il ne parle pas des tremblements, mais il propose une routine anti-rumination à faire au lit, des exercices pour calmer le mental et un calendrier de 30 jours, sans matériel.
+La tête qui tourne en même temps ? Il y a un article sur les [vertiges liés au stress](/vertiges-stress/).
 
 ## Sources
 1. [Les différents tremblements et leurs causes — Assurance maladie (ameli.fr), 27 novembre 2024](https://www.ameli.fr/assure/sante/themes/tremblements/definition-causes)

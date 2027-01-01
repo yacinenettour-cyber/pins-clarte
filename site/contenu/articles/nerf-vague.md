@@ -1,12 +1,12 @@
 ---
-titre: Nerf vague : comment l'activer naturellement, ce qui marche vraiment
-titre_seo: Nerf vague : l'activer naturellement, ce qui marche vraiment
+titre: Comment stimuler le nerf vague soi-même ?
+titre_seo: Comment stimuler le nerf vague : les exercices étudiés
 description: Nerf vague : comment l'activer par la respiration lente, ce que valent le froid ou le chant, ce qui reste à prouver, et deux exercices simples.
 slug: nerf-vague
 date: 2026-10-09
 mot_cle: nerf vague
 guide: sommeil
-maj: 2026-12-18
+maj: 2027-01-01
 image: Personne assise en tailleur près d'une fenêtre, dans la lumière douce du matin, yeux fermés, une main posée sur le ventre, en train de respirer lentement ; décor sobre avec une plante verte, ambiance calme
 ---
 ## L'essentiel
@@ -37,7 +37,7 @@ En respirant lentement, autour de 6 respirations par minute. C'est la façon la 
 | Variabilité cardiaque liée au nerf vague | Point de comparaison | En hausse pendant, juste après et après plusieurs séances [2] |
 | Coût et risques | Sans objet | Technique simple, peu coûteuse, peu d'effets indésirables attendus [2] |
 
-Le chiffre de 6 par minute n'a rien d'arbitraire. Ce rythme tombe autour de 0,1 hertz. Paul Lehrer (Université Rutgers) et Richard Gevirtz (Université Alliant de San Diego) l'expliquent dans un article de synthèse de 2014, paru dans une revue scientifique de psychologie : c'est à cette fréquence que les oscillations du rythme cardiaque liées à la respiration sont les plus grandes, et que le cœur se cale sur le souffle [3].
+Le chiffre de 6 par minute n'a rien d'arbitraire. Ce rythme tombe autour de 0,1 hertz. Paul Lehrer (Université Rutgers) et Richard Gevirtz (Université Alliant de San Diego) l'expliquent dans un article de synthèse de 2014, paru dans une revue scientifique de psychologie. C'est à cette fréquence que les oscillations du rythme cardiaque liées à la respiration sont les plus grandes, et que le cœur se cale sur le souffle [3].
 
 Quand tu inspires, ton cœur accélère un tout petit peu, et quand tu expires, il ralentit. C'est un mécanisme normal, qu'on appelle l'[arythmie sinusale respiratoire](/glossaire/#arythmie-sinusale-respiratoire) [3]. Allonger l'expiration a donc du sens. Une équipe de l'Université Stanford l'a testé dans un essai randomisé publié en 2023 dans une revue de recherche médicale (Balban et ses collègues). Cinq minutes par jour de « soupir cyclique », pendant un mois, ont davantage amélioré l'humeur et ralenti la fréquence respiratoire que 5 minutes de méditation de pleine conscience. Les auteurs reconnaissent eux-mêmes les limites de leur travail, mené à distance, sur de petits groupes, avec quatre semaines de suivi [4].
 
@@ -58,7 +58,7 @@ Si tu préfères un repère sonore, le [minuteur de respiration](/exercices-resp
 
 Le temps te manque ? Même quelques minutes de respiration lente, avec une expiration plus longue que l'inspiration, ça compte. Dans les études, l'effet sur la variabilité cardiaque se voit déjà pendant la séance [2]. Une minute ne remplace pas ces séances, c'est vrai. Mais entre deux réunions, ou dans la voiture avant de rentrer, elle t'aide à reprendre la main sur ton souffle.
 
-## Eau froide, chant, gargarismes : qu'est-ce qui marche vraiment ?
+## Eau froide, chant, gargarismes : qu'est-ce qui marche ?
 Pas grand-chose de prouvé, en dehors de la respiration lente. Le froid sur le cou a un effet limité, le chant agit surtout par le souffle, et pour les gargarismes, rien n'est démontré.
 
 | Méthode | Ce que montrent les études | Niveau de preuve |

@@ -36,7 +36,7 @@ Les contenus de ce site sont des informations générales de bien-être, rédig�
 
 ## Crédits photos
 
-Photos issues de [Pexels](https://www.pexels.com/fr-fr/license/) et d'[Unsplash](https://unsplash.com/license), utilisées selon leurs licences (usage gratuit, attribution facultative). Le nom du photographe est indiqué sous la photo quand il est connu. Les images signalées « Image d'illustration » viennent de la banque d'images de Clarté Mentale, dont une partie a été créée par ordinateur.
+Photos issues de [Pexels](https://www.pexels.com/fr-fr/license/) et d'[Unsplash](https://unsplash.com/license), utilisées selon leurs licences (usage gratuit, attribution facultative). Le nom du photographe est indiqué sous la photo quand il est connu. La photo jaune de l'accueil est d'An Shved.
 
 ## Crédits musique et sons
 

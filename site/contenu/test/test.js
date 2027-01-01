@@ -112,14 +112,14 @@
     compteur.textContent = "Question " + (etape + 1) + " sur " + NB;
     barre.style.width = ((etape + 1) / NB * 100) + "%";
     var html = '<div class="etape">' +
-      '<p class="test-partie">' + (q.partie === 1 ? "Partie 1 sur 2 · Questionnaire GAD-7" : "Partie 2 sur 2 · Ton profil") + '</p>' +
+      '<p class="test-partie">' + (q.partie === 1 ? "Questionnaire GAD-7" : "Ton profil") + '</p>' +
       '<p class="test-consigne">' + (q.partie === 1 ? CONSIGNE_GAD : CONSIGNE_PROFIL) + '</p>' +
       (etape === 0 ? '<p class="test-aide">Chaque réponse fait passer à la question suivante ; tu pourras revenir en arrière.</p>' : '') +
-      '<h2 tabindex="-1" id="test-question">' + q.texte + '</h2><div class="choix" role="group" aria-labelledby="test-question">';
+      '<p class="test-question" tabindex="-1" id="test-question">' + q.texte + '</p><div class="choix" role="group" aria-labelledby="test-question">';
     ECHELLE.forEach(function (libelle, i) {
       html += '<button class="option" type="button" data-i="' + i + '" aria-pressed="' + (reponses[etape] === i) + '"><span class="puce" aria-hidden="true">' + i + '</span><span>' + libelle + '</span></button>';
     });
-    html += '</div>' + (etape > 0 ? '<button class="retour" type="button" id="test-retour">← Question précédente</button>' : '<p class="test-prive">Tes réponses restent sur ton appareil : rien n\'est envoyé ni enregistré.</p>') + '</div>';
+    html += '</div>' + (etape > 0 ? '<button class="retour" type="button" id="test-retour">Question précédente</button>' : '<p class="test-prive">Tes réponses restent sur ton appareil : rien n\'est envoyé ni enregistré.</p>') + '</div>';
     ecran.innerHTML = typo(html);
     if (aRepondu) document.getElementById("test-question").focus({ preventScroll: true });
     ecran.querySelectorAll(".option").forEach(function (b) {
@@ -156,7 +156,7 @@
       ? "<p><strong>En complément, jamais à la place d'un avis médical.</strong> " + texte + "</p>"
       : "<p>" + texte + "</p>";
     return '<div class="deblocage">' + avant +
-      '<a class="test-cta" href="' + utm(g.url, contenu) + '">' + g.bouton + ' <span aria-hidden="true">→</span></a>' +
+      '<a class="test-cta" href="' + utm(g.url, contenu) + '">' + g.bouton + '</a>' +
       '<small>Gratuit. Tu laisses ton e-mail sur une page sécurisée (systeme.io) et tu reçois le guide tout de suite, puis des conseils pour tes soirées et la présentation du programme complet. Désinscription en un clic.</small></div>';
   }
 
