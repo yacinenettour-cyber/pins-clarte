@@ -16,7 +16,7 @@
     return s.replace(/(^|[?!.] )(\p{L})/gu, function (m, a, b) { return a + b.toLocaleUpperCase("fr"); });
   }
   function titres() {
-    document.querySelectorAll(".SIO-course-modules-list__module-title span, .SIO-course-modules-list__lecture a, nav li").forEach(function (e) {
+    document.querySelectorAll(".SIO-course-modules-list__module-title span, .SIO-course-modules-list__lecture a, .SIO-course__app nav, .SIO-course__app button span.truncate").forEach(function (e) {
       e.querySelectorAll("*").forEach(noeuds); noeuds(e);
     });
   }

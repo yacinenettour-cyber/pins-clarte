@@ -36,14 +36,26 @@ section [id^="row-"] { background-color: transparent !important; box-shadow: non
 
 /* Bandes vert forêt : tête de page, appel final, pied de page */
 #section-1dbeab93, #section-5a14e451, #section-ef2086b4, #section-e742cc2c, #section-79719ac8, #section-5b0972a6, #section-dca256cb,
-#section-327bbbbf, #section-2b9c3bae, #section-6199e911, #section-3d5dc9f6, #section-38d27e02 { background: var(--vert) !important; }
+#section-327bbbbf, #section-2b9c3bae, #section-6199e911, #section-3d5dc9f6, #section-38d27e02, #section-779522c1, #section-2647b114, #section-35f29f7a { background: var(--vert) !important; }
 :is(#section-1dbeab93, #section-5a14e451, #section-ef2086b4, #section-e742cc2c, #section-79719ac8, #section-5b0972a6, #section-dca256cb,
-#section-327bbbbf, #section-2b9c3bae, #section-6199e911, #section-3d5dc9f6, #section-38d27e02) :is([id^="headline-"], [id^="headline-"] *, [id^="text-"], [id^="text-"] :not(i, a, a *), [id^="bulletlist-"], [id^="bulletlist-"] :not(i, a, a *), [id^="menu-"], [id^="menu-"] *) { color: var(--clair) !important; }
+#section-327bbbbf, #section-2b9c3bae, #section-6199e911, #section-3d5dc9f6, #section-38d27e02, #section-779522c1, #section-2647b114, #section-35f29f7a) :is([id^="headline-"], [id^="headline-"] *, [id^="text-"], [id^="text-"] :not(i, a, a *), [id^="bulletlist-"], [id^="bulletlist-"] :not(i, a, a *), [id^="menu-"], [id^="menu-"] *) { color: var(--clair) !important; }
 :is(#section-1dbeab93, #section-5a14e451, #section-ef2086b4, #section-e742cc2c, #section-79719ac8, #section-5b0972a6, #section-dca256cb,
-#section-327bbbbf, #section-2b9c3bae, #section-6199e911, #section-3d5dc9f6, #section-38d27e02) :is([id^="bulletlist-"] li i, [id^="text-"] a, [id^="text-"] a *) { color: var(--jaune) !important; }
+#section-327bbbbf, #section-2b9c3bae, #section-6199e911, #section-3d5dc9f6, #section-38d27e02, #section-779522c1, #section-2647b114, #section-35f29f7a) :is([id^="bulletlist-"] li i, [id^="text-"] a, [id^="text-"] a *) { color: var(--jaune) !important; }
 
 /* Récapitulatif de commande (Produit, Prix) sur la page de remerciement */
 #section-327bbbbf div:not(a *) { color: var(--clair) !important; }
+
+/* Plan anti-cortisol : champ e-mail et bouton, cartes des 7 jours, second bouton discret */
+form[id^="optinform-"] { background: #FFFFFF !important; border: 0 !important; border-radius: 6px !important; }
+form[id^="optinform-"] input { color: var(--texte) !important; background: transparent !important; }
+form[id^="optinform-"] input::placeholder { color: #5A7268 !important; opacity: 1; }
+[id^="submit-button-"] { background: var(--jaune) !important; border-radius: 4px !important; }
+[id^="submit-button-"] * { color: var(--vert) !important; font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif !important; font-weight: 700; }
+[id^="submit-button-"] i { display: none !important; }
+#section-3624df06 [id^="row-"], #section-7bbdb3dd [id^="row-"], #section-4bc10f15 [id^="row-"] { border-radius: 0 !important; }
+#button-b0e02529, #button-b0e02529 * { background: transparent !important; }
+#button-b0e02529 { border: 1px solid currentColor !important; }
+#image-61a8d780 { content: url("/img/accueil/matin.webp"); border-radius: 0 !important; }
 
 /* Liens vers les CGV : discrets, pour que le bouton d'achat reste le seul jaune */
 a[id^="button-"][href*="0f1d6dac"] { background: transparent !important; border: 1px solid currentColor !important; }
