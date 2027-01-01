@@ -85,7 +85,7 @@
     box.id = "cm-statistiques";
     box.setAttribute("role","region");
     box.setAttribute("aria-label","Choix de mesure d’audience");
-    box.style.cssText = "position:fixed;left:12px;right:12px;bottom:12px;margin:auto;max-width:640px;z-index:95;background:#16213D;color:#F2F4FA;border:2px solid #FFD166;padding:16px;font:15px/1.45 system-ui,sans-serif";
+    box.style.cssText = "position:fixed;left:12px;right:12px;bottom:12px;margin:auto;max-width:640px;z-index:95;background:#1D362D;color:#F4F8F7;border:2px solid #FFD166;padding:16px;font:15px/1.45 system-ui,sans-serif";
     var title = element("strong","Statistiques de visite"); title.style.color="inherit";
     var p = element("p","Avec ton accord, Google Analytics mesure les visites. Le suivi est configuré pour ne pas envoyer à Google le détail de tes lectures, de ton journal ou de tes réponses aux tests. Tu peux refuser ou modifier ton choix à tout moment.");
     p.setAttribute("data-cm-message","");
@@ -95,7 +95,7 @@
     var actions = element("div"); actions.style.cssText="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px";
     [["Refuser","no"],["Accepter","yes"]].forEach(function(choice) {
       var b = element("button",choice[0]); b.type="button";
-      b.style.cssText="flex:1;min-width:110px;padding:10px 12px;border:0;border-radius:4px;background:#FFD166;color:#16213D;font:700 16px system-ui;cursor:pointer";
+      b.style.cssText="flex:1;min-width:110px;padding:10px 12px;border:0;border-radius:4px;background:#FFD166;color:#1D362D;font:700 16px system-ui;cursor:pointer";
       b.addEventListener("click",function(){ choose(choice[1]); }); actions.appendChild(b);
     });
     box.appendChild(title); box.appendChild(p); box.appendChild(details); box.appendChild(actions);

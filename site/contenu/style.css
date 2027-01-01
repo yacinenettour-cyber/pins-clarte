@@ -7,21 +7,21 @@
 @font-face { font-family: "Atkinson Hyperlegible Next"; src: url("/polices/atkinson-hyperlegible-next.woff2") format("woff2"); font-weight: 200 800; font-style: normal; font-display: optional; }
 :root {
   color-scheme: dark;
-  --nuit: #16213D;
-  --nuit-2: #1E2B4E;
-  --champagne: #F2F4FA;
-  --champagne-doux: #B7C2DB;
-  --corps: #DDE3F0;
+  --nuit: #1D362D;
+  --nuit-2: #27453A;
+  --champagne: #F4F8F7;
+  --champagne-doux: #BED4CC;
+  --corps: #E1ECE8;
   --brume: #FFD166;
-  --emeraude: #7F99D1;
+  --emeraude: #8FC1AF;
   --lampe: #FFD166;
   --lampe-vive: #FFC235;
-  --encre: #16213D;
-  --verre: #1D2947;
-  --verre-fort: #26345A;
-  --lisere: #33436E;
-  --lisere-fort: #5B6DA3;
-  --trait-champ: #8F9DC2; /* contour des champs de saisie : contraste d'au moins 3:1 (RGAA 3.3) */
+  --encre: #1D362D;
+  --verre: #253F35;
+  --verre-fort: #305044;
+  --lisere: #3E6355;
+  --lisere-fort: #699585;
+  --trait-champ: #99B8AD; /* contour des champs de saisie : contraste d'au moins 3:1 (RGAA 3.3) */
   --alerte: #F0A868;
   --titre: "Vollkorn", Georgia, "Noto Serif", serif;
   --texte: "Atkinson Hyperlegible Next", Verdana, "Noto Sans", sans-serif;
@@ -164,7 +164,7 @@ q { quotes: "«\00a0" "\00a0»"; }
 .guide p { margin: 0 0 10px; }
 .guide ul { margin: 0 0 18px; padding-left: 20px; }
 .guide .bouton { background: var(--encre); color: #FFFFFF; }
-.guide .bouton:hover { background: #26345A; }
+.guide .bouton:hover { background: #305044; }
 .guide .bouton:focus-visible { outline-color: var(--encre); }
 .guide small { display: block; margin-top: 12px; font-size: 15px; line-height: 1.5; }
 
@@ -209,7 +209,7 @@ ul.non li::marker { content: "Non  "; color: var(--alerte); font-weight: 700; }
 
 /* Pied de page */
 /* Pied de page couleur nuit dans les deux modes : ses propres variables. */
-.pied { --champagne: #F2F4FA; --champagne-doux: #B7C2DB; --corps: #DDE3F0; --brume: #FFD166; --lisere-fort: #5B6DA3; --alerte: #F0A868; background: #0E1630; color: var(--champagne-doux); font-size: 16px; margin-top: 96px; padding: 52px 0 88px; }
+.pied { --champagne: #F4F8F7; --champagne-doux: #BED4CC; --corps: #E1ECE8; --brume: #FFD166; --lisere-fort: #699585; --alerte: #F0A868; background: #142A22; color: var(--champagne-doux); font-size: 16px; margin-top: 96px; padding: 52px 0 88px; }
 .pied a { color: var(--champagne-doux); }
 .pied a:hover { color: var(--champagne); }
 .pied .large { display: grid; gap: 24px; }

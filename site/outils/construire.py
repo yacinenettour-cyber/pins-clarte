@@ -298,7 +298,7 @@ def image_epingle(a):
     if not os.path.exists(source):
         source = os.path.join(DEPOT, "fonds", a["image"])
     W, H, H_PHOTO = 1000, 1500, 860
-    toile = Image.new("RGB", (W, H), "#16213D")
+    toile = Image.new("RGB", (W, H), "#1D362D")
     photo = ImageOps.fit(ImageOps.exif_transpose(Image.open(source)).convert("RGB"), (W, H_PHOTO), Image.LANCZOS, centering=(0.5, 0.35))
     toile.paste(photo, (0, 0))
     d = ImageDraw.Draw(toile)
@@ -429,7 +429,7 @@ def balise_mesure():
     script = """(function(){var cle="cm-ne-pas-compter",m=/[?&]compter=(oui|non)\\b/.exec(location.search),moi=false;
 try{if(m){if(m[1]==="non")localStorage.setItem(cle,"1");else localStorage.removeItem(cle);}moi=localStorage.getItem(cle)==="1";}catch(e){}
 if(m){var d=document.createElement("div");d.setAttribute("role","status");d.textContent=moi?"Tes visites ne sont plus comptées sur cet appareil.":"Tes visites sont de nouveau comptées sur cet appareil.";
-d.style.cssText="position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:99;max-width:90vw;padding:12px 18px;background:#FFD166;color:#16213D;font:600 16px/1.4 system-ui,sans-serif";
+d.style.cssText="position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:99;max-width:90vw;padding:12px 18px;background:#FFD166;color:#1D362D;font:600 16px/1.4 system-ui,sans-serif";
 document.body.appendChild(d);setTimeout(function(){d.remove();},6000);}
 if(moi)return;var s=document.createElement("script");s.type="module";s.src="https://static.cloudflareinsights.com/beacon.min.js";
 s.setAttribute("data-cf-beacon",@CONFIG@);document.body.appendChild(s);})();"""
@@ -548,7 +548,7 @@ def page(titre, description, chemin, contenu, schemas=(), image_og=None, type_og
 {balise_google(chemin)}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="{e(SITE['nom'])}" href="/feed.xml">
-<meta name="theme-color" content="#16213D">
+<meta name="theme-color" content="#1D362D">
 <link rel="preload" href="/polices/vollkorn.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/polices/atkinson-hyperlegible-next.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css?v={VERSION_CSS}">
@@ -875,7 +875,7 @@ def construire_accueil(articles):
 <meta name="description" content="{e(DESCRIPTION_ACCUEIL)}">
 <link rel="canonical" href="{URL}/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<meta name="theme-color" content="#16213D">
+<meta name="theme-color" content="#1D362D">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="{e(SITE['nom'])}">
 <meta property="og:type" content="website">
@@ -1055,7 +1055,7 @@ def construire_formation():
 <section id="soir-1" aria-labelledby="titre-soir-1" style="margin:30px 0;padding:clamp(12px,3vw,26px);border:0;padding-left:0;padding-right:0">
 <h2 id="titre-soir-1" style="margin:10px 0 8px">Deux soupirs guidés avant d’éteindre</h2>
 <p>Quand tu es au lit mais que ta journée tourne encore dans ta tête, essaie ces deux soupirs. Prends une minute pour t’installer, laisser résonner le bol chantant et suivre deux soupirs à ton rythme. La vidéo est sous-titrée.</p>
-<video controls playsinline preload="none" width="864" height="648" poster="/videos/soir-1-relaxation.jpg" aria-label="Deux soupirs guidés avant d’éteindre, vidéo sous-titrée en français" style="display:block;width:100%;height:auto;background:#16213D">
+<video controls playsinline preload="none" width="864" height="648" poster="/videos/soir-1-relaxation.jpg" aria-label="Deux soupirs guidés avant d’éteindre, vidéo sous-titrée en français" style="display:block;width:100%;height:auto;background:#1D362D">
 <source src="/videos/soir-1-relaxation.mp4" type="video/mp4">
 <a href="/videos/soir-1-relaxation.mp4">Ouvrir la vidéo de l’exercice</a>
 </video>
@@ -2042,13 +2042,13 @@ def construire_fichiers_techniques(articles):
     copier_illustrations()
     ecrire("favicon.svg", LOGO.replace('aria-hidden="true"', 'xmlns="http://www.w3.org/2000/svg"'))
     # Logo PNG (données structurées) et image de partage par défaut.
-    logo = Image.new("RGB", (512, 512), "#16213D")
+    logo = Image.new("RGB", (512, 512), "#1D362D")
     from PIL import ImageDraw
     d = ImageDraw.Draw(logo)
     d.ellipse((56, 56, 456, 456), fill="#FFD166")
-    d.ellipse((150, 96, 470, 416), fill="#16213D")
+    d.ellipse((150, 96, 470, 416), fill="#1D362D")
     logo.save(os.path.join(SORTIE, "logo.png"), optimize=True)
-    defaut = Image.new("RGB", (1200, 630), "#16213D")
+    defaut = Image.new("RGB", (1200, 630), "#1D362D")
     d = ImageDraw.Draw(defaut)
     photo = Image.open(os.path.join(RACINE, "contenu", "img", "accueil", "chambre.webp")).convert("RGB")
     defaut.paste(ImageOps.fit(photo, (470, 630), Image.LANCZOS, centering=(0.62, 0.35)), (730, 0))
@@ -2057,7 +2057,7 @@ def construire_fichiers_techniques(articles):
         police = ImageFont.truetype(os.path.join(DEPOT, "Poppins-Bold.ttf"), 58)
         police2 = ImageFont.truetype(os.path.join(DEPOT, "Poppins-Regular.ttf"), 32)
         for n, ligne in enumerate(("Quand le cerveau", "refuse de s'arrêter", "le soir")):
-            d.text((64, 170 + n * 72), ligne, font=police, fill="#F2F4FA")
+            d.text((64, 170 + n * 72), ligne, font=police, fill="#F4F8F7")
         d.text((66, 440), SITE["nom"], font=police2, fill="#FFD166")
     except OSError:
         pass

@@ -5,22 +5,22 @@
 @clair {
   color-scheme: light;
   --nuit: #FFFFFF;
-  --nuit-2: #EEF2FA;
-  --champagne: #16213D;
-  --champagne-doux: #4F5C7A;
-  --corps: #2A3552;
-  --brume: #24408E;
-  --emeraude: #24408E;
-  --verre: #F3F6FC;
-  --verre-fort: #E8EDF8;
-  --lisere: #D3DBEB;
-  --lisere-fort: #A3B0CC;
-  --trait-champ: #6B7795;
+  --nuit-2: #F0F8F5;
+  --champagne: #1D362D;
+  --champagne-doux: #4A6459;
+  --corps: #2B4238;
+  --brume: #23664B;
+  --emeraude: #23664B;
+  --verre: #F5FAF8;
+  --verre-fort: #EBF5F1;
+  --lisere: #D8E6E1;
+  --lisere-fort: #ABC4BB;
+  --trait-champ: #5F7A6F;
   --alerte: #8F4E0F;
 }
 
 /* Test de stress et d'anxiété : couleurs des niveaux lisibles sur fond blanc */
-@clair .instrument { --t-leger: #24408E; --t-moyen: #6B5B3E; --t-modere: #8F4E0F; --t-severe: #A93B2C; }
+@clair .instrument { --t-leger: #23664B; --t-moyen: #6B5B3E; --t-modere: #8F4E0F; --t-severe: #A93B2C; }
 
 /* Bouton du thème : la lune (passer en sombre) quand le site est clair */
 @clair .theme-bascule .soleil { display: none; }

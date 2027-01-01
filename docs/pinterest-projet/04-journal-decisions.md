@@ -2135,3 +2135,7 @@ Consignes de l'utilisateur : « les pages ne doivent pas faire ia enleve tout le
 - **Prix (37 €)** affiché sur `/la-formation/` et dans ses données structurées.
 - **Numéro de téléphone** : l'utilisateur ne veut pas en afficher, ne pas le reproposer.
 - Contrôle : 64 vues (16 pages, 2 thèmes, ordinateur et téléphone), 0 défaut axe WCAG 2.1 AA, 0 lien cassé.
+
+### 01/01/2027, suite : vert forêt à la place du bleu nuit
+
+Demande de l'utilisateur : « change la couleur du site et de la formation, j'aime pas bleu foncé », puis « choisis la couleur la plus adaptée pour le thème de mon site » et « optimise tout, change tout ». Choix : **vert forêt `#1D362D`** avec le même jaune de lampe `#FFD166` (essayés aussi : brun, bordeaux, tout clair). Ne pas remettre de bleu foncé, ni sur le site ni sur les pages systeme.io. Accent du mode clair `#23664B`, texte `#2B4238`. PDF de l'agenda et de la fiche respiration, image de partage, logo et favicon refaits dans la même couleur. axe : 64 vues, 0 défaut.

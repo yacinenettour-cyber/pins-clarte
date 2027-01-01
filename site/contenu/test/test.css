@@ -1,5 +1,5 @@
 /* Test stress et anxiété (GAD-7 + profil) : styles communs à l'accueil et à /test-stress-anxiete/. */
-.instrument { --t-leger: #9FC0FF; --t-moyen: #E6D5B0; --t-modere: #F0A868; --t-severe: #F29C8C; position: relative; padding: 18px 0 0; border-top: 3px solid var(--champagne); min-height: 470px; scroll-margin-top: 96px; }
+.instrument { --t-leger: #B1EDD7; --t-moyen: #E6D5B0; --t-modere: #F0A868; --t-severe: #F29C8C; position: relative; padding: 18px 0 0; border-top: 3px solid var(--champagne); min-height: 470px; scroll-margin-top: 96px; }
 .instrument h2, .instrument h3 { margin: 0; }
 .instrument p { margin: 0; }
 .progression { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; font-size: 16px; color: var(--champagne-doux); font-variant-numeric: lining-nums tabular-nums; }
@@ -46,7 +46,7 @@
 .deblocage, .deblocage p, .deblocage strong, .deblocage small { color: var(--encre); }
 .deblocage small { font-size: 15px; line-height: 1.5; }
 .test-cta { justify-self: start; display: inline-block; padding: 13px 20px; border-radius: var(--rayon); background: var(--encre); color: #FFFFFF; font: 700 18px/1.25 var(--texte); text-decoration: none; }
-.test-cta:hover { background: #26345A; color: #FFFFFF; }
+.test-cta:hover { background: #305044; color: #FFFFFF; }
 .test-pied { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; }
 @media (max-width: 560px) {
   .jauge-ligne { grid-template-columns: 1fr; justify-items: start; }
