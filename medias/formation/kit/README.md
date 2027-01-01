@@ -13,6 +13,8 @@ Sept fiches A4 qui accompagnent le programme « Quand le cerveau refuse de dormi
 | `07-parcours-28-soirs.pdf` | Les 28 soirs, une action par soir, à cocher (ajoutée le 30/09) | Ton parcours 28 soirs |
 | `kit-complet-clarte-mentale.pdf` | Les 7 fiches + couverture (6 fiches avant le 30/09 : les leçons publiées plus tôt pointent vers cette ancienne version, épinglée sur `22e9e84`) | Ton kit à imprimer |
 
-Régénérer : `source/gen_kit.py` écrit les pages HTML (dossier `html/` à côté du script, polices Lora et Poppins de `@fontsource` dans `fonts/`, obtenues avec `npm pack @fontsource/lora @fontsource/poppins`), puis `NODE_PATH=$(npm root -g) node source/print.js <dossier_pdf>` imprime les PDF avec Chromium et affiche la marge restante de chaque page (négative = débordement).
+Régénérer : `source/gen_kit.py` écrit les pages HTML (dossier `html/` à côté du script, polices du site prises dans `site/contenu/polices/`), puis `NODE_PATH=$(npm root -g) node source/print.js <dossier_pdf>` imprime les PDF avec Chromium et affiche la marge restante de chaque page (négative = débordement).
 
 Attention : le dépôt est public, ces PDF sont donc accessibles à toute personne qui a le lien.
+
+**01/01/2027 :** fiches passées en vert forêt (`#1D362D`, jaune `#FFD166`), polices du site. Textes inchangés.

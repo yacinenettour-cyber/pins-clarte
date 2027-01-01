@@ -5,63 +5,50 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(BASE, "html")
 os.makedirs(OUT, exist_ok=True)
 
-FONTS = "".join(
-    f"@font-face{{font-family:'{fam}';font-style:{style};font-weight:{w};src:url('../fonts/{f}.woff2') format('woff2');}}\n"
-    for fam, f, w, style in [
-        ("Lora", "lora-latin-400-normal", 400, "normal"),
-        ("Lora", "lora-latin-ext-400-normal", 400, "normal"),
-        ("Lora", "lora-latin-400-italic", 400, "italic"),
-        ("Lora", "lora-latin-600-normal", 600, "normal"),
-        ("Lora", "lora-latin-ext-600-normal", 600, "normal"),
-        ("Lora", "lora-latin-700-normal", 700, "normal"),
-        ("Poppins", "poppins-latin-400-normal", 400, "normal"),
-        ("Poppins", "poppins-latin-ext-400-normal", 400, "normal"),
-        ("Poppins", "poppins-latin-500-normal", 500, "normal"),
-        ("Poppins", "poppins-latin-ext-500-normal", 500, "normal"),
-        ("Poppins", "poppins-latin-600-normal", 600, "normal"),
-        ("Poppins", "poppins-latin-ext-600-normal", 600, "normal"),
-    ]
-)
+# Polices du site (site/contenu/polices), chemin relatif au dossier html/
+POLICES = "../../../../../site/contenu/polices/"
+FONTS = (f"@font-face{{font-family:'Vollkorn';font-weight:400 900;src:url('{POLICES}vollkorn.woff2') format('woff2');}}\n"
+         f"@font-face{{font-family:'Atkinson';font-weight:200 800;src:url('{POLICES}atkinson-hyperlegible-next.woff2') format('woff2');}}\n")
 
 CSS = FONTS + """
 @page { size: A4; margin: 0; }
 * { box-sizing: border-box; }
-body { margin: 0; font-family: 'Poppins', sans-serif; color: #26324F; font-size: 10.5pt; line-height: 1.45; }
+body { margin: 0; font-family: 'Atkinson', sans-serif; color: #2B4238; font-size: 10.5pt; line-height: 1.45; }
 .page { width: 210mm; height: 297mm; padding: 16mm 16mm 14mm; position: relative; page-break-after: always; overflow: hidden; }
 .page:last-child { page-break-after: auto; }
-.tag { display: inline-block; font-size: 8pt; letter-spacing: .12em; text-transform: uppercase; color: #3D4F8F; background: #EEF2FA; padding: 3px 10px; border-radius: 20px; font-weight: 500; }
-h1 { font-family: 'Lora', serif; font-weight: 600; font-size: 25pt; line-height: 1.15; margin: 8px 0 6px; color: #1F2A44; }
-h2 { font-family: 'Lora', serif; font-weight: 600; font-size: 14pt; margin: 14px 0 6px; color: #1F2A44; }
-.lead { font-size: 11pt; color: #4A5578; margin: 0 0 10px; }
-.box { background: #F6F1E9; border-radius: 10px; padding: 10px 14px; margin: 10px 0; }
-.box.blue { background: #EEF2FA; }
+.tag { display: inline-block; font-size: 10pt; color: #23664B; font-weight: 600; }
+h1 { font-family: 'Vollkorn', serif; font-weight: 600; font-size: 25pt; line-height: 1.15; margin: 8px 0 6px; color: #1D362D; }
+h2 { font-family: 'Vollkorn', serif; font-weight: 600; font-size: 14pt; margin: 14px 0 6px; color: #1D362D; }
+.lead { font-size: 11pt; color: #4A6459; margin: 0 0 10px; }
+.box { background: #FFF3D1; border-radius: 10px; padding: 10px 14px; margin: 10px 0; }
+.box.blue { background: #F0F8F5; }
 .box p { margin: 3px 0; }
 table { width: 100%; border-collapse: collapse; margin-top: 8px; }
-th { background: #3D4F8F; color: #fff; font-weight: 500; font-size: 8.5pt; padding: 6px 5px; text-align: left; }
+th { background: #23664B; color: #fff; font-weight: 500; font-size: 8.5pt; padding: 6px 5px; text-align: left; }
 th:first-child { border-top-left-radius: 6px; } th:last-child { border-top-right-radius: 6px; }
-td { border-bottom: 1px solid #D5DBEA; padding: 5px; font-size: 9.5pt; vertical-align: top; }
+td { border-bottom: 1px solid #D9E6E1; padding: 5px; font-size: 9.5pt; vertical-align: top; }
 td.c { text-align: center; }
-.foot { position: absolute; left: 16mm; right: 16mm; bottom: 8mm; font-size: 7.5pt; color: #8A93AD; display: flex; justify-content: space-between; border-top: 1px solid #E3E7F1; padding-top: 5px; }
+.foot { position: absolute; left: 16mm; right: 16mm; bottom: 8mm; font-size: 7.5pt; color: #5F7A6F; display: flex; justify-content: space-between; border-top: 1px solid #E6EEEB; padding-top: 5px; }
 .steps { counter-reset: s; list-style: none; padding: 0; margin: 6px 0; }
 .big .steps li { font-size: 12.5pt; padding: 10px 0 10px 44px; } .big .steps li::before { top: 10px; }
-.steps li { counter-increment: s; position: relative; padding: 7px 0 7px 40px; border-bottom: 1px dashed #D5DBEA; }
-.steps li::before { content: counter(s); position: absolute; left: 0; top: 6px; width: 27px; height: 27px; border-radius: 50%; background: #3D4F8F; color: #fff; font-weight: 600; text-align: center; line-height: 27px; font-size: 11pt; }
-.steps li b { color: #1F2A44; }
-.lines div { border-bottom: 1px solid #C9D0E2; height: 9.5mm; }
+.steps li { counter-increment: s; position: relative; padding: 7px 0 7px 40px; border-bottom: 1px dashed #D9E6E1; }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: 6px; width: 27px; height: 27px; border-radius: 50%; background: #23664B; color: #fff; font-weight: 600; text-align: center; line-height: 27px; font-size: 11pt; }
+.steps li b { color: #1D362D; }
+.lines div { border-bottom: 1px solid #CEDDD8; height: 9.5mm; }
 .cols { display: flex; gap: 10px; } .cols > div { flex: 1; }
-.card { border: 1.5px solid #D5DBEA; border-radius: 10px; padding: 10px 12px; }
-.card h3 { font-family: 'Lora', serif; font-size: 12.5pt; margin: 0 0 2px; color: #1F2A44; }
-.card .dur { font-size: 8.5pt; color: #3D4F8F; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; }
+.card { border: 1.5px solid #D9E6E1; border-radius: 10px; padding: 10px 12px; }
+.card h3 { font-family: 'Vollkorn', serif; font-size: 12.5pt; margin: 0 0 2px; color: #1D362D; }
+.card .dur { font-size: 8.5pt; color: #23664B; font-weight: 600;  }
 .card ul { padding-left: 16px; margin: 6px 0 0; } .card li { margin: 4px 0; font-size: 10.5pt; }
 .grid td { text-align: center; height: 11mm; font-size: 12pt; }
 .q td { height: 9.5mm; vertical-align: middle; }
-.small { font-size: 8.5pt; color: #5A6484; }
-.cover { background: #1F2A44; color: #fff; display: flex; flex-direction: column; justify-content: center; }
+.small { font-size: 8.5pt; color: #4A6459; }
+.cover { background: #1D362D; color: #fff; display: flex; flex-direction: column; justify-content: center; }
 .cover h1 { color: #fff; font-size: 34pt; }
-.cover .lead { color: #C9D3EE; font-size: 13pt; }
-.cover ol { font-size: 12pt; line-height: 2; color: #E9EDF7; }
+.cover .lead { color: #D0E7DF; font-size: 13pt; }
+.cover ol { font-size: 12pt; line-height: 2; color: #ECF4F1; }
 .compact td { padding: 2px 6px; font-size: 9.5pt; }
-.quote { font-family: 'Lora', serif; font-style: italic; font-size: 12.5pt; color: #3D4F8F; margin: 10px 0; }
+.quote { font-family: 'Vollkorn', serif; font-size: 12.5pt; color: #23664B; margin: 10px 0; }
 """
 
 FOOT = ('<div class="foot"><span>Clarté Mentale · « Quand le cerveau refuse de dormir »</span>'
@@ -248,7 +235,7 @@ SOIRS = [
 def parcours():
     rows, n = "", 0
     for semaine, soirs in SOIRS:
-        rows += f"<tr><td colspan='4' style='background:#EEF2FA;font-weight:600;color:#1F2A44;padding:4px 6px'>{e(semaine)}</td></tr>"
+        rows += f"<tr><td colspan='4' style='background:#F0F8F5;font-weight:600;color:#1D362D;padding:4px 6px'>{e(semaine)}</td></tr>"
         for action in soirs:
             n += 1
             rows += f"<tr style='height:5.7mm'><td class='c'><b>{n}</b></td><td>{e(action)}</td><td class='c'>☐</td><td class='c'>…/10</td></tr>"
@@ -266,7 +253,7 @@ def parcours():
 def cover():
     return page("""
 <div style="padding:0 6mm">
-<span class="tag" style="background:#3D4F8F;color:#fff">Kit à imprimer</span>
+<span class="tag" style="color:#FFD166">Kit à imprimer</span>
 <h1>Quand le cerveau refuse de dormir</h1>
 <p class="lead">Les 7 fiches qui accompagnent le programme. Imprime-les, garde-les près de toi, et remplis-les au crayon : elles sont faites pour être utilisées, pas pour être parfaites.</p>
 <ol>
@@ -279,7 +266,7 @@ def cover():
 <li>Mes 28 soirs · le parcours soir par soir</li>
 </ol>
 <p class="lead" style="margin-top:18mm">Clarté Mentale · Yacine</p>
-<p class="small" style="color:#9FAACB">Outils de bien-être : ils ne remplacent pas un avis médical. Si tes troubles du sommeil durent, parles-en à un professionnel de santé.</p>
+<p class="small" style="color:#A7C3B9">Outils de bien-être : ils ne remplacent pas un avis médical. Si tes troubles du sommeil durent, parles-en à un professionnel de santé.</p>
 </div>
 """, "cover")
 

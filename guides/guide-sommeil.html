@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Quand le cerveau refuse de dormir : le guide gratuit de Clarté Mentale</title>
+<style>
+  @font-face { font-family: "Vollkorn"; font-weight: 400 900; src: url("../site/contenu/polices/vollkorn.woff2") format("woff2"); }
+  @font-face { font-family: "Atkinson"; font-weight: 200 800; src: url("../site/contenu/polices/atkinson-hyperlegible-next.woff2") format("woff2"); }
+  @page { size: A4; margin: 0; }
+  :root { --nuit:#1D362D; --jaune:#FFD166; --encre:#2B4238; --doux:#4A6459; --vert:#23664B; --pale:#F0F8F5; --trait:#D8E6E1; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: "Atkinson", "DejaVu Sans", sans-serif; color: var(--encre); font-size: 15.5pt; line-height: 1.5; }
+  .page { width: 210mm; height: 297mm; padding: 24mm 24mm 20mm; position: relative; page-break-after: always; background: #fff; overflow: hidden; }
+  .page:last-child { page-break-after: auto; }
+  .pied { position: absolute; bottom: 9mm; left: 24mm; right: 24mm; font-size: 9pt; color: var(--doux); display: flex; justify-content: space-between; }
+  h1, h2, h3 { font-family: "Vollkorn", serif; color: var(--nuit); line-height: 1.15; }
+  h2 { font-size: 31pt; margin: 0 0 6mm; font-weight: 700; }
+  h3 { font-size: 18.5pt; margin: 8mm 0 2mm; }
+  p { margin: 0 0 3.5mm; }
+  ul, ol { margin: 0 0 4mm; padding-left: 6mm; }
+  li { margin-bottom: 2mm; }
+  li::marker { color: var(--vert); font-weight: 700; }
+  a { color: var(--vert); }
+  .retenir { font-family: "Vollkorn", serif; font-size: 19pt; line-height: 1.35; color: var(--vert); margin: 7mm 0; }
+  .encart { background: var(--pale); padding: 6mm 7mm; margin: 6mm 0; border-radius: 1.5mm; }
+  .encart.jaune { background: #FFF3D1; }
+  .encart > :last-child { margin-bottom: 0; }
+  .petit { font-size: 13pt; color: var(--doux); }
+  .photo { display: block; width: calc(100% + 48mm); margin: -24mm -24mm 11mm; height: 100mm; object-fit: cover; }
+  .sombre { background: var(--nuit); color: #F4F8F7; }
+  .sombre h2, .sombre h3 { color: #fff; }
+  .sombre a, .sombre .retenir { color: var(--jaune); }
+  .sombre li::marker { color: var(--jaune); }
+  .sombre .pied { color: #C5DAD2; }
+  /* couverture */
+  .couverture { padding: 0; background: var(--nuit); color: #fff; }
+  .couverture img { display: block; width: 210mm; height: 158mm; object-fit: cover; object-position: 50% 45%; }
+  .couverture div { padding: 16mm 24mm 0; }
+  .couverture h1 { color: #fff; font-size: 42pt; margin: 0 0 7mm; font-weight: 700; }
+  .couverture p { font-size: 16pt; color: #E1ECE8; margin-bottom: 9mm; }
+  .couverture .marque { font-size: 12.5pt; color: var(--jaune); font-weight: 700; margin: 0; }
+  /* exercices */
+  .temps { display: flex; gap: 5mm; margin: 7mm 0; }
+  .temps div { flex: 1; border-top: 1.2mm solid var(--jaune); padding-top: 3mm; }
+  .temps b { display: block; font-family: "Vollkorn", serif; font-size: 30pt; line-height: 1.1; color: var(--nuit); }
+  .souffle { display: block; width: 100%; margin: 4mm 0 6mm; }
+  .sommaire { list-style: none; padding: 0; margin: 0; font-size: 14pt; }
+  .sommaire li { display: flex; justify-content: space-between; gap: 6mm; border-bottom: .3mm solid var(--trait); padding: 2.1mm 0; margin: 0; }
+  .sommaire span:last-child { color: var(--vert); font-weight: 700; }
+  .coche { list-style: none; padding-left: 9mm; }
+  .coche li { position: relative; margin-bottom: 4mm; }
+  .coche li::before { content: ""; position: absolute; left: -9mm; top: 1.2mm; width: 4.6mm; height: 4.6mm; border: .5mm solid var(--vert); border-radius: .8mm; }
+  .lignes div { border-bottom: .3mm solid #9DB8AD; height: 11mm; }
+  .memo { width: 100%; border-collapse: collapse; }
+  .memo td { border-bottom: .3mm solid #426257; padding: 4.6mm 0; vertical-align: top; }
+  .memo td:first-child { width: 56mm; padding-right: 6mm; color: var(--jaune); font-weight: 700; }
+  .mois { display: grid; grid-template-columns: repeat(5, 1fr); border-top: .3mm solid #9DB8AD; border-left: .3mm solid #9DB8AD; margin-top: 6mm; }
+  .mois div { border-right: .3mm solid #9DB8AD; border-bottom: .3mm solid #9DB8AD; height: 34mm; padding: 1.8mm 2mm; font-size: 11.3pt; line-height: 1.25; }
+  .mois b { display: block; font-family: "Vollkorn", serif; font-size: 15pt; line-height: 1.2; color: var(--vert); }
+  .bouton { display: inline-block; background: var(--jaune); color: var(--nuit) !important; font-weight: 700; text-decoration: none; padding: 4mm 8mm; border-radius: 1.5mm; margin-top: 3mm; }
+</style>
+</head>
+<body>
+
+<section class="page couverture">
+  <img src="images/chambre.jpg" alt="Une chambre le soir, éclairée par une lampe">
+  <div>
+    <h1>Quand le cerveau refuse de dormir</h1>
+    <p>Le protocole du soir pour calmer les ruminations et laisser le sommeil venir, avec un calendrier de 30 jours.</p>
+    <p class="marque">Clarté Mentale, guide gratuit</p>
+  </div>
+</section>
+
+<section class="page">
+  <h2>Pourquoi ce guide existe</h2>
+  <p>Apprendre à calmer son stress et à mieux dormir ne devrait pas être compliqué, ni coûter cher, ni te faire sentir en échec si ça ne marche pas du premier coup.</p>
+  <p>J'ai voulu un vrai point de départ : quelques exercices concrets, expliqués simplement, que tu peux essayer dès ce soir. Si un seul t'aide à passer une meilleure nuit, j'aurai atteint mon objectif.</p>
+  <p>Prends ce qui te fait du bien, laisse le reste, et sois patient(e) avec toi-même.</p>
+  <p>Yacine, Clarté Mentale</p>
+  <h3>Il est fait pour toi si…</h3>
+  <ul>
+    <li>tu es fatigué(e), mais ton cerveau ne s'arrête pas ;</li>
+    <li>tu rumines au moment de te coucher ;</li>
+    <li>tu te mets la pression pour dormir ;</li>
+    <li>tu veux une solution douce, sans lutter contre le sommeil.</li>
+  </ul>
+  <p>Tu n'as besoin d'aucun matériel, d'aucune application et d'aucune expérience de la méditation. Juste toi, ton lit et quelques minutes.</p>
+  <div class="encart"><p class="petit">Je ne suis pas professionnel de santé. Ce guide est un outil de bien-être, il ne remplace pas un avis médical. Page {limites}, tu trouveras quand en parler à un médecin.</p></div>
+</section>
+
+<section class="page">
+  <h2>Ce que tu vas trouver ici</h2>
+  <ul class="sommaire">{sommaire}</ul>
+  <div class="encart jaune" style="margin-top:7mm"><p><b>Tu lis ce guide au lit ?</b> Va directement page {respiration}. L'exercice prend 2 minutes, le reste attendra demain.</p></div>
+</section>
+
+<section class="page" data-titre="Ce n'est pas un échec" data-cle="echec">
+  <img class="photo" src="images/matin.jpg" alt="Une personne encore couchée, de dos, sous une couette blanche" style="object-position:50% 70%">
+  <h2>Si ton cerveau refuse de dormir, ce n'est pas un échec</h2>
+  <p>Ton système nerveux n'a pas encore reçu le signal qu'il peut se relâcher en sécurité. Ça n'a rien à voir avec un manque de volonté, et tu n'aurais pas dû « régler ça » depuis longtemps.</p>
+  <p>Ici, personne ne te demande de te forcer à dormir. On aide d'abord ton corps à sortir du mode alerte. Le sommeil vient généralement après, de lui-même.</p>
+  <p class="retenir">Tu n'es pas cassé(e). Ton corps essaie de te protéger.</p>
+</section>
+
+<section class="page" data-titre="Le mode alerte, et pourquoi il empire le soir" data-cle="alerte">
+  <h2>Le stress active le mode alerte</h2>
+  <p>Le soir est un moment délicat. Le corps est fatigué, le mental ralentit mal et la vigilance reste élevée. Les pensées de la journée remontent justement quand tout devrait se calmer.</p>
+  <p>Vouloir dormir à tout prix complique encore les choses : plus tu surveilles ton sommeil, plus ton corps reste en alerte.</p>
+  <h3>Calmer d'abord, dormir ensuite</h3>
+  <p>Le calme vient avant le sommeil. Ton corps a besoin de se sentir en sécurité pour lâcher prise : c'est biologique, la discipline n'y change rien. C'est pour ça qu'aucune page de ce guide ne te dit « essaie de dormir ».</p>
+  <h3>Ton système nerveux a un bouton pause</h3>
+  <p>Quand tu restes en alerte, c'est le système nerveux sympathique qui domine : le cœur bat plus vite, la respiration est courte, les muscles se contractent. Très utile face à un danger, beaucoup moins à 23 h dans ton lit.</p>
+  <p>Respirer lentement, relâcher tes muscles et prendre un peu de distance avec tes pensées envoient le signal inverse, celui du système parasympathique. Le cœur ralentit, les tensions diminuent, l'esprit a moins besoin de surveiller.</p>
+  <p class="retenir">Plus tu es fatigué(e), plus l'exercice doit être simple.</p>
+</section>
+
+<section class="page" data-titre="Exercice 1 : la respiration express (2 minutes)" data-cle="respiration">
+  <h2>Exercice 1. La respiration express</h2>
+  <p>Deux minutes, allongé(e) ou assis(e). Respire par le nez si c'est confortable, sans forcer.</p>
+  <div class="temps">
+    <div><b>4 s</b>Inspire doucement</div>
+    <div><b>6 s</b>Expire, plus longtemps</div>
+    <div><b>6 à 10</b>cycles, à ton rythme</div>
+  </div>
+  <svg class="souffle" viewBox="0 0 620 150" role="img" aria-label="Courbe de la respiration : elle monte pendant 4 secondes et redescend pendant 6 secondes">
+    <path d="M10 130 C60 130 74 22 134 22 C214 22 234 130 310 130 C360 130 374 22 434 22 C514 22 534 130 610 130" fill="none" stroke="#23664B" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="134" cy="22" r="8" fill="#FFD166" stroke="#1D362D" stroke-width="2"/><circle cx="434" cy="22" r="8" fill="#FFD166" stroke="#1D362D" stroke-width="2"/>
+    <g font-family="Atkinson" font-size="15" fill="#2B4238"><text x="0" y="72">Inspire</text><text x="246" y="72">Expire</text></g>
+  </svg>
+  <p>Tu n'as rien à réussir. L'effet attendu, c'est un ralentissement de ton rythme, parfois léger, parfois plus net.</p>
+  <div class="encart"><p><b>Compter te demande trop d'attention ?</b> Accompagne ta respiration avec la main : elle monte quand tu inspires, elle redescend quand tu expires.</p></div>
+  <p>Si la tête te tourne, reprends ta respiration normale.</p>
+  <p>Tu préfères être guidé(e) par un son ? Les audios sont gratuits : <a href="https://www.contactapaisement-mental.fr/respiration-guidee/">contactapaisement-mental.fr/respiration-guidee</a></p>
+</section>
+
+<section class="page" data-titre="Exercice 2 : le relâchement du corps (90 secondes)" data-cle="relachement">
+  <h2>Exercice 2. Le relâchement du corps</h2>
+  <p>Trois zones, 30 secondes chacune. Ferme les yeux pour mieux sentir la différence.</p>
+  <h3>La mâchoire</h3>
+  <p>Desserre les dents et laisse ta langue se poser.</p>
+  <h3>Les épaules</h3>
+  <p>Laisse-les descendre loin des oreilles et s'enfoncer dans le matelas.</p>
+  <h3>Le ventre</h3>
+  <p>Arrête de le rentrer. Laisse-le bouger avec ta respiration.</p>
+  <p class="retenir">N'essaie pas de te détendre. Laisse simplement les tensions retomber.</p>
+  <p>Ta respiration va souvent ralentir toute seule pendant l'exercice. Si une zone reste serrée, passe à la suivante.</p>
+</section>
+
+<section class="page" data-titre="Exercice 3 : sortir des pensées en boucle" data-cle="pensees">
+  <h2>Exercice 3. Sortir des pensées en boucle</h2>
+  <ol>
+    <li>Une pensée arrive. Dis-toi : « j'y penserai demain ».</li>
+    <li>Ramène ton attention dans ton corps : le poids de ta tête sur l'oreiller, l'air qui passe dans ton nez.</li>
+    <li>Elle revient ? Recommence, sans t'énerver et sans chercher à la chasser.</li>
+  </ol>
+  <p>Les pensées peuvent rester là. Ce n'est pas un problème.</p>
+  <div class="encart"><p><b>Une image qui aide :</b> pose chaque pensée sur un nuage qui s'éloigne, sans le retenir ni le pousser.</p></div>
+  <div id="liste"></div>
+  <h2 style="margin-top:9mm">Exercice 4. Vider sa tête sur papier</h2>
+  <p>Une partie des pensées du soir sont des tâches que ton cerveau a peur d'oublier. Les écrire suffit souvent à le rassurer.</p>
+  <ol>
+    <li>Prends une feuille ou un carnet, pas ton téléphone.</li>
+    <li>Note tout ce qui te passe par la tête : tâches, idées, choses à ne pas oublier.</li>
+    <li>Referme le carnet. C'est écrit, tu n'as plus à t'en souvenir.</li>
+  </ol>
+  <p>Fais-le 15 à 20 minutes avant de te coucher, plutôt qu'une fois allongé(e).</p>
+</section>
+
+<section class="page" data-titre="3 erreurs qui gâchent tes soirs" data-cle="erreurs">
+  <h2>3 erreurs qui gâchent tes soirs, même avec de bons exercices</h2>
+  <h3>Vouloir dormir tout de suite</h3>
+  <p>Plus tu te mets la pression pour t'endormir vite, plus ton système nerveux reste en alerte.</p>
+  <h3>Garder le téléphone à portée de main</h3>
+  <p>La lumière de l'écran et les notifications relancent ta vigilance au moment où ton corps a besoin de la relâcher. Même en mode silencieux.</p>
+  <h3>Lutter contre tes pensées</h3>
+  <p>Essayer de « faire le vide » demande un effort, et cet effort garde le mental actif. Laisse passer les pensées, sans les combattre.</p>
+  <p class="retenir">Tu ne manques pas de discipline. Il te manquait une méthode.</p>
+</section>
+
+<section class="page" data-titre="Ton petit rituel du soir (5 à 10 minutes)" data-cle="rituel">
+  <img class="photo" src="images/soir.jpg" alt="Une lampe de chevet allumée à côté d'un lit" style="object-position:50% 75%">
+  <h2>Ton petit rituel du soir</h2>
+  <p>Cinq à dix minutes, dans cet ordre ou dans le tien.</p>
+  <ul class="coche">
+    <li>Lumière basse, 20 minutes avant de te coucher</li>
+    <li>Téléphone posé, hors de portée du lit</li>
+    <li>Posture calme : allongé(e), bras relâchés</li>
+    <li>Respiration 4-6 (page {respiration})</li>
+    <li>Relâchement : mâchoire, épaules, ventre (page {relachement})</li>
+  </ul>
+  <p>Reviens-y chaque soir pendant 7 jours, sans te juger. Tu as sauté un soir ? Reprends le lendemain.</p>
+</section>
+
+<section class="page" data-titre="Ton mini-journal" data-cle="journal">
+  <h2>Ton mini-journal du soir</h2>
+  <p>Il est facultatif. Une phrase suffit, certains soirs seulement. Il t'aide à remarquer ce qui change, même doucement, et à mieux connaître ce dont tu as besoin.</p>
+  <h3>Avant l'exercice, mon corps ressentait…</h3>
+  <div class="lignes"><div></div><div></div><div></div></div>
+  <h3>Après l'exercice, j'ai remarqué…</h3>
+  <div class="lignes"><div></div><div></div><div></div></div>
+  <h3>Ce soir, j'ai surtout besoin de…</h3>
+  <div class="lignes"><div></div><div></div><div></div></div>
+</section>
+
+<section class="page" data-titre="Réveillé(e) à 3 h : quoi faire" data-cle="reveil">
+  <h2>Réveillé(e) en pleine nuit ?</h2>
+  <p>Se réveiller avec des pensées qui s'enchaînent est fréquent en période de stress. Voici quoi faire, dans l'ordre.</p>
+  <ol>
+    <li><b>Ne regarde pas l'heure.</b> Ça augmente la pression.</li>
+    <li><b>Ne prends pas ton téléphone.</b></li>
+    <li><b>Refais la respiration 4-6</b> (page {respiration}), yeux fermés.</li>
+    <li><b>Les pensées reviennent ?</b> « J'y penserai demain » (page {pensees}).</li>
+    <li><b>Toujours bien réveillé(e) après un long moment,</b> une vingtaine de minutes à peu près ? Lève-toi, reste au calme dans la pénombre, puis recouche-toi quand le sommeil revient.</li>
+  </ol>
+  <p class="retenir">Un réveil nocturne n'est pas une nuit ratée. C'est un moment à traverser calmement.</p>
+  <h3>Et si le sommeil ne vient pas ?</h3>
+  <p>Respirer doucement, relâcher tes muscles et laisser passer tes pensées, c'est déjà du repos. Tu peux arrêter de compter les heures et laisser le reste venir.</p>
+</section>
+
+<section class="page" data-titre="Une chambre qui aide à dormir" data-cle="chambre">
+  <h2>Une chambre qui aide à dormir</h2>
+  <p>Les exercices aident ton système nerveux à se calmer. Ta chambre peut faciliter les choses, ou les compliquer.</p>
+  <ul>
+    <li>Une température autour de 18-19 °C</li>
+    <li>Le plus d'obscurité possible : rideaux occultants ou masque de nuit</li>
+    <li>Le téléphone hors de la chambre, ou en mode avion loin du lit</li>
+    <li>Un bruit de fond stable si tu en as besoin : ventilateur, bruit blanc</li>
+    <li>Un écran en moins pendant la dernière heure avant le coucher</li>
+  </ul>
+  <p>Ne change pas tout d'un coup. Une seule amélioration cette semaine suffit pour commencer.</p>
+  <h3>Cette semaine, je change…</h3>
+  <div class="lignes"><div></div><div></div></div>
+</section>
+
+<section class="page" data-titre="Les limites de ce guide, et quand consulter" data-cle="limites">
+  <h2>Les limites de ce guide</h2>
+  <p>Ces exercices sont volontairement simples. Ils aident à relâcher la pression et à rendre le soir plus calme. Pour beaucoup de personnes, c'est déjà un soulagement.</p>
+  <h3>Le calme peut être instable au début</h3>
+  <p>Si ton stress est ancien ou si la fatigue s'est accumulée, le calme peut revenir certains soirs puis repartir les soirs plus difficiles. Ce n'est pas un échec, il faut du temps.</p>
+  <h3>Ce que ce guide ne fait pas</h3>
+  <p>Il n'explore pas en profondeur les mécanismes du stress, il ne t'accompagne pas dans la durée et il ne s'adapte pas aux situations plus complexes. C'est une première étape.</p>
+  <div class="encart jaune">
+    <h3 style="margin-top:0">Parles-en à un médecin si…</h3>
+    <ul>
+      <li>tes nuits sont difficiles au moins 3 fois par semaine depuis plus de 3 mois ;</li>
+      <li>on t'a entendu ronfler fort avec des pauses de respiration ;</li>
+      <li>la fatigue te met en danger, au volant par exemple ;</li>
+      <li>ton moral est durablement bas.</li>
+    </ul>
+    <p>Si tu as des idées suicidaires, appelle le <b>3114</b> : gratuit, 24 h/24 et 7 j/7, en France.</p>
+  </div>
+</section>
+
+<section class="page" data-titre="Tes questions, mes réponses" data-cle="questions">
+  <h2>Tes questions, mes réponses</h2>
+  <h3>Combien de temps avant de sentir une différence ?</h3>
+  <p>Certaines personnes sentent un changement dès le premier soir, d'autres après quelques jours de pratique régulière. Chacun a son rythme.</p>
+  <h3>Et si je m'endors avant la fin d'un exercice ?</h3>
+  <p>C'est le but. Tu peux t'arrêter là.</p>
+  <h3>Dois-je faire tous les exercices chaque soir ?</h3>
+  <p>Non, un seul suffit. Choisis celui qui te parle le plus, selon comment tu te sens ce soir-là.</p>
+  <h3>Est-ce que ce guide remplace un suivi médical ?</h3>
+  <p>Non. Si tes troubles du sommeil sont sévères ou durent depuis longtemps, parles-en à un professionnel de santé (page {limites}).</p>
+</section>
+
+<section class="page sombre" data-titre="La carte mémo à garder près du lit" data-cle="memo">
+  <h2>Ta carte mémo</h2>
+  <p>Imprime cette page ou prends-la en photo, et garde-la près du lit.</p>
+  <table class="memo">
+    <tr><td>Respiration express</td><td>Inspire 4 s, expire 6 s, 6 à 10 cycles.</td></tr>
+    <tr><td>Relâchement du corps</td><td>Mâchoire, épaules, ventre. 30 secondes chacun.</td></tr>
+    <tr><td>Pensées en boucle</td><td>« J'y penserai demain », puis retour au corps.</td></tr>
+    <tr><td>Tête trop pleine</td><td>Écris tout sur papier, referme le carnet.</td></tr>
+    <tr><td>Réveil nocturne</td><td>Pas d'heure, pas de téléphone, respiration, retour au calme.</td></tr>
+    <tr><td>Rituel complet</td><td>Lumière basse, téléphone posé, posture calme, respiration, relâchement.</td></tr>
+  </table>
+</section>
+
+<section class="page" data-titre="Bonus : le calendrier de 30 jours" data-cle="calendrier">
+  <h2 style="margin-bottom:3mm">Ton calendrier de 30 jours</h2>
+  <p>Une petite action par jour, à ton rythme. Barre les cases faites et saute celles qui ne te vont pas.</p>
+  <div class="mois">{mois}</div>
+</section>
+
+<section class="page sombre" data-titre="Si tu veux aller plus loin" data-cle="suite">
+  <h2>Si tu veux aller plus loin</h2>
+  <p>Ce guide t'aide à calmer un soir. Rendre ce calme plus stable demande de la continuité, et c'est l'objet du programme complet, qui porte le même nom : « Quand le cerveau refuse de dormir ».</p>
+  <ul>
+    <li>6 modules, près de 30 leçons courtes et sans jargon</li>
+    <li>Un parcours de 28 soirs, avec une seule action par soir</li>
+    <li>Des audios guidés à écouter au lit, dont un très court pour les soirs de forte pression</li>
+    <li>Des fiches à imprimer</li>
+    <li>Un accès à vie, sur téléphone, tablette ou ordinateur</li>
+    <li>Une garantie de 7 jours, sans justification</li>
+  </ul>
+  <p><a class="bouton" href="{vente}">Voir le programme</a></p>
+  <p style="margin-top:8mm">Ce guide te suffit ? Garde-le, il est à toi. D'autres conseils gratuits t'attendent sur <a href="https://www.contactapaisement-mental.fr/">contactapaisement-mental.fr</a>.</p>
+  <p class="retenir">Tu n'as pas besoin d'aller mieux pour commencer. Commence doucement, ce soir.</p>
+</section>
+</body>
+</html>

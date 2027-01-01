@@ -4,43 +4,44 @@
 <meta charset="utf-8">
 <title>Le plan anti-cortisol en 7 jours — Clarté Mentale</title>
 <style>
+  @font-face { font-family: "Vollkorn"; font-weight: 400 900; src: url("../site/contenu/polices/vollkorn.woff2") format("woff2"); }
+  @font-face { font-family: "Atkinson"; font-weight: 200 800; src: url("../site/contenu/polices/atkinson-hyperlegible-next.woff2") format("woff2"); }
   @page { size: A4; margin: 0; }
-  :root { --nuit:#121a34; --or:#e8be6e; --creme:#f7f2ec; --encre:#22263a; --doux:#6b6f80; --vert:#4f7d6b; }
+  :root { --nuit:#1D362D; --or:#FFD166; --creme:#FFFFFF; --encre:#2B4238; --doux:#4A6459; --vert:#23664B; }
   * { box-sizing: border-box; }
-  body { margin:0; font-family: "DejaVu Sans", "Liberation Sans", sans-serif; color: var(--encre); font-size: 11.5pt; line-height: 1.5; }
+  body { margin:0; font-family: "Atkinson", "DejaVu Sans", sans-serif; color: var(--encre); font-size: 13.2pt; line-height: 1.48; }
   .page { width: 210mm; height: 297mm; padding: 20mm 20mm 18mm; position: relative; page-break-after: always; background: var(--creme); overflow: hidden; }
   .page:last-child { page-break-after: auto; }
   .pied { position: absolute; bottom: 9mm; left: 20mm; right: 20mm; font-size: 8.5pt; color: var(--doux); display: flex; justify-content: space-between; }
-  h1, h2, h3 { font-family: "DejaVu Serif", serif; color: var(--nuit); line-height: 1.2; }
-  h2 { font-size: 20pt; margin: 0 0 4mm; }
-  h3 { font-size: 13pt; margin: 6mm 0 2mm; }
+  h1, h2, h3 { font-family: "Vollkorn", "DejaVu Serif", serif; color: var(--nuit); line-height: 1.2; }
+  h2 { font-size: 24pt; margin: 0 0 4mm; }
+  h3 { font-size: 16pt; margin: 6mm 0 2mm; }
   p { margin: 0 0 3mm; }
-  .etiquette { display: inline-block; background: var(--nuit); color: var(--or); font-weight: bold; font-size: 9pt; letter-spacing: .08em; padding: 1.5mm 4mm; border-radius: 20mm; margin-bottom: 5mm; }
-  .encart { background: #fff; border-radius: 4mm; padding: 5mm 6mm; margin: 4mm 0; box-shadow: 0 1mm 2mm rgba(0,0,0,.06); }
-  .encart.or { border-left: 2mm solid var(--or); }
-  .encart.vert { border-left: 2mm solid var(--vert); }
+  .etiquette { color: var(--vert); font-weight: bold; font-size: 12pt; margin-bottom: 2mm; }
+  .encart { background: #F0F8F5; border-radius: 1.5mm; padding: 5mm 6mm; margin: 4mm 0; }
+  .encart.or { background: #FFF3D1; }
   ul { margin: 0 0 3mm; padding-left: 6mm; }
   li { margin-bottom: 1.5mm; }
   .coche li { list-style: none; position: relative; }
   .coche li::before { content: ""; position: absolute; left: -6mm; top: 1.2mm; width: 3.2mm; height: 3.2mm; border: .5mm solid var(--nuit); border-radius: .8mm; }
-  .petit { font-size: 9.5pt; color: var(--doux); }
+  .petit { font-size: 11pt; color: var(--doux); }
   /* couverture */
   .couverture { background: var(--nuit); color: #fff; display: flex; flex-direction: column; justify-content: center; padding: 25mm; }
   .couverture h1 { color: #fff; font-size: 34pt; margin: 0 0 6mm; }
-  .couverture .sous { font-size: 15pt; color: #dfe3f0; margin-bottom: 14mm; }
+  .couverture .sous { font-size: 15pt; color: #E1ECE8; margin-bottom: 14mm; }
   .lune { width: 34mm; height: 34mm; border-radius: 50%; box-shadow: -7mm 4mm 0 0 var(--or); margin: 0 0 14mm 8mm; }
-  .couverture .marque { position: absolute; bottom: 20mm; left: 25mm; color: var(--or); font-weight: bold; letter-spacing: .05em; }
-  .couverture .points { color: #dfe3f0; font-size: 12pt; }
+  .couverture .marque { position: absolute; bottom: 20mm; left: 25mm; color: var(--or); font-weight: bold; }
+  .couverture .points { color: #E1ECE8; font-size: 12pt; }
   .couverture .points div { margin-bottom: 2.5mm; }
   /* jours */
   .jour { display: flex; align-items: center; gap: 5mm; margin-bottom: 5mm; }
-  .num { width: 18mm; height: 18mm; border-radius: 50%; background: var(--nuit); color: var(--or); font-family: "DejaVu Serif", serif; font-size: 20pt; font-weight: bold; display: flex; align-items: center; justify-content: center; flex: none; }
+  .num { width: 18mm; height: 18mm; border-radius: 50%; background: var(--nuit); color: var(--or); font-family: "Vollkorn", "DejaVu Serif", serif; font-size: 20pt; font-weight: bold; display: flex; align-items: center; justify-content: center; flex: none; }
   .jour h2 { margin: 0; }
-  .jour .theme { color: var(--doux); font-size: 10pt; text-transform: uppercase; letter-spacing: .08em; }
-  .defi { background: var(--nuit); color: #fff; border-radius: 4mm; padding: 5mm 6mm; margin-top: 5mm; }
+  .jour .theme { color: var(--doux); font-size: 11pt; }
+  .defi { background: var(--nuit); color: #fff; border-radius: 1.5mm; padding: 5mm 6mm; margin-top: 5mm; }
   .defi b { color: var(--or); }
   table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 3mm; overflow: hidden; font-size: 10pt; }
-  th, td { border: .3mm solid #e4ddd2; padding: 2.4mm 2mm; text-align: center; }
+  th, td { border: .3mm solid #D8E6E1; padding: 2.4mm 2mm; text-align: center; }
   th { background: var(--nuit); color: #fff; font-weight: normal; }
   td:first-child, th:first-child { text-align: left; }
 </style>
@@ -57,12 +58,12 @@
     <div>☾ Sans matériel, sans régime</div>
     <div>☾ Un tableau de suivi à cocher</div>
   </div>
-  <div class="marque">CLARTÉ MENTALE · Stress &amp; Énergie</div>
+  <div class="marque">Clarté Mentale</div>
 </section>
 
 <!-- 2. Le cortisol en 1 minute -->
 <section class="page">
-  <span class="etiquette">AVANT DE COMMENCER</span>
+  <span class="etiquette">Avant de commencer</span>
   <h2>Le cortisol en une minute</h2>
   <p>Le cortisol est une hormone produite par les glandes surrénales. Il n'est pas ton ennemi : c'est lui qui t'aide à te lever le matin, à te concentrer et à réagir face à un imprévu.</p>
   <p>Son secret, c'est son <b>rythme</b> : il monte au réveil pour lancer la journée, puis redescend doucement jusqu'au soir pour laisser la place au sommeil.</p>
@@ -107,10 +108,10 @@
   <p>Quand l'expiration est plus longue que l'inspiration, le système nerveux reçoit un signal de calme. C'est la façon la plus rapide d'agir sur le mode alerte, partout et sans que personne ne le voie.</p>
   <h3>Deux exercices au choix</h3>
   <div class="encart">
-    <b>Le soupir (1 minute)</b> — Inspire par le nez, puis prends une deuxième petite inspiration par-dessus, et souffle très lentement par la bouche. Recommence 3 fois. Idéal quand la pression monte d'un coup.
+    <b>Le soupir (1 minute).</b> Inspire par le nez, puis prends une deuxième petite inspiration par-dessus, et souffle très lentement par la bouche. Recommence 3 fois. Idéal quand la pression monte d'un coup.
   </div>
   <div class="encart">
-    <b>La respiration 5-5 (5 minutes)</b> — Inspire 5 secondes, expire 5 secondes, pendant 5 minutes. Pour aller plus loin, allonge l'expiration à 6 ou 7 secondes.
+    <b>La respiration 5-5 (5 minutes).</b> Inspire 5 secondes, expire 5 secondes, pendant 5 minutes. Pour aller plus loin, allonge l'expiration à 6 ou 7 secondes.
   </div>
   <h3>Trois moments repères</h3>
   <ul><li>Au réveil, avant de regarder ton téléphone.</li><li>Avant le déjeuner.</li><li>En fin d'après-midi, au moment où la fatigue et la tension s'accumulent.</li></ul>
@@ -170,9 +171,9 @@
   <div class="jour"><div class="num">6</div><div><div class="theme">Le soir</div><h2>La vraie coupure du soir</h2></div></div>
   <p>Le soir, le cortisol doit redescendre. Mails tardifs, écrans lumineux et soucis de la journée qui tournent en boucle le maintiennent en alerte, et le sommeil en paie le prix.</p>
   <h3>Le rituel en 3 temps</h3>
-  <div class="encart"><b>1. Le sas (5 min)</b> — En rentrant, avant de faire quoi que ce soit : change de vêtements, lave-toi les mains et le visage, souffle 3 fois longuement. La journée de travail reste à la porte.</div>
-  <div class="encart"><b>2. La liste du lendemain (3 min)</b> — Écris les 3 choses à faire demain et ce qui te préoccupe. Ce qui est écrit n'a plus besoin de tourner dans ta tête.</div>
-  <div class="encart"><b>3. Lumière basse, écrans loin (1 h avant le coucher)</b> — Lampes douces, plus de mails ni de réseaux. Lecture, étirements, douche tiède, musique calme.</div>
+  <div class="encart"><b>1. Le sas (5 min).</b> En rentrant, avant de faire quoi que ce soit : change de vêtements, lave-toi les mains et le visage, souffle 3 fois longuement. La journée de travail reste à la porte.</div>
+  <div class="encart"><b>2. La liste du lendemain (3 min).</b> Écris les 3 choses à faire demain et ce qui te préoccupe. Ce qui est écrit n'a plus besoin de tourner dans ta tête.</div>
+  <div class="encart"><b>3. Lumière basse, écrans loin (1 h avant le coucher).</b> Lampes douces, plus de mails ni de réseaux. Lecture, étirements, douche tiède, musique calme.</div>
   <div class="defi"><b>Défi du jour :</b> pose ton téléphone dans une autre pièce 1 h avant de dormir.</div>
   <div class="pied"><span>Le plan anti-cortisol en 7 jours</span><span>8</span></div>
 </section>
@@ -194,7 +195,7 @@
 
 <!-- 10. Suivi -->
 <section class="page">
-  <span class="etiquette">TON SUIVI</span>
+  <span class="etiquette">Ton suivi</span>
   <h2>Ton tableau des 7 jours</h2>
   <p>Coche chaque geste fait. Les gestes s'additionnent au fil des jours.</p>
   <table>
@@ -214,7 +215,7 @@
   <h3>Questions fréquentes</h3>
   <p><b>Au bout de combien de temps je sentirai une différence ?</b> Souvent sur le sommeil et la tension du soir en une à deux semaines ; l'énergie du matin met parfois plus longtemps.</p>
   <p><b>Et les compléments (magnésium, ashwagandha…) ?</b> Ils ne remplacent pas ces gestes et ne conviennent pas à tout le monde : demande l'avis d'un médecin ou d'un pharmacien avant d'en prendre.</p>
-  <div class="pied"><span>Clarté Mentale · Stress &amp; Énergie — retrouve d'autres gestes sur Pinterest : @clartementale</span><span>10</span></div>
+  <div class="pied"><span>Clarté Mentale, d'autres gestes sur contactapaisement-mental.fr</span><span>10</span></div>
 </section>
 
 </body>
