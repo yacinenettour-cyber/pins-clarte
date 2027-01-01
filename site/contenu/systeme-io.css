@@ -1,0 +1,62 @@
+/* Couleurs et polices des pages systeme.io (inscription au guide, vente, paiement, remerciements, CGV, leçons).
+   Chargée par une ligne dans « Paramètres de la page > Modifier le code d'en-tête » de chaque page :
+   <link rel=stylesheet href=https://www.contactapaisement-mental.fr/systeme-io.css>
+   Changer une couleur ici la change partout. Les identifiants (#section-…) sont ceux de l'éditeur systeme.io. */
+@font-face { font-family: "Vollkorn"; src: url("/polices/vollkorn.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "Atkinson Hyperlegible Next"; src: url("/polices/atkinson-hyperlegible-next.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+
+:root { --vert: #1D362D; --vert-2: #305044; --jaune: #FFD166; --jaune-vif: #FFC235; --clair: #F4F8F7; --pale: #F0F8F5; --texte: #2B4238; --lien: #23664B; --trait: #D8E6E1; }
+
+/* Par défaut : fond blanc, texte vert foncé */
+body { background: #FFFFFF; }
+section[id^="section-"] { background: #FFFFFF !important; }
+#section-9b7a0931, #section-2b0223f3 { background: var(--pale) !important; }
+[id^="headline-"], [id^="headline-"] * { color: var(--vert) !important; font-family: "Vollkorn", Georgia, serif !important; }
+[id^="headline-"] h1, [id^="headline-"] h2 { text-wrap: balance; font-weight: 700 !important; }
+[id^="text-"], [id^="text-"] :not(i), [id^="bulletlist-"], [id^="bulletlist-"] :not(i) { color: var(--texte) !important; font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif !important; }
+[id^="text-"] p + p { margin-top: .7em; }
+[id^="text-"] a, [id^="text-"] a * { color: var(--lien) !important; text-decoration: underline; }
+[id^="bulletlist-"] li > i, [id^="bulletlist-"] li > span:first-child i { color: var(--lien) !important; }
+label, input, select, textarea, [id^="offerprice-"], [id^="offerprice-"] * { color: var(--texte) !important; font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif !important; }
+input[type="radio"], input[type="checkbox"] { accent-color: var(--lien); }
+input:focus-visible, select:focus-visible, a:focus-visible, button:focus-visible { outline: 3px solid var(--lien) !important; outline-offset: 2px; }
+
+/* Cartes et questions : un trait fin, pas de bloc gris ni d'ombre */
+section [id^="row-"] { background-color: transparent !important; box-shadow: none !important; }
+#section-cc3ead6c [id^="row-"] [id^="row-"] [id^="row-"], #row-6cf9bf52, #row-f21c9f89, #row-ad468cc8, #row-3d0948bd, #row-6f85432c, #row-b3232d08, #row-e86663a2, #row-007b35fe { border: 0 !important; border-top: 2px solid var(--vert) !important; border-radius: 0 !important; }
+[id^="faq-"] > div { background: transparent !important; border-radius: 0 !important; border-top: 1px solid var(--trait) !important; }
+[id^="faq-"] > div > div, [id^="faq-"] > div > div > i { color: var(--vert) !important; }
+[id^="faq-"] > div > div { font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif !important; }
+
+/* Boutons : jaune, texte vert */
+[id^="button-"], [id^="paymentbutton-"], button[id^="paymentbutton-"] { background: var(--jaune) !important; border-color: transparent !important; border-radius: 4px !important; }
+[id^="button-"]:hover, [id^="paymentbutton-"]:hover { background: var(--jaune-vif) !important; }
+[id^="button-"], [id^="button-"] *, [id^="paymentbutton-"], [id^="paymentbutton-"] * { color: var(--vert) !important; font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif !important; }
+[id^="button-"] > div, [id^="paymentbutton-"] > div { font-weight: 700; }
+
+/* Bandes vert forêt : tête de page, appel final, pied de page */
+#section-1dbeab93, #section-5a14e451, #section-ef2086b4, #section-e742cc2c, #section-79719ac8, #section-5b0972a6, #section-dca256cb,
+#section-327bbbbf, #section-2b9c3bae, #section-6199e911, #section-3d5dc9f6, #section-38d27e02 { background: var(--vert) !important; }
+:is(#section-1dbeab93, #section-5a14e451, #section-ef2086b4, #section-e742cc2c, #section-79719ac8, #section-5b0972a6, #section-dca256cb,
+#section-327bbbbf, #section-2b9c3bae, #section-6199e911, #section-3d5dc9f6, #section-38d27e02) :is([id^="headline-"], [id^="headline-"] *, [id^="text-"], [id^="text-"] :not(i, a, a *), [id^="bulletlist-"], [id^="bulletlist-"] :not(i, a, a *), [id^="menu-"], [id^="menu-"] *) { color: var(--clair) !important; }
+:is(#section-1dbeab93, #section-5a14e451, #section-ef2086b4, #section-e742cc2c, #section-79719ac8, #section-5b0972a6, #section-dca256cb,
+#section-327bbbbf, #section-2b9c3bae, #section-6199e911, #section-3d5dc9f6, #section-38d27e02) :is([id^="bulletlist-"] li i, [id^="text-"] a, [id^="text-"] a *) { color: var(--jaune) !important; }
+
+/* Récapitulatif de commande (Produit, Prix) sur la page de remerciement */
+#section-327bbbbf div:not(a *) { color: var(--clair) !important; }
+
+/* Liens vers les CGV : discrets, pour que le bouton d'achat reste le seul jaune */
+a[id^="button-"][href*="0f1d6dac"] { background: transparent !important; border: 1px solid currentColor !important; }
+#section-2b0223f3 a[id^="button-"][href*="0f1d6dac"], #section-2b0223f3 a[id^="button-"][href*="0f1d6dac"] * { color: var(--vert) !important; }
+:is(#section-ef2086b4, #section-79719ac8) a[id^="button-"], :is(#section-ef2086b4, #section-79719ac8) a[id^="button-"] * { color: var(--clair) !important; }
+
+/* « C'est pour toi » et « Ce n'est pas pour toi » commencent à la même hauteur */
+#section-45b71caa [id^="row-"] > div { align-self: flex-start; }
+
+/* Vraies photos du site à la place des images générées */
+#image-f3f545c6 { content: url("/img/accueil/chevet.webp"); border-radius: 0 !important; }
+#image-8f9e033b { content: url("/img/accueil/chambre.webp"); border-radius: 0 !important; max-height: 420px; object-fit: cover; }
+
+/* Inscription au guide : toute la page est verte */
+body:has(#section-38d27e02), body:has(#section-38d27e02) #app, body:has(#section-38d27e02) #app > div { background: var(--vert) !important; }
+#section-38d27e02 [id^="text-"] { line-height: 1.5 !important; margin-block: 8px; }
