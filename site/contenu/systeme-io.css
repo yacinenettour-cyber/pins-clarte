@@ -42,6 +42,9 @@ section [id^="row-"] { background-color: transparent !important; box-shadow: non
 :is(#section-1dbeab93, #section-5a14e451, #section-ef2086b4, #section-e742cc2c, #section-79719ac8, #section-5b0972a6, #section-dca256cb,
 #section-327bbbbf, #section-2b9c3bae, #section-6199e911, #section-3d5dc9f6, #section-38d27e02, #section-779522c1, #section-2647b114, #section-35f29f7a) :is([id^="bulletlist-"] li i, [id^="text-"] a, [id^="text-"] a *) { color: var(--jaune) !important; }
 
+/* Bloc de paiement : libellés sans identifiant (« Carte de crédit », « Particulier ») */
+#section-2b0223f3 :is(span, label, div):not(a *, button *, [id^="headline-"] *) { color: var(--texte) !important; font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif !important; }
+
 /* Récapitulatif de commande (Produit, Prix) sur la page de remerciement */
 #section-327bbbbf div:not(a *) { color: var(--clair) !important; }
 

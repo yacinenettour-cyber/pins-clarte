@@ -1,3 +1,12 @@
+# Couleurs : une seule feuille pour tout systeme.io (01/01/2027, à lire en premier)
+
+L'utilisateur n'aime pas le bleu foncé : tout est en **vert forêt `#1D362D`** et jaune `#FFD166`, comme le site. Les 8 pages (inscription, merci, vente, paiement, merci achat, CGV, plan anti-cortisol et son merci) chargent `site/contenu/systeme-io.css` par une ligne dans « Paramètres > Modifier le code d'en-tête ». **Pour changer une couleur : modifier ce fichier et publier le site**, sans toucher à systeme.io. Les anciennes couleurs restent visibles dans l'éditeur, c'est normal.
+
+- Espace des cours : thème « Forêt », plus `systeme-io.css` et `systeme-io.js` dans « Code personnalisé ». Le script met les couleurs dans le cadre de la leçon et affiche les titres sans émoji ni majuscules (les vrais titres sont inchangés).
+- Une page réenregistrée par l'API change d'identifiants de section : remettre la ligne d'en-tête et ajouter les nouvelles sections sombres à la feuille.
+- Les images générées de la vente, du paiement et du plan sont remplacées à l'affichage par les photos du site.
+- Reste : case à cocher des CGV sur `/689e4290` (élément « Case à cocher » à glisser au-dessus du bouton de paiement ; texte : section 4 de `../pages-legales.md`).
+
 # Pages systeme.io créées par l'API (29/09/2026)
 
 Le forfait gratuit bloque l'ajout de pages dans l'interface, mais l'API l'accepte :

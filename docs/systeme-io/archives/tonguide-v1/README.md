@@ -17,4 +17,4 @@ Ne jamais supprimer ni recréer le champ et le bouton : la règle d'automatisati
 
 Titre H1, sous-titre, champ et bouton d'origine, lien de confidentialité, contenu du guide, mot de Yacine, rappel santé ; titre et description SEO ; polices Vollkorn et Atkinson importées ; texte `#E4E9F5`, liens `#FFD166`. L'image violette reste dans la médiathèque. L'éditeur garde les anciennes versions (bouton « Historique »).
 
-Reste à faire : fond violet et bouton bleu sur téléphone (`mobileBackgroundColor` de la rangée, `mobileBackground` du bouton), image de partage, photo de la chambre, test d'inscription.
+Terminé le 01/01/2027 : version téléphone corrigée, image de partage ajoutée dans l'en-tête, couleurs du site (voir `../../pages/README.md`), inscription de test passée.
