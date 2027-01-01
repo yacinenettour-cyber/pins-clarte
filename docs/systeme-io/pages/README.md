@@ -7,7 +7,8 @@ L'utilisateur n'aime pas le bleu foncé : tout est en **vert forêt `#1D362D`** 
 - Les images générées de la vente, du paiement et du plan sont remplacées à l'affichage par les photos du site.
 - **PDF (01/01/2027)** : servis par jsDelivr, épinglés sur le commit complet `57dff7b131ca05ff318f9797bf32048df68d2b2f` (jamais un identifiant court). Guide sommeil (`guides/guide-sommeil.pdf`, 18 pages, source `guides/guide-sommeil.html`) : lien de l'e-mail 1, étape 6101669. Plan anti-cortisol : bouton de la page 45404515. Fiches du kit : les leçons gardent leurs anciens liens, `systeme-io.js` les remplace à l'affichage (variable `KIT`).
 - **Pour changer un PDF** : `python3 guides/imprimer.py` (les deux guides) ou `source/gen_kit.py` + `print.js` (fiches), pousser, puis remettre le nouvel identifiant de commit aux trois endroits ci-dessus.
-- Reste : case à cocher des CGV sur `/689e4290` (élément « Case à cocher » à glisser au-dessus du bouton de paiement ; texte : section 4 de `../pages-legales.md`).
+- Case à cocher des CGV posée le 01/01/2027 au-dessus du bouton de `/689e4290` (obligatoire, texte de la section 4 de `../pages-legales.md`) ; bouton « Payer 37 € et accéder au programme ». Palette de l'éditeur : le glisser ne marche que dans Chrome, avec des événements dragstart / dragover / drop envoyés par script.
+- E-mails 1 à 10 : images dans `medias/emails/2027/` (vraies photos, schémas verts), e-mail 7 sans image.
 
 # Pages systeme.io créées par l'API (29/09/2026)
 
