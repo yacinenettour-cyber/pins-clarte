@@ -60,3 +60,8 @@ a[id^="button-"][href*="0f1d6dac"] { background: transparent !important; border:
 /* Inscription au guide : toute la page est verte */
 body:has(#section-38d27e02), body:has(#section-38d27e02) #app, body:has(#section-38d27e02) #app > div { background: var(--vert) !important; }
 #section-38d27e02 [id^="text-"] { line-height: 1.5 !important; margin-block: 8px; }
+
+/* Espace des cours (thème « Forêt » de systeme.io) : mêmes polices que le site */
+.SIO-course__app, .SIO-course__app :is(a, button, span, p, div, input, li, h1, h2, h3) { font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif !important; }
+.SIO-course__title { font-family: "Vollkorn", Georgia, serif !important; color: var(--vert) !important; }
+.SIO-header { background: var(--vert) !important; }

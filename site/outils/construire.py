@@ -2076,7 +2076,8 @@ def main():
         shutil.rmtree(SORTIE)
     os.makedirs(SORTIE)
     shutil.copyfile(os.path.join(RACINE, "contenu", "mesure-ga4.js"), os.path.join(SORTIE, "mesure-ga4.js"))
-    shutil.copyfile(os.path.join(RACINE, "contenu", "systeme-io.css"), os.path.join(SORTIE, "systeme-io.css"))  # pages systeme.io
+    for nom in ("systeme-io.css", "systeme-io.js"):  # pages systeme.io et espace des cours
+        shutil.copyfile(os.path.join(RACINE, "contenu", nom), os.path.join(SORTIE, nom))
     dossier = os.path.join(RACINE, "contenu", "articles")
     articles = [lire_article(os.path.join(dossier, f)) for f in sorted(os.listdir(dossier)) if f.endswith(".md")]
     ordre = list(SITE["articles"])
