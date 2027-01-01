@@ -6,14 +6,14 @@
 (function () {
   "use strict";
   var CSS = "https://www.contactapaisement-mental.fr/systeme-io.css";
-  var KIT = "pins-clarte@57dff7b131ca05ff318f9797bf32048df68d2b2f/medias/formation/kit/";
+  var KIT = "https://cdn.jsdelivr.net/gh/yacinenettour-cyber/pins-clarte@57dff7b131ca05ff318f9797bf32048df68d2b2f/medias/formation/kit/";
   function style(d) {
     if (!d || !d.head || d.getElementById("cm-couleurs")) return;
     var l = d.createElement("link"); l.id = "cm-couleurs"; l.rel = "stylesheet"; l.href = CSS; d.head.appendChild(l);
   }
   function fiches(d) {
     if (d) d.querySelectorAll('a[href*="/medias/formation/kit/"]').forEach(function (a) {
-      if (a.href.indexOf(KIT) < 0) a.href = a.href.replace(/pins-clarte@\w+\/medias\/formation\/kit\//, KIT);
+      if (a.href.indexOf(KIT) !== 0) a.href = KIT + a.href.split("/").pop();
     });
   }
   function titre(t) {
