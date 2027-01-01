@@ -7,7 +7,7 @@
 **Comment** : le forfait gratuit systeme.io interdit une nouvelle campagne (403), mais pas forcément une étape de plus dans la campagne existante. À faire soit par l'API (clé temporaire de l'utilisateur, effacée après usage, jamais écrite dans le dépôt), soit à la main dans l'éditeur : Campagnes → Séquence Lead Magnet → ajouter un e-mail après l'e-mail 3.
 
 **Lien** : PDF du plan, vérifié le 10/10/2026 (HTTP 200, `application/pdf`, 329 Ko) — sha complet obligatoire (un sha court donne une erreur 403 « Package size exceeded ») :
-`https://cdn.jsdelivr.net/gh/yacinenettour-cyber/pins-clarte@452f338f6c75461db20b2e8367fd534cfbc24c4d/guides/guide-cortisol-7-jours.pdf`
+`https://cdn.jsdelivr.net/gh/yacinenettour-cyber/pins-clarte@57dff7b131ca05ff318f9797bf32048df68d2b2f/guides/guide-cortisol-7-jours.pdf`
 
 ---
 
