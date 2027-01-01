@@ -86,7 +86,7 @@
     box.setAttribute("role","region");
     box.setAttribute("aria-label","Choix de mesure d’audience");
     box.style.cssText = "position:fixed;left:12px;right:12px;bottom:12px;margin:auto;max-width:640px;z-index:95;background:#16213D;color:#F2F4FA;border:2px solid #FFD166;padding:16px;font:15px/1.45 system-ui,sans-serif";
-    var title = element("strong","Statistiques de visite");
+    var title = element("strong","Statistiques de visite"); title.style.color="inherit";
     var p = element("p","Avec ton accord, Google Analytics mesure les visites. Le suivi est configuré pour ne pas envoyer à Google le détail de tes lectures, de ton journal ou de tes réponses aux tests. Tu peux refuser ou modifier ton choix à tout moment.");
     p.setAttribute("data-cm-message","");
     p.style.cssText = "margin:8px 0 10px;color:inherit";
