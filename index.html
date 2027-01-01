@@ -8,7 +8,7 @@
 <meta name="description" content="Test stress et anxiété en 2 minutes (questionnaire validé GAD-7) et ton profil, puis les gestes anti-stress naturels étudiés par la science pour mieux dormir.">
 <link rel="canonical" href="https://www.contactapaisement-mental.fr/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<meta name="theme-color" content="#16213D">
+<meta name="theme-color" content="#1D362D">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Clarté Mentale">
 <meta property="og:type" content="website">
@@ -39,21 +39,21 @@
 @font-face { font-family: "Atkinson Hyperlegible Next"; src: url("/polices/atkinson-hyperlegible-next.woff2") format("woff2"); font-weight: 200 800; font-style: normal; font-display: optional; }
 :root {
   color-scheme: dark;
-  --nuit: #16213D;
-  --nuit-2: #1E2B4E;
-  --champagne: #F2F4FA;
-  --champagne-doux: #B7C2DB;
-  --corps: #DDE3F0;
+  --nuit: #1D362D;
+  --nuit-2: #27453A;
+  --champagne: #F4F8F7;
+  --champagne-doux: #BED4CC;
+  --corps: #E1ECE8;
   --brume: #FFD166;
-  --emeraude: #7F99D1;
+  --emeraude: #8FC1AF;
   --lampe: #FFD166;
   --lampe-vive: #FFC235;
-  --encre: #16213D;
-  --verre: #1D2947;
-  --verre-fort: #26345A;
-  --lisere: #33436E;
-  --lisere-fort: #5B6DA3;
-  --trait-champ: #8F9DC2; /* contour des champs de saisie : contraste d'au moins 3:1 (RGAA 3.3) */
+  --encre: #1D362D;
+  --verre: #253F35;
+  --verre-fort: #305044;
+  --lisere: #3E6355;
+  --lisere-fort: #699585;
+  --trait-champ: #99B8AD; /* contour des champs de saisie : contraste d'au moins 3:1 (RGAA 3.3) */
   --alerte: #F0A868;
   --titre: "Vollkorn", Georgia, "Noto Serif", serif;
   --texte: "Atkinson Hyperlegible Next", Verdana, "Noto Sans", sans-serif;
@@ -196,7 +196,7 @@ q { quotes: "«\00a0" "\00a0»"; }
 .guide p { margin: 0 0 10px; }
 .guide ul { margin: 0 0 18px; padding-left: 20px; }
 .guide .bouton { background: var(--encre); color: #FFFFFF; }
-.guide .bouton:hover { background: #26345A; }
+.guide .bouton:hover { background: #305044; }
 .guide .bouton:focus-visible { outline-color: var(--encre); }
 .guide small { display: block; margin-top: 12px; font-size: 15px; line-height: 1.5; }
 
@@ -241,7 +241,7 @@ ul.non li::marker { content: "Non  "; color: var(--alerte); font-weight: 700; }
 
 /* Pied de page */
 /* Pied de page couleur nuit dans les deux modes : ses propres variables. */
-.pied { --champagne: #F2F4FA; --champagne-doux: #B7C2DB; --corps: #DDE3F0; --brume: #FFD166; --lisere-fort: #5B6DA3; --alerte: #F0A868; background: #0E1630; color: var(--champagne-doux); font-size: 16px; margin-top: 96px; padding: 52px 0 88px; }
+.pied { --champagne: #F4F8F7; --champagne-doux: #BED4CC; --corps: #E1ECE8; --brume: #FFD166; --lisere-fort: #699585; --alerte: #F0A868; background: #142A22; color: var(--champagne-doux); font-size: 16px; margin-top: 96px; padding: 52px 0 88px; }
 .pied a { color: var(--champagne-doux); }
 .pied a:hover { color: var(--champagne); }
 .pied .large { display: grid; gap: 24px; }
@@ -364,22 +364,22 @@ mark { background: var(--lampe); color: var(--encre); padding: 0 2px; }
 :root[data-theme="clair"] {
   color-scheme: light;
   --nuit: #FFFFFF;
-  --nuit-2: #EEF2FA;
-  --champagne: #16213D;
-  --champagne-doux: #4F5C7A;
-  --corps: #2A3552;
-  --brume: #24408E;
-  --emeraude: #24408E;
-  --verre: #F3F6FC;
-  --verre-fort: #E8EDF8;
-  --lisere: #D3DBEB;
-  --lisere-fort: #A3B0CC;
-  --trait-champ: #6B7795;
+  --nuit-2: #F0F8F5;
+  --champagne: #1D362D;
+  --champagne-doux: #4A6459;
+  --corps: #2B4238;
+  --brume: #23664B;
+  --emeraude: #23664B;
+  --verre: #F5FAF8;
+  --verre-fort: #EBF5F1;
+  --lisere: #D8E6E1;
+  --lisere-fort: #ABC4BB;
+  --trait-champ: #5F7A6F;
   --alerte: #8F4E0F;
 }
 
 /* Test de stress et d'anxiété : couleurs des niveaux lisibles sur fond blanc */
-:root[data-theme="clair"] .instrument { --t-leger: #24408E; --t-moyen: #6B5B3E; --t-modere: #8F4E0F; --t-severe: #A93B2C; }
+:root[data-theme="clair"] .instrument { --t-leger: #23664B; --t-moyen: #6B5B3E; --t-modere: #8F4E0F; --t-severe: #A93B2C; }
 
 /* Bouton du thème : la lune (passer en sombre) quand le site est clair */
 :root[data-theme="clair"] .theme-bascule .soleil { display: none; }
@@ -388,22 +388,22 @@ mark { background: var(--lampe); color: var(--encre); padding: 0 2px; }
 :root:not([data-theme="sombre"]) {
   color-scheme: light;
   --nuit: #FFFFFF;
-  --nuit-2: #EEF2FA;
-  --champagne: #16213D;
-  --champagne-doux: #4F5C7A;
-  --corps: #2A3552;
-  --brume: #24408E;
-  --emeraude: #24408E;
-  --verre: #F3F6FC;
-  --verre-fort: #E8EDF8;
-  --lisere: #D3DBEB;
-  --lisere-fort: #A3B0CC;
-  --trait-champ: #6B7795;
+  --nuit-2: #F0F8F5;
+  --champagne: #1D362D;
+  --champagne-doux: #4A6459;
+  --corps: #2B4238;
+  --brume: #23664B;
+  --emeraude: #23664B;
+  --verre: #F5FAF8;
+  --verre-fort: #EBF5F1;
+  --lisere: #D8E6E1;
+  --lisere-fort: #ABC4BB;
+  --trait-champ: #5F7A6F;
   --alerte: #8F4E0F;
 }
 
 /* Test de stress et d'anxiété : couleurs des niveaux lisibles sur fond blanc */
-:root:not([data-theme="sombre"]) .instrument { --t-leger: #24408E; --t-moyen: #6B5B3E; --t-modere: #8F4E0F; --t-severe: #A93B2C; }
+:root:not([data-theme="sombre"]) .instrument { --t-leger: #23664B; --t-moyen: #6B5B3E; --t-modere: #8F4E0F; --t-severe: #A93B2C; }
 
 /* Bouton du thème : la lune (passer en sombre) quand le site est clair */
 :root:not([data-theme="sombre"]) .theme-bascule .soleil { display: none; }
@@ -411,7 +411,7 @@ mark { background: var(--lampe); color: var(--encre); padding: 0 2px; }
 }
 
 /* Test stress et anxiété (GAD-7 + profil) : styles communs à l'accueil et à /test-stress-anxiete/. */
-.instrument { --t-leger: #9FC0FF; --t-moyen: #E6D5B0; --t-modere: #F0A868; --t-severe: #F29C8C; position: relative; padding: 18px 0 0; border-top: 3px solid var(--champagne); min-height: 470px; scroll-margin-top: 96px; }
+.instrument { --t-leger: #B1EDD7; --t-moyen: #E6D5B0; --t-modere: #F0A868; --t-severe: #F29C8C; position: relative; padding: 18px 0 0; border-top: 3px solid var(--champagne); min-height: 470px; scroll-margin-top: 96px; }
 .instrument h2, .instrument h3 { margin: 0; }
 .instrument p { margin: 0; }
 .progression { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; font-size: 16px; color: var(--champagne-doux); font-variant-numeric: lining-nums tabular-nums; }
@@ -458,7 +458,7 @@ mark { background: var(--lampe); color: var(--encre); padding: 0 2px; }
 .deblocage, .deblocage p, .deblocage strong, .deblocage small { color: var(--encre); }
 .deblocage small { font-size: 15px; line-height: 1.5; }
 .test-cta { justify-self: start; display: inline-block; padding: 13px 20px; border-radius: var(--rayon); background: var(--encre); color: #FFFFFF; font: 700 18px/1.25 var(--texte); text-decoration: none; }
-.test-cta:hover { background: #26345A; color: #FFFFFF; }
+.test-cta:hover { background: #305044; color: #FFFFFF; }
 .test-pied { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; }
 @media (max-width: 560px) {
   .jauge-ligne { grid-template-columns: 1fr; justify-items: start; }
@@ -482,11 +482,11 @@ html { scroll-behavior: smooth; }
 .signature { display: flex; align-items: center; gap: 14px; margin: 0; font-size: 17px; line-height: 1.5; max-width: 30em; }
 .signature img { width: 64px; height: 64px; border-radius: 50%; flex: none; }
 
-.bande-lampe { background: var(--lampe); margin-top: 88px; padding: 64px 0 60px; --brume: #16213D; --champagne: #16213D; --corps: #16213D; }
+.bande-lampe { background: var(--lampe); margin-top: 88px; padding: 64px 0 60px; --brume: #1D362D; --champagne: #1D362D; --corps: #1D362D; }
 .reveil-coin { margin: 0 auto; display: grid; grid-template-columns: 430px minmax(0, 1fr); gap: 36px 72px; align-items: center; }
-.citation { font: 700 clamp(26px, 3vw, 38px)/1.22 var(--titre); text-wrap: pretty; color: #16213D; }
+.citation { font: 700 clamp(26px, 3vw, 38px)/1.22 var(--titre); text-wrap: pretty; color: #1D362D; }
 .auteur-mot { font-size: 18px; }
-.bande-lampe p, .bande-lampe li { color: #16213D; }
+.bande-lampe p, .bande-lampe li { color: #1D362D; }
 .bande-test { background: var(--nuit-2); padding: 76px 0 80px; }
 .reveil { display: block; width: 100%; padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; perspective: 1100px; text-align: left; }
 .reveil svg { display: block; width: 100%; height: auto; }
@@ -496,10 +496,10 @@ html { scroll-behavior: smooth; }
 .reveil[aria-pressed="true"] .faces { transform: rotateY(180deg); }
 .reveil .action { display: inline-block; margin-top: 14px; font-weight: 700; color: var(--brume); text-decoration: underline; text-underline-offset: 3px; }
 .reveil:hover .action { color: var(--champagne); text-decoration-thickness: 2px; }
-.boitier { fill: #2B3A66; } .boitier-dos { fill: #24315A; } .cadran { fill: #0B1226; } .pied-reveil { fill: #1A2547; }
-.segment { fill: #FFB23E; } .detail { fill: none; stroke: #4C5E96; stroke-width: 3; stroke-linecap: round; } .vis { fill: #4C5E96; }
-.boitier { fill: #22305A; } .boitier-dos { fill: #22305A; } .pied-reveil { fill: #16213D; }
-.etiquette-dos { fill: #F2F4FA; } .encre-dos { fill: #16213D; font: 700 15px var(--titre); }
+.boitier { fill: #365B4D; } .boitier-dos { fill: #2E5043; } .cadran { fill: #10211B; } .pied-reveil { fill: #233E34; }
+.segment { fill: #FFB23E; } .detail { fill: none; stroke: #4F8069; stroke-width: 3; stroke-linecap: round; } .vis { fill: #4F8069; }
+.boitier { fill: #2D4F43; } .boitier-dos { fill: #2D4F43; } .pied-reveil { fill: #1D362D; }
+.etiquette-dos { fill: #F4F8F7; } .encre-dos { fill: #1D362D; font: 700 15px var(--titre); }
 .reveil-coin figcaption p { margin: 0 0 12px; }
 .apres ul { margin: 0; padding-left: 20px; }
 .js .apres[hidden] { display: none; }
@@ -929,7 +929,7 @@ main h2 { font-size: clamp(28px, 3.3vw, 42px); line-height: 1.12; margin-top: 88
     var t = theme(), action = t === "clair" ? "Passer en mode sombre" : "Passer en mode clair";
     document.querySelectorAll(".theme-bascule").forEach(function (b) { b.setAttribute("aria-label", action); b.title = action; });
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", t === "clair" ? "#FFFFFF" : "#16213D");
+    if (meta) meta.setAttribute("content", t === "clair" ? "#FFFFFF" : "#1D362D");
     document.dispatchEvent(new CustomEvent("cm-theme", { detail: t }));
   }
   document.addEventListener("click", function (e) {
@@ -1252,7 +1252,7 @@ main h2 { font-size: clamp(28px, 3.3vw, 42px); line-height: 1.12; margin-top: 88
 <script>(function(){var cle="cm-ne-pas-compter",m=/[?&]compter=(oui|non)\b/.exec(location.search),moi=false;
 try{if(m){if(m[1]==="non")localStorage.setItem(cle,"1");else localStorage.removeItem(cle);}moi=localStorage.getItem(cle)==="1";}catch(e){}
 if(m){var d=document.createElement("div");d.setAttribute("role","status");d.textContent=moi?"Tes visites ne sont plus comptées sur cet appareil.":"Tes visites sont de nouveau comptées sur cet appareil.";
-d.style.cssText="position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:99;max-width:90vw;padding:12px 18px;background:#FFD166;color:#16213D;font:600 16px/1.4 system-ui,sans-serif";
+d.style.cssText="position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:99;max-width:90vw;padding:12px 18px;background:#FFD166;color:#1D362D;font:600 16px/1.4 system-ui,sans-serif";
 document.body.appendChild(d);setTimeout(function(){d.remove();},6000);}
 if(moi)return;var s=document.createElement("script");s.type="module";s.src="https://static.cloudflareinsights.com/beacon.min.js";
 s.setAttribute("data-cf-beacon","{\"token\": \"fe038fee5d6847dfa5f836cbf5080717\"}");document.body.appendChild(s);})();</script>
